@@ -1,10 +1,68 @@
 /* anuncios.test.js — o leitor de tela anuncia só a contagem, e não os cards inteiros (career#47). */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { textoContador, ROTULOS_SECOES } from "../js/utils.js";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+const ler = (caminho) => readFileSync(new URL(`../${caminho}`, import.meta.url), "utf8");
+/* Sem os comentários: um trecho comentado não conta, nem para passar nem para falhar. */
+const html = ler("index.html").replace(/<!--[\s\S]*?-->/g, "");
+
+/** Os elementos da página que são regiões vivas: aria-live diferente de off, ou um papel que já é vivo. */
+const PAPEIS_VIVOS = /^(status|alert|log|marquee|timer)$/;
+function regioesVivas(pagina) {
+  return [...pagina.matchAll(/<([a-z][\w-]*)\b([^>]*)>/g)]
+    .map(([tag, nome, a]) => {
+      const atributos = new Map();
+      for (const [, n, v] of a.matchAll(/([\w-]+)(?:\s*=\s*"([^"]*)")?/g)) atributos.set(n, v ?? "");
+      return { tag, nome, atributos };
+    })
+    .filter(({ atributos }) => {
+      const live = atributos.get("aria-live");
+      return (live !== undefined && live !== "off") || PAPEIS_VIVOS.test(atributos.get("role") ?? "");
+    });
+}
+
+/* Uma região viva em volta da grade, ou dentro do modelo do card, faz o leitor ler os cards de novo (#47). */
+test("a única região viva da home é o contador, e ele só tem texto", () => {
+  const vivas = regioesVivas(html);
+  assert.deepEqual(
+    vivas.map((r) => r.atributos.get("id")),
+    ["items-counter"],
+    `regiões vivas: ${vivas.map((r) => r.tag).join(" ")}`,
+  );
+  /* Só texto até o </span>: a grade não pode estar dentro do contador. */
+  assert.match(html, /<span[^>]*id="items-counter"[^>]*>[^<]*<\/span>/);
+});
+
+test("o JavaScript não cria região viva (a grade é preenchida a cada filtro)", () => {
+  const arquivos = readdirSync(new URL("../js/", import.meta.url)).filter((a) => a.endsWith(".js"));
+  assert.ok(arquivos.length >= 10, `só ${arquivos.length} arquivos em js/`);
+  for (const arquivo of arquivos) {
+    const codigo = ler(`js/${arquivo}`);
+    assert.doesNotMatch(codigo, /aria-live|ariaLive/, `${arquivo}: aria-live`);
+    assert.doesNotMatch(codigo, /["']role["']\s*,\s*["'](status|alert|log|marquee|timer)["']/, `${arquivo}: role vivo`);
+    assert.doesNotMatch(codigo, /\.role\s*=\s*["'](status|alert|log|marquee|timer)["']/, `${arquivo}: role vivo`);
+  }
+});
+
+test("o contador não está escondido do leitor de tela", () => {
+  const contador = regioesVivas(html).find((r) => r.atributos.get("id") === "items-counter");
+  assert.ok(contador, "falta o contador");
+  assert.ok(!contador.atributos.has("hidden"), "hidden");
+  assert.notEqual(contador.atributos.get("aria-hidden"), "true", "aria-hidden");
+  const css = readdirSync(new URL("../css/", import.meta.url))
+    .filter((a) => a.endsWith(".css"))
+    .map((a) => ler(`css/${a}`).replace(/\/\*[\s\S]*?\*\//g, ""))
+    .join("\n");
+  const regrasDoContador = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].filter(([, seletor]) =>
+    /(^|[\s,>+~])(#items-counter|\.items-counter-text|\.stats-bar)(?![\w-])/.test(seletor.trim()),
+  );
+  assert.ok(regrasDoContador.length >= 1, "a regra .items-counter-text existe");
+  for (const [, seletor, corpo] of regrasDoContador) {
+    assert.doesNotMatch(corpo, /display\s*:\s*none|visibility\s*:\s*hidden|content-visibility\s*:\s*hidden/, seletor.trim());
+  }
+});
 
 test("a grade de cards não é uma região viva (o leitor leria todos os cards a cada filtro)", () => {
   const grade = html.match(/<div[^>]*id="box-projects"[^>]*>/)?.[0] ?? "";

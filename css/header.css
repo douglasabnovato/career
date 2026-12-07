@@ -29,6 +29,7 @@
 .logo {
   display: flex;
   align-items: center;
+  min-height: 44px; /* Alvo de toque de 44 px no celular (regra da casa; E8 das referências do Esp UX/UI). */
   gap: 10px;
   flex-shrink: 0;
   text-decoration: none;
@@ -78,7 +79,7 @@
 #search-input {
   width: 100%;
   background: var(--bg-subtle);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-campo);
   color: var(--text-primary);
   font-family: inherit;
   padding: 0.7rem 1rem 0.7rem 2.8rem;
@@ -89,13 +90,15 @@
 }
 
 #search-input::placeholder {
-  color: var(--text-faint);
+  /* --text-muted: o --text-faint dava 4,40:1 no claro e 3,55:1 no escuro (WCAG 1.4.3). */
+  color: var(--text-muted);
 }
 
+/* Sem outline: none: vale o contorno de 3 px do :focus-visible do site, como no seletor. Com a --border-campo,
+   só a troca de cor da borda dava 1,17:1 entre sem foco e com foco (R19 do Esp UX/UI do #49). */
 #search-input:focus {
   border-color: var(--brand-primary);
   background: var(--brand-softer);
-  outline: none;
 }
 
 .header-menu {
@@ -153,6 +156,8 @@
   color: var(--text-primary);
   cursor: pointer;
   padding: 5px;
+  min-width: 44px;
+  min-height: 44px;
 }
 
 @media (max-width: 768px) {

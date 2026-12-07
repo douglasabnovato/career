@@ -16,6 +16,8 @@
   --bg-menu: rgba(18, 18, 22, 0.97);
 
   --border: #26262e;
+  /* A borda dos campos (busca e filtro): ≥ 3:1 contra o fundo, WCAG 1.4.11. O --border fica para os cards. */
+  --border-campo: #71717a;
   --border-subtle: #2f2f38;
 
   --text-primary: #ffffff;
@@ -41,6 +43,7 @@
   --bg-menu: rgba(255, 255, 255, 0.98);
 
   --border: #e4e4e7;
+  --border-campo: #71717a;
   --border-subtle: #d4d4d8;
 
   --text-primary: #18181b;
@@ -117,6 +120,26 @@ body {
   white-space: nowrap;
 }
 
+/* Link que abre em nova aba: um ↗ visível depois do texto, para quem enxerga (learntech-content#70, como no tools#73).
+   O leitor de tela ouve o aviso do .sr-only ou do aria-label, e o ícone não tem texto (content vazio). A cor é a do
+   texto do link (currentColor). Ficam de fora o card e os botões que já mostram o próprio ícone de saída
+   (bx-right-top-arrow-circle, bx-link-external). O :where() deixa a regra com especificidade baixa (0,1,2), para que
+   ajustes por lugar, como o das redes em footer.css, valham (R19 do career#50). */
+a[target="_blank"]:where(:not(.card):not(:has(.bx-right-top-arrow-circle, .bx-link-external)))::after {
+  content: "";
+  display: inline-block;
+  flex: none;
+  width: 0.8em;
+  height: 0.8em;
+  margin-inline-start: 0.3em;
+  vertical-align: -0.05em;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 11 11 5M6 5h5v5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 11 11 5M6 5h5v5'/%3E%3C/svg%3E") center / contain no-repeat;
+  /* No alto contraste, o fundo seria trocado pela cor da página e o ícone sumiria. */
+  forced-color-adjust: none;
+}
+
 .section-header {
   margin: 3rem 0 1rem;
   display: flex;
@@ -134,6 +157,8 @@ body {
 #section-subtitle {
   color: var(--text-muted);
   max-width: 600px;
+  /* "Aguarde um momento..." tem 1 linha, e o subtítulo da seção tem 2: a 2ª linha fica reservada (CLS a 1440 px). */
+  min-height: 3.2em;
 }
 
 /* Filtro por categoria da seção (empresas, vagas e perfis). */
@@ -146,11 +171,11 @@ body {
 }
 
 .category-filter select {
-  min-height: 36px;
+  min-height: 44px;
   max-width: 240px;
   padding: 0.4rem 0.75rem;
   border-radius: 8px;
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--border-campo);
   background: var(--bg-surface);
   color: var(--text-primary);
   font-family: inherit;
@@ -168,7 +193,17 @@ body {
   padding: 0.75rem 1.75rem;
 }
 
+/* A contagem fica sempre na linha de baixo do cabeçalho da seção. Com "Mostrando 8 de 43 empresas" (career#48), ela
+   não cabia ao lado do título e do filtro a 1440 px, e passava para a linha de baixo só quando a fonte da web chegava
+   (CLS 0,13). A quebra fixa deixa a mesma disposição desde a 1ª pintura, em todas as larguras. */
+.section-header::after {
+  content: "";
+  flex-basis: 100%;
+  order: 1;
+}
+
 .stats-bar {
+  order: 2;
   background: var(--bg-surface);
   padding: 0.5rem 1rem;
   border-radius: 8px;

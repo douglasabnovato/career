@@ -29,7 +29,12 @@
 .footer-brand .footer-conheca {
   margin-top: 0.5rem;
 }
+/* Link sozinho no parágrafo (não é inline numa frase, então a isenção da WCAG 2.5.8 não vale): alvo de 44 px
+   (regra da casa; R19 do Esp QA do learntech-content#68). */
 .footer-conheca a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--text-muted);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -49,13 +54,29 @@
 }
 .footer-socials {
   display: flex;
-  gap: 1.5rem;
+  gap: 0.5rem;
   font-size: 1.5rem;
 }
+/* Alvo de toque de 44 px no celular (regra da casa; E8 das referências do Esp UX/UI). */
 .footer-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  text-decoration: none;
   color: var(--text-muted);
   transition: color 0.3s;
 }
+/* Nos ícones das redes (1,5rem), o ↗ fica menor e no alto, como um expoente, para não competir com o logo. */
+.footer-socials a::after {
+  width: 0.45em;
+  height: 0.45em;
+  margin-inline-start: 0.1em;
+  align-self: flex-start;
+  margin-top: 0.35em;
+}
+
 .footer-socials a:hover {
   color: var(--primary);
 }

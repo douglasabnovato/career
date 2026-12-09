@@ -76,7 +76,7 @@ export const jobs = [
     "title": "Movile",
     "duration": "Ecossistema",
     "thumb": "./assets/thumb_jobs/movile.jpg",
-    "site_url": "https://www.movile.com.br/carreiras-movile",
+    "site_url": "https://web.archive.org/web/20230320041507/https://www.movile.com.br/carreiras-movile",
     "category": "Ecosystem"
   },
   {

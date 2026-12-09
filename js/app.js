@@ -491,9 +491,10 @@ export const App = {
     if (copia && this.state.dados.curriculos === CURRICULOS_PENDENTES) this.state.dados.curriculos = copia.curriculos;
   },
 
-  /* Ao passar o mouse, tocar ou focar "Currículos": a carga começa antes do clique. Uma falha aqui fica para o clique. */
+  /* Ao passar o mouse, tocar ou focar "Currículos": o render começa antes do clique. Só o render (3,2 kB): a cópia local
+     (16,6 kB) só vem quando a seção abre sem a API, e não num hover (R19 da QA do #58, sev 1). Uma falha aqui fica para o clique. */
   preCarregarCurriculos() {
-    this.garantirCurriculos().catch(() => {});
+    carregarRenderCurriculos().catch(() => {});
   },
 
   renderCarregandoCurriculos() {
@@ -538,9 +539,10 @@ export const App = {
 
     const texto = document.createElement("p");
 
-    texto.textContent = "Não foi possível carregar os modelos de currículo.";
+    texto.textContent = "Não foi possível carregar os modelos de currículo. Confira a sua conexão e tente de novo.";
 
-    this.el.contador.textContent = texto.textContent;
+    /* No contador, uma frase curta: a pílula não quebra a 360 px (R19 da UX/UI do #58). */
+    this.el.contador.textContent = "Currículos indisponíveis";
 
     const botao = document.createElement("button");
 
@@ -550,11 +552,27 @@ export const App = {
 
     botao.textContent = "Tentar de novo";
 
-    botao.addEventListener("click", () => this.render());
+    /* O botão some com o redesenho: o foco vai antes para o título da seção, e não cai no BODY (R19 da UX/UI do #58). */
+    botao.addEventListener("click", () => {
+      this.focarTitulo();
+
+      this.render();
+    });
 
     caixa.append(texto, botao);
 
+    /* Se o foco estava no título (veio de "Tentar de novo"), a nova falha o leva ao botão novo. */
+    const vinhaDaTentativa = document.activeElement === this.el.titulo;
+
     this.el.container.replaceChildren(caixa);
+
+    if (vinhaDaTentativa) botao.focus();
+  },
+
+  focarTitulo() {
+    this.el.titulo.setAttribute("tabindex", "-1");
+
+    this.el.titulo.focus();
   },
 
   ligarEventos() {

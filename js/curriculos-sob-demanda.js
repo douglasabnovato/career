@@ -8,12 +8,16 @@
    O app pré-carrega ao passar o mouse, tocar ou focar o botão "Currículos", para o clique não esperar a rede. */
 
 const guardadas = new Map();
+const falhas = new Map();
 
-/** import() guardado por chave: a 2ª chamada usa a mesma promessa, e uma falha libera nova tentativa. */
+/** import() guardado por chave: a 2ª chamada usa a mesma promessa, e uma falha libera nova tentativa.
+    importar(n) recebe quantas falhas já houve: a especificação guarda no mapa de módulos a falha de um endereço, e o
+    Firefox e o Safari podem repetir o erro até recarregar; por isso a nova tentativa usa outro endereço (R19 da UX/UI do #58). */
 export function carregarUmaVez(chave, importar) {
   if (!guardadas.has(chave)) {
-    const promessa = importar().catch((erro) => {
+    const promessa = importar(falhas.get(chave) || 0).catch((erro) => {
       guardadas.delete(chave);
+      falhas.set(chave, (falhas.get(chave) || 0) + 1);
       throw erro;
     });
     guardadas.set(chave, promessa);
@@ -21,8 +25,11 @@ export function carregarUmaVez(chave, importar) {
   return guardadas.get(chave);
 }
 
-export const carregarRenderCurriculos = () => carregarUmaVez("render", () => import("./curriculos-render.js"));
+/* Na 1ª carga, o endereço puro (o da pré-carga e o do cache); depois de n falhas, ?tentativa=n. */
+const endereco = (arquivo, n) => (n ? `${arquivo}?tentativa=${n}` : arquivo);
 
-export const carregarCopiaCurriculos = () => carregarUmaVez("copia", () => import("./curriculos.js"));
+export const carregarRenderCurriculos = () => carregarUmaVez("render", (n) => import(endereco("./curriculos-render.js", n)));
+
+export const carregarCopiaCurriculos = () => carregarUmaVez("copia", (n) => import(endereco("./curriculos.js", n)));
 
 /* Fim de curriculos-sob-demanda.js */

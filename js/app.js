@@ -613,9 +613,14 @@ export const App = {
         this.trocarSecao(nome);
 
         if (window.innerWidth <= 768) {
+          /* O menu fecha e o botão escolhido some: o foco volta ao botão do menu, e não cai no BODY (item 52, R19 da UX/UI do #58). */
+          const focoNoMenu = Boolean(this.el.menu?.contains(document.activeElement));
+
           this.el.menu?.classList.remove("open");
 
           this.el.menuToggle?.setAttribute("aria-expanded", "false");
+
+          if (focoNoMenu) this.el.menuToggle?.focus();
         }
       });
     });

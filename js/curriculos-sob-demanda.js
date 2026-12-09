@@ -26,7 +26,7 @@ export function carregarUmaVez(chave, importar) {
 }
 
 /* Na 1ª carga, o endereço puro (o da pré-carga e o do cache); depois de n falhas, ?tentativa=n. */
-const endereco = (arquivo, n) => (n ? `${arquivo}?tentativa=${n}` : arquivo);
+export const endereco = (arquivo, n) => (n ? `${arquivo}?tentativa=${n}` : arquivo);
 
 export const carregarRenderCurriculos = () => carregarUmaVez("render", (n) => import(endereco("./curriculos-render.js", n)));
 

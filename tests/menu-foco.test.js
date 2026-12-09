@@ -6,11 +6,17 @@ import assert from "node:assert/strict";
 function elemento() {
   const ouvintes = {};
   const atributos = {};
+  const classes = new Set();
   const el = {
     children: [],
     textContent: "",
     dataset: {},
-    classList: { add() {}, remove() {}, toggle: () => false, contains: () => false },
+    classList: {
+      add: (c) => classes.add(c),
+      remove: (c) => classes.delete(c),
+      toggle: (c) => (classes.has(c) ? !classes.delete(c) : Boolean(classes.add(c))),
+      contains: (c) => classes.has(c),
+    },
     setAttribute: (n, v) => (atributos[n] = String(v)),
     getAttribute: (n) => atributos[n] ?? null,
     addEventListener: (tipo, fazer) => (ouvintes[tipo] ??= []).push(fazer),
@@ -26,9 +32,13 @@ function elemento() {
 
 const porSeletor = new Map();
 const corpo = elemento();
+const ouvintesDoDocumento = {};
 globalThis.document = {
   body: corpo,
   activeElement: corpo,
+  addEventListener: (tipo, fazer) => (ouvintesDoDocumento[tipo] ??= []).push(fazer),
+  /* Só o último ouvinte: cada montar() liga os eventos de novo, num App com o menu novo. */
+  tecla: (key) => ouvintesDoDocumento.keydown?.at(-1)?.({ key }),
   querySelector: (seletor) => {
     if (!porSeletor.has(seletor)) porSeletor.set(seletor, elemento());
     return porSeletor.get(seletor);
@@ -77,6 +87,53 @@ test("a 1440 px, o menu não fecha e o foco fica no botão da seção", () => {
   botaoSecao.focus();
   botaoSecao.disparar("click");
   assert.equal(document.activeElement, botaoSecao);
+});
+
+/* Abre o menu pelo botão, como a pessoa faz (item 55). */
+function abrirMenu() {
+  App.el.menuToggle.disparar("click");
+  assert.ok(App.el.menu.classList.contains("open"));
+  assert.equal(App.el.menuToggle.getAttribute("aria-expanded"), "true");
+}
+
+test("Escape com o foco num item do menu aberto fecha o menu e devolve o foco ao botão do menu (item 55)", () => {
+  const botaoSecao = montar(360);
+  abrirMenu();
+  botaoSecao.focus();
+  document.tecla("Escape");
+  assert.ok(!App.el.menu.classList.contains("open"), "o menu fecha");
+  assert.equal(App.el.menuToggle.getAttribute("aria-expanded"), "false");
+  assert.equal(document.activeElement, App.el.menuToggle, "o foco não fica no item escondido");
+});
+
+test("Escape com o foco no botão do menu fecha o menu e mantém o foco no botão", () => {
+  montar(360);
+  abrirMenu();
+  App.el.menuToggle.focus();
+  document.tecla("Escape");
+  assert.ok(!App.el.menu.classList.contains("open"));
+  assert.equal(document.activeElement, App.el.menuToggle);
+});
+
+test("Escape com o foco fora do menu (a busca) fecha o menu sem roubar o foco", () => {
+  montar(360);
+  abrirMenu();
+  const busca = elemento();
+  busca.focus();
+  document.tecla("Escape");
+  assert.ok(!App.el.menu.classList.contains("open"));
+  assert.equal(document.activeElement, busca);
+});
+
+test("Escape com o menu fechado, ou outra tecla com ele aberto, não mexe em nada", () => {
+  const botaoSecao = montar(360);
+  botaoSecao.focus();
+  document.tecla("Escape");
+  assert.equal(document.activeElement, botaoSecao, "menu fechado: o Escape é de outro (ex.: o campo de busca)");
+  assert.equal(App.el.menuToggle.getAttribute("aria-expanded"), null);
+  abrirMenu();
+  document.tecla("Enter");
+  assert.ok(App.el.menu.classList.contains("open"), "outra tecla não fecha");
 });
 
 /* Fim de menu-foco.test.js */

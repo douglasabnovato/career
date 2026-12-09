@@ -612,16 +612,8 @@ export const App = {
 
         this.trocarSecao(nome);
 
-        if (window.innerWidth <= 768) {
-          /* O menu fecha e o botão escolhido some: o foco volta ao botão do menu, e não cai no BODY (item 52, R19 da UX/UI do #58). */
-          const focoNoMenu = Boolean(this.el.menu?.contains(document.activeElement));
-
-          this.el.menu?.classList.remove("open");
-
-          this.el.menuToggle?.setAttribute("aria-expanded", "false");
-
-          if (focoNoMenu) this.el.menuToggle?.focus();
-        }
+        /* O menu fecha e o botão escolhido some: o foco volta ao botão do menu, e não cai no BODY (item 52, R19 da UX/UI do #58). */
+        if (window.innerWidth <= 768) this.fecharMenu();
       });
     });
 
@@ -634,6 +626,14 @@ export const App = {
       this.el.menuToggle.setAttribute("aria-expanded", String(aberto));
     });
 
+    /* Escape fecha o menu aberto e devolve o foco ao botão do menu, se ele estava num item do menu (item 55, R19 da UX/UI do #60).
+       A ordem do Tab não muda: a busca fica entre o botão e o menu, na tela e no código (a ordem visual). */
+    document.addEventListener("keydown", (evento) => {
+      if (evento.key !== "Escape" || !this.el.menu?.classList.contains("open")) return;
+
+      this.fecharMenu();
+    });
+
     /*
      * Currículos sob demanda (career#57): o accordion liga quando o render chega (garantirCurriculos), e a carga
      * começa ao passar o mouse, tocar ou focar o botão, antes do clique.
@@ -643,6 +643,17 @@ export const App = {
     ["pointerenter", "touchstart", "focus"].forEach((evento) =>
       botaoCurriculos?.addEventListener(evento, () => this.preCarregarCurriculos(), { once: true, passive: true }),
     );
+  },
+
+  /* Fecha o menu mobile; se o foco estava num item dele (que vai sumir), o foco vai ao botão do menu (não cai no BODY). */
+  fecharMenu() {
+    const focoNoMenu = Boolean(this.el.menu?.contains(document.activeElement));
+
+    this.el.menu?.classList.remove("open");
+
+    this.el.menuToggle?.setAttribute("aria-expanded", "false");
+
+    if (focoNoMenu) this.el.menuToggle?.focus();
   },
 
   /*

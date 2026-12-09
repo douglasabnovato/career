@@ -130,6 +130,7 @@ Principais módulos:
 * `banner-data.js` — monta os slides do banner a partir do catálogo e dos destaques.
 * `banner.js` — comportamento do banner.
 * `curriculos-render.js` — renderização e acordeão dos modelos de currículo.
+* `curriculos-sob-demanda.js` — traz o render e a cópia dos currículos só quando a seção abre (career#57).
 * `theme.js` — gerenciamento do tema visual.
 * `utils.js` — funções puras: busca sem acento, `escapar` para HTML e `urlSegura` para links.
 
@@ -195,6 +196,7 @@ career/
 │   ├── catalog.js
 │   ├── config.js
 │   ├── curriculos-render.js
+│   ├── curriculos-sob-demanda.js
 │   ├── curriculos.js        (gerado pela API)
 │   ├── destaques.js         (gerado pela API)
 │   ├── detalhe.js

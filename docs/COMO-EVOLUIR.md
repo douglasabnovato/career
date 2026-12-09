@@ -12,7 +12,7 @@ Guia curto para mudar o site com segurança. Empresas, vagas, perfis, destaques 
 | `index.html`, `main.js`, `js/app.js`, `js/catalog.js` | Catálogo com busca, filtro por categoria e seções (empresas, vagas, perfis) |
 | `js/filtro-url.js` | Seção e categoria na URL (`?secao=` (empresas, vagas, perfis ou curriculos) e `&categoria=`), funções puras com teste |
 | `detalhe.html`, `js/detalhe.js` | Página de detalhe (`?tipo=empresas|vagas|perfis&id=<slug>`; o formato antigo com `#` continua aceito), com canonical e Open Graph |
-| `js/curriculos.js` (gerado) e `js/curriculos-render.js` | Modelos de currículo fictícios |
+| `js/curriculos.js` (gerado) e `js/curriculos-render.js` | Modelos de currículo fictícios. **Sob demanda** (career#57): vêm por `import()` de `js/curriculos-sob-demanda.js` quando a seção abre; o render é pré-carregado com a página ociosa e ao passar o mouse, tocar ou focar o botão. Não os importe de forma estática no `app.js`: `tests/curriculos-sob-demanda.test.js` cai |
 | `js/api.js`, `js/config.js` | Endereço da API e SDK de identificação |
 | `js/utils.js` | `urlSegura` (só `https`, `http`, `mailto` e caminho relativo) e utilidades |
 | `js/good-companies.js`, `js/jobs.js`, `js/perfis-dev.js`, `js/destaques.js`, `js/curriculos.js` | **Gerados** pela API (`npm run copias` em `learntech-content`). Não edite à mão; estão no `.prettierignore` |

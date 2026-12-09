@@ -3,12 +3,11 @@
 import { companies } from "./good-companies.js";
 import { jobs } from "./jobs.js";
 import { profiles } from "./perfis-dev.js";
-import { curriculos } from "./curriculos.js";
 import { launchBanner, montarDestaques } from "./banner-data.js";
 import { normalizar, urlSegura, textoContador, ROTULOS_SECOES } from "./utils.js";
 import { iniciarBanner } from "./banner.js";
 import { inicializarTema } from "./theme.js";
-import { renderCurriculos, iniciarAccordionCurriculos, abrirModelo } from "./curriculos-render.js";
+import { carregarRenderCurriculos, carregarCopiaCurriculos } from "./curriculos-sob-demanda.js";
 import {
   lerFiltroDaUrl,
   lerModeloDaUrl,
@@ -24,6 +23,9 @@ const CHAVE_SECAO = "career:secao";
 /* Tipo usado na URL da página de detalhe para cada seção de cards. */
 const TIPO_DETALHE = { companies: "empresas", jobs: "vagas", profiles: "perfis" };
 
+/* Os currículos chegam sob demanda (career#57): até lá, a seção existe com esta lista vazia (e não some do menu). */
+export const CURRICULOS_PENDENTES = Object.freeze([]);
+
 export const App = {
   state: {
     secaoAtual: "companies",
@@ -32,7 +34,7 @@ export const App = {
       companies,
       jobs,
       profiles,
-      curriculos,
+      curriculos: CURRICULOS_PENDENTES,
     },
 
     filtrados: [],
@@ -116,6 +118,12 @@ export const App = {
 
     this.trocarSecao(this.state.secaoAtual, true, daUrl.categoria);
 
+    /* Com a página ociosa, só o render dos currículos (3,2 kB): os dados vêm da API, e abrir a seção fica sem ida à rede
+       no 3G (career#57). A cópia local (16,6 kB) fica para quando a API não trouxer os currículos. */
+    const quandoOcioso = globalThis.requestIdleCallback ?? ((fazer) => setTimeout(fazer, 1500));
+
+    quandoOcioso(() => carregarRenderCurriculos().catch(() => {}), { timeout: 4000 });
+
     iniciarBanner({
       bannerTrack: this.el.bannerTrack,
       bannerDots: this.el.bannerDots,
@@ -153,6 +161,13 @@ export const App = {
 
     this.el.container.innerHTML = "";
 
+    /* Currículos ainda não carregados (career#57): um aviso curto, e o render de novo quando chegarem. */
+    if (this.state.secaoAtual === "curriculos" && !this.curriculosProntos()) {
+      this.renderCarregandoCurriculos();
+
+      return;
+    }
+
     if (!dados || dados.length === 0) {
       this.renderVazio(secao);
 
@@ -173,6 +188,8 @@ export const App = {
       const pedido = this.state.modeloPedido ? dados.findIndex((c) => c.slug === this.state.modeloPedido) : -1;
 
       if (pedido >= this.state.visiveis) this.state.visiveis = pedido + 1;
+
+      const { renderCurriculos, abrirModelo } = this.moduloCurriculos;
 
       renderCurriculos({
         container: this.el.container,
@@ -453,6 +470,93 @@ export const App = {
     this.el.container.replaceChildren(caixa);
   },
 
+  /* Os currículos estão prontos quando o render chegou e há dados (da API ou da cópia local) (career#57). */
+  curriculosProntos() {
+    return Boolean(this.moduloCurriculos) && this.state.dados.curriculos !== CURRICULOS_PENDENTES;
+  },
+
+  /* Traz o render e, se a API não trouxe os currículos, a cópia local. As cargas ficam guardadas (curriculos-sob-demanda.js). */
+  async garantirCurriculos() {
+    const precisaCopia = this.state.dados.curriculos === CURRICULOS_PENDENTES;
+
+    const [modulo, copia] = await Promise.all([carregarRenderCurriculos(), precisaCopia ? carregarCopiaCurriculos() : null]);
+
+    if (!this.moduloCurriculos) {
+      this.moduloCurriculos = modulo;
+
+      /* Accordion dos currículos: liga uma vez, quando o render chega. */
+      modulo.iniciarAccordionCurriculos(this.el.container);
+    }
+
+    if (copia && this.state.dados.curriculos === CURRICULOS_PENDENTES) this.state.dados.curriculos = copia.curriculos;
+  },
+
+  /* Ao passar o mouse, tocar ou focar "Currículos": a carga começa antes do clique. Uma falha aqui fica para o clique. */
+  preCarregarCurriculos() {
+    this.garantirCurriculos().catch(() => {});
+  },
+
+  renderCarregandoCurriculos() {
+    const texto = document.createElement("p");
+
+    texto.className = "end-message";
+
+    texto.textContent = "Carregando os modelos de currículo…";
+
+    this.el.container.replaceChildren(texto);
+
+    /* O anúncio vai pelo contador, a região viva da página (career#47): a grade não vira região viva. */
+    this.el.contador.textContent = "Carregando os modelos de currículo…";
+
+    this.el.verMais.hidden = true;
+    this.el.fim.hidden = true;
+
+    if (this.esperandoCurriculos) return;
+
+    this.esperandoCurriculos = true;
+
+    this.garantirCurriculos()
+      .then(() => {
+        this.esperandoCurriculos = false;
+
+        if (this.state.secaoAtual === "curriculos") this.aplicarFiltros(this.el.busca.value);
+      })
+      .catch(() => {
+        this.esperandoCurriculos = false;
+
+        this.renderFalhaCurriculos();
+      });
+  },
+
+  /* Sem rede para o módulo: a mensagem e um botão para tentar de novo (a carga guardada foi liberada). */
+  renderFalhaCurriculos() {
+    if (this.state.secaoAtual !== "curriculos") return;
+
+    const caixa = document.createElement("div");
+
+    caixa.className = "end-message empty-state";
+
+    const texto = document.createElement("p");
+
+    texto.textContent = "Não foi possível carregar os modelos de currículo.";
+
+    this.el.contador.textContent = texto.textContent;
+
+    const botao = document.createElement("button");
+
+    botao.type = "button";
+
+    botao.className = "visit-btn clear-filters-btn";
+
+    botao.textContent = "Tentar de novo";
+
+    botao.addEventListener("click", () => this.render());
+
+    caixa.append(texto, botao);
+
+    this.el.container.replaceChildren(caixa);
+  },
+
   ligarEventos() {
     let atraso;
 
@@ -508,9 +612,14 @@ export const App = {
     });
 
     /*
-     * Accordion dos currículos.
+     * Currículos sob demanda (career#57): o accordion liga quando o render chega (garantirCurriculos), e a carga
+     * começa ao passar o mouse, tocar ou focar o botão, antes do clique.
      */
-    iniciarAccordionCurriculos(this.el.container);
+    const botaoCurriculos = document.querySelector("#nav-curriculos");
+
+    ["pointerenter", "touchstart", "focus"].forEach((evento) =>
+      botaoCurriculos?.addEventListener(evento, () => this.preCarregarCurriculos(), { once: true, passive: true }),
+    );
   },
 
   /*
@@ -522,8 +631,9 @@ export const App = {
       companies: cat.companies,
       jobs: cat.jobs,
       profiles: cat.profiles,
-      /* Modelos de currículo da API; se essa lista falhar, mantém a cópia local gerada. */
-      curriculos: cat.curriculos || curriculos,
+      /* Modelos de currículo da API; se essa lista falhar, mantém o que havia: a cópia local, se já veio, ou a espera
+         (career#57: a cópia local só é pedida quando a seção abre sem os currículos da API). */
+      curriculos: cat.curriculos || this.state.dados.curriculos,
     };
 
     /* Sem seleção de destaques válida na API, mantém o banner local (launchBanner). */

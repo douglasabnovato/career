@@ -110,6 +110,14 @@ test('"Tentar de novo" leva o foco ao título, e uma nova falha o leva ao botão
   }
 });
 
+test("a 1ª falha não rouba o foco de quem está em outro lugar (F3, R19 da QA do #59)", () => {
+  App.state.secaoAtual = "curriculos";
+  const outro = document.createElement("input"); // ex.: a busca ou o botão do menu
+  outro.focus();
+  App.renderFalhaCurriculos();
+  assert.equal(document.activeElement, outro, 'o foco só vai ao botão novo quando vinha do "Tentar de novo"');
+});
+
 test("cada nova tentativa pede outro endereço, para o Firefox e o Safari não repetirem a falha guardada", () => {
   assert.equal(endereco("./curriculos-render.js", 0), "./curriculos-render.js", "a 1ª carga usa o endereço puro (o da pré-carga)");
   assert.equal(endereco("./curriculos-render.js", 1), "./curriculos-render.js?tentativa=1");

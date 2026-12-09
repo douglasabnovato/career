@@ -41,6 +41,13 @@ test("o carregador traz os módulos certos, com o que o app usa", async () => {
   assert.equal(await carregarRenderCurriculos(), render, "a 2ª chamada usa a carga guardada");
 });
 
+test("os 2 carregadores pedem pelo endereco(arquivo, n): a nova tentativa muda de endereço (T3 e T4, R19 da QA do #59)", () => {
+  const codigo = semComentarios(ler("js/curriculos-sob-demanda.js")).replace(/\s+/g, "");
+  for (const arquivo of ["./curriculos-render.js", "./curriculos.js"]) {
+    assert.ok(codigo.includes(`(n)=>import(endereco("${arquivo}",n))`), `${arquivo} sem o endereço da tentativa`);
+  }
+});
+
 test("carregarUmaVez: guarda a carga, e uma falha libera nova tentativa", async () => {
   let chamadas = 0;
   const tentativas = [];

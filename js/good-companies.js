@@ -90,14 +90,14 @@ export const companies = [
     "title": "Rocketseat",
     "location": "Remote",
     "thumb": "./assets/thumb_good-companies/rocketseat.jpg",
-    "site_url": "https://rocketseat.gupy.io/",
+    "site_url": "https://www.rocketseat.com.br/",
     "category": "Education"
   },
   {
     "title": "GeekHunter",
     "location": "Remote",
     "thumb": "./assets/thumb_good-companies/geekhunter.jpg",
-    "site_url": "https://geekhunter.gupy.io/",
+    "site_url": "https://www.geekhunter.com.br/",
     "category": "Recruitment"
   },
   {
@@ -153,7 +153,7 @@ export const companies = [
     "title": "Pitang",
     "location": "Recife",
     "thumb": "https://learntech-content.douglasabnovato.workers.dev/media/career/pitang.webp",
-    "site_url": "https://www.pitang.com/home",
+    "site_url": "https://www.pitang.com/",
     "category": "Software House"
   },
   {
@@ -194,7 +194,7 @@ export const companies = [
   {
     "title": "Ambev Tech",
     "location": "Blumenau / Remote",
-    "thumb": "https://www.google.com/s2/favicons?domain=ambevtech.com.br&sz=128",
+    "thumb": "https://www.google.com/s2/favicons?domain=www.ambevtech.com.br&sz=128",
     "site_url": "https://ambevtech.gupy.io/",
     "category": "Software House"
   },

@@ -21,6 +21,7 @@ function elemento() {
     getAttribute: (n) => atributos[n] ?? null,
     addEventListener: (tipo, fazer) => (ouvintes[tipo] ??= []).push(fazer),
     disparar: (tipo) => (ouvintes[tipo] ?? []).forEach((fazer) => fazer({ target: el })),
+    dispatchEvent: (evento) => (ouvintes[evento.type] ?? []).forEach((fazer) => fazer({ type: evento.type, target: el })),
     append: (...filhos) => el.children.push(...filhos),
     contains: (outro) => outro === el || el.children.includes(outro),
     querySelector: () => null,
@@ -38,7 +39,12 @@ globalThis.document = {
   activeElement: corpo,
   addEventListener: (tipo, fazer) => (ouvintesDoDocumento[tipo] ??= []).push(fazer),
   /* Só o último ouvinte: cada montar() liga os eventos de novo, num App com o menu novo. */
-  tecla: (key) => ouvintesDoDocumento.keydown?.at(-1)?.({ key, target: globalThis.document.activeElement }),
+  tecla: (key) => {
+    const evento = { key, target: globalThis.document.activeElement, defaultPrevented: false };
+    evento.preventDefault = () => (evento.defaultPrevented = true);
+    ouvintesDoDocumento.keydown?.at(-1)?.(evento);
+    return evento;
+  },
   querySelector: (seletor) => {
     if (!porSeletor.has(seletor)) porSeletor.set(seletor, elemento());
     return porSeletor.get(seletor);
@@ -64,6 +70,8 @@ function montar(largura) {
   App.el.busca.value = "";
   App.el.navLinks = [botaoSecao];
   App.trocarSecao = () => {};
+  App.buscar = () => {}; // o input da busca refaz a busca 300 ms depois; aqui só o evento importa
+
   App.ligarEventos();
   return botaoSecao;
 }
@@ -126,14 +134,31 @@ test("Escape na busca vazia fecha o menu sem roubar o foco", () => {
   assert.equal(document.activeElement, App.el.busca);
 });
 
-test("Escape na busca com texto só limpa (o nativo): o menu continua aberto (R19 da UX/UI do #61)", () => {
+test("Escape na busca com texto só limpa: o menu continua aberto (R19 da UX/UI do #61)", () => {
   montar(360);
   abrirMenu();
   App.el.busca.value = "dev";
+  const entradas = [];
+  App.el.busca.addEventListener("input", (evento) => entradas.push(evento.target.value));
   App.el.busca.focus();
-  document.tecla("Escape");
+  const evento = document.tecla("Escape");
   assert.ok(App.el.menu.classList.contains("open"), "uma coisa por tecla");
   assert.equal(document.activeElement, App.el.busca);
+  // A limpeza é do app, e não do nativo do type=search, que o WebKit não tem (R19 da QA do #63).
+  assert.equal(App.el.busca.value, "");
+  assert.ok(evento.defaultPrevented, "o nativo não limpa de novo");
+  assert.deepEqual(entradas, [""], "o input refaz a busca, como a limpeza nativa");
+});
+
+test("Escape num item do menu fecha o menu mesmo com texto na busca (R19 da QA do #63)", () => {
+  const botaoSecao = montar(360);
+  abrirMenu();
+  App.el.busca.value = "dev";
+  botaoSecao.focus();
+  document.tecla("Escape");
+  assert.ok(!App.el.menu.classList.contains("open"));
+  assert.equal(document.activeElement, App.el.menuToggle);
+  assert.equal(App.el.busca.value, "dev", "a busca só é limpa quando o Escape é nela");
 });
 
 test("Escape com o menu fechado, ou outra tecla com ele aberto, não mexe em nada", () => {

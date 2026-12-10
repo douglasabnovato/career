@@ -631,9 +631,15 @@ export const App = {
     document.addEventListener("keydown", (evento) => {
       if (evento.key !== "Escape" || !this.el.menu?.classList.contains("open")) return;
 
-      /* Na busca com texto, o Escape só limpa (o nativo do type=search) e o menu fica aberto: uma coisa por tecla (R19 da UX/UI do #61).
-         No keydown, o valor ainda não foi limpo. */
-      if (evento.target === this.el.busca && this.el.busca.value) return;
+      /* Na busca com texto, o Escape só limpa e o menu fica aberto: uma coisa por tecla (R19 da UX/UI do #61).
+         A limpeza é feita aqui, e não deixada ao nativo do type=search, que o WebKit não tem (R19 da QA do #63):
+         sem ela, lá o Escape não faria nada. O evento input refaz a busca, como a limpeza nativa. */
+      if (evento.target === this.el.busca && this.el.busca.value) {
+        evento.preventDefault();
+        this.el.busca.value = "";
+        this.el.busca.dispatchEvent(new Event("input", { bubbles: true }));
+        return;
+      }
 
       this.fecharMenu();
     });

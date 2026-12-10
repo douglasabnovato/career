@@ -38,7 +38,7 @@ globalThis.document = {
   activeElement: corpo,
   addEventListener: (tipo, fazer) => (ouvintesDoDocumento[tipo] ??= []).push(fazer),
   /* Só o último ouvinte: cada montar() liga os eventos de novo, num App com o menu novo. */
-  tecla: (key) => ouvintesDoDocumento.keydown?.at(-1)?.({ key }),
+  tecla: (key) => ouvintesDoDocumento.keydown?.at(-1)?.({ key, target: globalThis.document.activeElement }),
   querySelector: (seletor) => {
     if (!porSeletor.has(seletor)) porSeletor.set(seletor, elemento());
     return porSeletor.get(seletor);
@@ -60,6 +60,8 @@ function montar(largura) {
   App.el.menu = elemento();
   App.el.menu.append(botaoSecao);
   App.el.menuToggle = elemento();
+  App.el.busca = elemento();
+  App.el.busca.value = "";
   App.el.navLinks = [botaoSecao];
   App.trocarSecao = () => {};
   App.ligarEventos();
@@ -115,14 +117,23 @@ test("Escape com o foco no botão do menu fecha o menu e mantém o foco no botã
   assert.equal(document.activeElement, App.el.menuToggle);
 });
 
-test("Escape com o foco fora do menu (a busca) fecha o menu sem roubar o foco", () => {
+test("Escape na busca vazia fecha o menu sem roubar o foco", () => {
   montar(360);
   abrirMenu();
-  const busca = elemento();
-  busca.focus();
+  App.el.busca.focus();
   document.tecla("Escape");
   assert.ok(!App.el.menu.classList.contains("open"));
-  assert.equal(document.activeElement, busca);
+  assert.equal(document.activeElement, App.el.busca);
+});
+
+test("Escape na busca com texto só limpa (o nativo): o menu continua aberto (R19 da UX/UI do #61)", () => {
+  montar(360);
+  abrirMenu();
+  App.el.busca.value = "dev";
+  App.el.busca.focus();
+  document.tecla("Escape");
+  assert.ok(App.el.menu.classList.contains("open"), "uma coisa por tecla");
+  assert.equal(document.activeElement, App.el.busca);
 });
 
 test("Escape com o menu fechado, ou outra tecla com ele aberto, não mexe em nada", () => {

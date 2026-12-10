@@ -631,6 +631,10 @@ export const App = {
     document.addEventListener("keydown", (evento) => {
       if (evento.key !== "Escape" || !this.el.menu?.classList.contains("open")) return;
 
+      /* Na busca com texto, o Escape só limpa (o nativo do type=search) e o menu fica aberto: uma coisa por tecla (R19 da UX/UI do #61).
+         No keydown, o valor ainda não foi limpo. */
+      if (evento.target === this.el.busca && this.el.busca.value) return;
+
       this.fecharMenu();
     });
 

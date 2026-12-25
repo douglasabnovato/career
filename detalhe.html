@@ -36,6 +36,14 @@
     <link rel="apple-touch-icon" sizes="180x180" href="./public/apple-touch-icon.png" />
     <link rel="manifest" href="./public/site.webmanifest" />
 
+    <!-- O resumo do item (o LCP) espera o JSON da API, e o fetch dele só sai depois de detalhe.js → api.js → config.js.
+         preload-detalhe.js pede o JSON junto com o HTML, só quando há tipo e id válidos; os modulepreload achatam a cadeia de módulos. -->
+    <script src="./js/preload-detalhe.js"></script>
+    <link rel="modulepreload" href="./js/api.js" />
+    <link rel="modulepreload" href="./js/catalog.js" />
+    <link rel="modulepreload" href="./js/config.js" />
+    <link rel="modulepreload" href="./js/theme.js" />
+    <link rel="modulepreload" href="./js/utils.js" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-assincrono />

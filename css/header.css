@@ -9,7 +9,7 @@ html {
 /* Até 768 px, a busca desce para uma 2ª linha, só na página que tem busca. */
 @media (max-width: 768px) {
   html:has(.header-actions) {
-    scroll-padding-top: 10rem;
+    scroll-padding-top: 11rem;
   }
 }
 

@@ -50,6 +50,8 @@
     <link rel="stylesheet" href="./css/curriculos.css" />
 
     <script src="./js/tema-inicial.js"></script>
+    <!-- Em localhost, impede a janela e o envio do SDK. Tem de vir antes dele. -->
+    <script src="./js/ambiente-local.js" defer></script>
     <!-- SDK de identificação direto no HTML (o modal costuma ser o LCP): roda logo depois do parse, sem esperar o main.js e os módulos de dados.
          O id faz o carregarIdentificacao() do api.js não injetar de novo. -->
     <script

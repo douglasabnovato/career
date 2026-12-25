@@ -77,14 +77,14 @@ export const App = {
     },
 
     jobs: {
-      titulo: 'Plataformas <span class="highlight">Jobs</span>',
+      titulo: 'Plataformas de <span class="highlight">vagas</span>',
       subtitulo: "Os melhores lugares para buscar sua próxima vaga tech.",
       ...ROTULOS_SECOES.jobs,
       acao: "Ver Oportunidade",
     },
 
     profiles: {
-      titulo: 'Dev <span class="highlight">Profiles</span>',
+      titulo: 'Perfis de <span class="highlight">devs</span>',
       subtitulo: "Referências e mentores que inspiram a comunidade.",
       ...ROTULOS_SECOES.profiles,
       acao: "Ver Perfil",

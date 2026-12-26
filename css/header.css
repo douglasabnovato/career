@@ -13,6 +13,13 @@ html {
   }
 }
 
+/* De 769 a 1024 px, quem desce para a 2ª linha é o menu (regra no fim do arquivo). */
+@media (min-width: 769px) and (max-width: 1024px) {
+  html:has(.header-actions) {
+    scroll-padding-top: 8.5rem;
+  }
+}
+
 .site-header {
   position: fixed;
   top: 0;
@@ -225,6 +232,27 @@ html {
 
   .header-menu .icon-btn {
     align-self: flex-start;
+  }
+}
+
+/* De 769 a 1024 px, logo, busca e menu não cabem em 1 linha: a busca encolhia até sobrar o ícone (63 px a 769).
+   O menu desce, e não a busca, para a ordem do Tab continuar igual à da tela. */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .header-container:has(.header-actions) {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .header-actions {
+    margin-right: 0;
+  }
+
+  .header-actions + .header-menu {
+    flex-basis: 100%;
+  }
+
+  .header-actions + .header-menu .icon-btn {
+    margin-left: auto;
   }
 }
 

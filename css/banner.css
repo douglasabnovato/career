@@ -10,6 +10,13 @@
      }
  }
 
+ /* Cabeçalho em 2 linhas (header.css): 42 px a mais, para o banner não ficar atrás dele. */
+ @media (min-width: 769px) and (max-width: 1024px) {
+     .launch-banner {
+         padding-top: 142px;
+     }
+ }
+
  .launch-banner .container {
      position: relative;
  }

@@ -1,0 +1,447 @@
+/* guias.css — área de guias e página de um guia. Usa os tokens de layout.css e o cabeçalho da página de detalhe. */
+
+/* Enquanto a Poppins não chega, a Arial entra com a largura e a altura dela: o texto não muda de linha na troca
+   (CLS de 0,27 a 1024 px antes disto). Larguras medidas com o texto do guia "Marca pessoal". Mesma solução do tools. */
+@font-face {
+  font-family: "Poppins reserva";
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans");
+  font-weight: 400;
+  size-adjust: 112.06%;
+  ascent-override: 93.70%;
+  descent-override: 31.23%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Poppins reserva";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold");
+  font-weight: 600;
+  size-adjust: 106.25%;
+  ascent-override: 98.82%;
+  descent-override: 32.94%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Poppins reserva";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold");
+  font-weight: 700;
+  size-adjust: 106.78%;
+  ascent-override: 98.33%;
+  descent-override: 32.78%;
+  line-gap-override: 0%;
+}
+
+.guia-container {
+  font-family: "Poppins", "Poppins reserva", sans-serif;
+}
+
+.guia-cabecalho {
+  max-width: 760px;
+  margin-bottom: 2rem;
+}
+
+.guia-resumo {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.guia-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-top: 1rem;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+/* Duas colunas só quando cabem o sumário e uma linha confortável de texto. */
+.guia-sumario {
+  margin-bottom: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-surface);
+}
+
+.guia-sumario summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.guia-sumario summary::after,
+.guia-resposta summary::after {
+  content: "";
+  flex: none;
+  width: 0.55em;
+  height: 0.55em;
+  margin-inline: 0.75rem 0.25rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.guia-sumario details[open] summary::after,
+.guia-resposta[open] summary::after {
+  transform: rotate(-135deg);
+}
+
+.guia-sumario ul {
+  list-style: none;
+}
+
+.guia-sumario details > ul {
+  padding: 0 0.5rem 0.75rem;
+}
+
+.guia-sumario a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.guia-sumario ul ul a {
+  color: var(--text-muted);
+  font-weight: 400;
+  font-size: 0.85rem;
+  padding-inline-start: 1.25rem;
+}
+
+.guia-sumario .guia-sumario__n4 a {
+  padding-inline-start: 2rem;
+}
+
+.guia-sumario a:hover {
+  color: var(--brand-primary);
+  background: var(--brand-soft);
+}
+
+@media (min-width: 1025px) {
+  .guia-colunas {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 760px);
+    gap: 3rem;
+    align-items: start;
+  }
+
+  .guia-sumario {
+    position: sticky;
+    top: 5.5rem;
+    max-height: calc(100vh - 7rem);
+    margin: 0;
+    overflow-y: auto;
+  }
+
+  .guia-sumario a {
+    min-height: 32px;
+  }
+}
+
+/* Texto. */
+.guia-corpo {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.guia-parte + .guia-parte {
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.guia-corpo h2 {
+  font-size: 1.7rem;
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+
+.guia-corpo h3 {
+  font-size: 1.25rem;
+  line-height: 1.35;
+  margin: 2.25rem 0 0.75rem;
+}
+
+.guia-corpo h4,
+.guia-corpo h5,
+.guia-corpo h6 {
+  font-size: 1.05rem;
+  margin: 1.75rem 0 0.5rem;
+}
+
+.guia-corpo :is(p, ul, ol, blockquote, .guia-tabela, .guia-copiavel, .guia-resposta) {
+  margin-bottom: 1rem;
+}
+
+.guia-corpo :is(li, td) p,
+.guia-corpo blockquote p:last-of-type {
+  margin-bottom: 0;
+}
+
+.guia-corpo :is(ul, ol) {
+  padding-inline-start: 1.5rem;
+}
+
+.guia-corpo li {
+  margin-bottom: 0.4rem;
+}
+
+.guia-corpo a {
+  color: var(--brand-primary);
+}
+
+.guia-corpo code {
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.guia-corpo blockquote {
+  padding: 1rem 1.25rem;
+  border-inline-start: 4px solid var(--brand-primary);
+  border-radius: 0 10px 10px 0;
+  background: var(--bg-surface);
+}
+
+.guia-copiavel {
+  position: relative;
+}
+
+.guia-corpo pre {
+  padding: 3.5rem 1.25rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-well);
+  line-height: 1.55;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.guia-corpo pre code {
+  padding: 0;
+  background: none;
+}
+
+/* O lugar do botão "Copiar" já fica reservado: quando ele chega, nada desce. */
+#modelos-para-copiar ~ blockquote.guia-copiavel {
+  padding-top: 3.5rem;
+}
+
+.guia-tabela {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.guia-tabela table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.guia-tabela :is(th, td) {
+  min-width: 7.5rem;
+  padding: 0.65rem 0.9rem;
+  text-align: start;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+
+.guia-tabela th {
+  background: var(--bg-subtle);
+}
+
+.guia-tabela tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.guia-corpo .guia-marcar {
+  padding: 0;
+  list-style: none;
+}
+
+.guia-marcar label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.guia-marcar input {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.15rem;
+  accent-color: var(--brand-primary);
+}
+
+/* Botões e respostas. */
+.guia-botao {
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-campo);
+  border-radius: 8px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.guia-botao:hover {
+  border-color: var(--brand-primary);
+  color: var(--brand-primary);
+}
+
+.guia-acoes {
+  min-height: 44px; /* o botão chega com o JavaScript, e nada desce */
+  margin-bottom: 1rem;
+}
+
+.guia-copiar {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+}
+
+.guia-resposta {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-surface);
+}
+
+.guia-resposta summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  color: var(--brand-primary);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.guia-resposta > div {
+  padding: 0.25rem 1rem 1rem;
+}
+
+.guia-resposta > div > :last-child {
+  margin-bottom: 0;
+}
+
+/* Área de guias. */
+.guia-busca {
+  max-width: 760px;
+  margin-bottom: 1.5rem;
+}
+
+.guia-busca label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.guia-busca input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--border-campo);
+  border-radius: 10px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.guia-busca input::placeholder {
+  color: var(--text-muted);
+}
+
+.guia-busca__estado {
+  min-height: 1.6em;
+  margin-top: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.guia-lista,
+.guia-resultados {
+  list-style: none;
+}
+
+.guia-lista {
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+}
+
+.guia-card {
+  height: 100%;
+}
+
+.guia-card .card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.guia-card__resumo,
+.guia-card__meta {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.guia-resultados {
+  max-width: 760px;
+  margin-bottom: 3rem;
+}
+
+.guia-resultado {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.guia-resultado:hover {
+  border-color: var(--brand-primary);
+}
+
+.guia-resultado__guia,
+.guia-resultado__trecho {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .guia-sumario,
+  .guia-botao,
+  .detalhe-voltar {
+    display: none;
+  }
+}
+
+/* Fim de guias.css */

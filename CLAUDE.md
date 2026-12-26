@@ -9,7 +9,7 @@ Site estático em JavaScript puro, sem build, no GitHub Pages (`douglasabnovato.
 
 ## Regras que não mudam
 - **Conteúdo novo entra pela API, nunca por este repositório.** O produtor do career grava em `learntech-content/content/`, e as cópias chegam aqui por `npm run copias`.
-- **Arquivos gerados, não edite à mão:** `js/good-companies.js`, `js/jobs.js`, `js/perfis-dev.js`, `js/destaques.js` e `js/curriculos.js`; `sitemap.xml`.
+- **Arquivos gerados, não edite à mão:** `js/good-companies.js`, `js/jobs.js`, `js/perfis-dev.js`, `js/destaques.js` e `js/curriculos.js`; a pasta `guias/`; `sitemap.xml`.
 - Todo `href` vindo de dado passa por `urlSegura` (`js/utils.js`).
 - **Privacidade:** nenhum dado pessoal de terceiro, nome de cliente ou link interno de ex-empregador. O Claude não lê nem cadastra segredos.
 

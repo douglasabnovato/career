@@ -54,7 +54,7 @@ export const App = {
     busca: document.querySelector("#search-input"),
     filtroCategoria: document.querySelector("#category-filter"),
     caixaFiltro: document.querySelector("#category-filter-box"),
-    navLinks: document.querySelectorAll(".nav-link"),
+    navLinks: document.querySelectorAll("button.nav-link") /* "Guias" é um link para outra página, e não uma seção */,
     titulo: document.querySelector("#section-title"),
     subtitulo: document.querySelector("#section-subtitle"),
     contador: document.querySelector("#items-counter"),

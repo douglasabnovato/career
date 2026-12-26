@@ -1,0 +1,366 @@
+<!doctype html>
+<!-- GERADO por learntech-content (npm run copias) a partir de content/career/guias/. Não edite à mão. -->
+<html lang="pt-BR" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://learntech-content.douglasabnovato.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https://learntech-content.douglasabnovato.workers.dev https://www.google.com https://*.gstatic.com; connect-src 'self' https://learntech-content.douglasabnovato.workers.dev; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <title>Consultoria em transformação digital | Career | learnTECH</title>
+
+    <meta name="description" content="O que faz quem ajuda uma organização a mudar a forma de trabalhar com tecnologia, e como começar a treinar isso com um caso pequeno." />
+
+    <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+
+    <link rel="canonical" href="https://douglasabnovato.github.io/career/guias/transformacao-digital.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Consultoria em transformação digital | Career | learnTECH" />
+    <meta property="og:description" content="O que faz quem ajuda uma organização a mudar a forma de trabalhar com tecnologia, e como começar a treinar isso com um caso pequeno." />
+    <meta property="og:url" content="https://douglasabnovato.github.io/career/guias/transformacao-digital.html" />
+    <meta property="og:image" content="https://douglasabnovato.github.io/career/public/og-image-career.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="../public/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png" />
+    <link rel="manifest" href="../public/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" /></noscript>
+
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/detalhe.css" />
+    <link rel="stylesheet" href="../css/guias.css" />
+
+    <script src="../js/tema-inicial.js"></script>
+    <!-- Em localhost, impede a janela e o envio do SDK. Tem de vir antes dele. -->
+    <script src="../js/ambiente-local.js" defer></script>
+    <!-- SDK de identificação direto no HTML (o modal costuma ser o LCP): roda logo depois do parse, sem esperar o main.js e os módulos de dados.
+         O id faz o carregarIdentificacao() do api.js não injetar de novo. -->
+    <script
+      id="learntech-sdk"
+      src="https://learntech-content.douglasabnovato.workers.dev/sdk/identificacao.js"
+      data-projeto="career"
+      data-privacidade="https://learn-tech-pied.vercel.app/privacy"
+      defer
+    ></script>
+    <script src="../js/estilos-assincronos.js" defer></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-container">
+        <div class="header-top">
+          <a href="../" class="logo" aria-label="LearnTECH Career, página inicial">
+            <img src="../assets/logo/logo-career-320.webp" alt="" width="40" height="40" />
+            <span class="brand-text">
+              Learn<span class="highlight">TECH</span>
+              <small>Career</small>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Na página de detalhe, cada item do menu volta ao catálogo já na seção escolhida. -->
+        <nav class="header-menu" id="header-menu" aria-label="Seções do catálogo">
+          <a href="../index.html" class="nav-link" data-secao="jobs">Oportunidades</a>
+          <a href="../index.html" class="nav-link" data-secao="companies">Empresas</a>
+          <a href="../index.html" class="nav-link" data-secao="profiles">Devs</a>
+          <a href="../index.html" class="nav-link" data-secao="curriculos">Currículos</a>
+          <a href="./" class="nav-link active">Guias</a>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Alternar tema claro e escuro"
+          >
+            <i class="bx bx-sun" id="theme-icon" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="detalhe-page">
+      <div class="container guia-container" data-guia="transformacao-digital">
+        <p class="sr-only" id="guia-aviso" role="status"></p>
+        <a href="./" class="detalhe-voltar">
+          <i class="bx bx-arrow-back" aria-hidden="true"></i>
+          <span>Todos os guias</span>
+        </a>
+
+        <header class="guia-cabecalho">
+          <p class="detalhe-tipo">Guia de carreira</p>
+          <h1 class="detalhe-titulo">Consultoria em transformação digital</h1>
+          <p class="guia-resumo">O que faz quem ajuda uma organização a mudar a forma de trabalhar com tecnologia, e como começar a treinar isso com um caso pequeno.</p>
+          <p class="guia-meta"><span class="badge">Caminhos</span> <span>6 min de leitura</span> <span>12 exercícios com resposta</span></p>
+        </header>
+
+        <div class="guia-colunas">
+          <nav class="guia-sumario" aria-label="Nesta página">
+            <details>
+            <summary>Nesta página</summary>
+            <ul>
+              <li>
+                <a href="#o-guia">O guia</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#o-que-a-pessoa-faz">O que a pessoa faz</a></li>
+                  <li class="guia-sumario__n3"><a href="#o-metodo-em-seis-passos">O método em seis passos</a></li>
+                  <li class="guia-sumario__n4"><a href="#1-entenda-o-negocio">1. Entenda o negócio</a></li>
+                  <li class="guia-sumario__n4"><a href="#2-siga-o-trabalho-de-verdade">2. Siga o trabalho de verdade</a></li>
+                  <li class="guia-sumario__n4"><a href="#3-separe-o-que-trava-e-o-que-ajuda">3. Separe o que trava e o que ajuda</a></li>
+                  <li class="guia-sumario__n4"><a href="#4-escolha-o-primeiro">4. Escolha o primeiro</a></li>
+                  <li class="guia-sumario__n4"><a href="#5-teste-pequeno">5. Teste pequeno</a></li>
+                  <li class="guia-sumario__n4"><a href="#6-cuide-das-pessoas">6. Cuide das pessoas</a></li>
+                  <li class="guia-sumario__n3"><a href="#duas-rotinas">Duas rotinas</a></li>
+                  <li class="guia-sumario__n3"><a href="#desenhar-os-times">Desenhar os times</a></li>
+                  <li class="guia-sumario__n3"><a href="#o-que-estudar">O que estudar</a></li>
+                  <li class="guia-sumario__n3"><a href="#como-comecar-sem-ter-o-cargo">Como começar sem ter o cargo</a></li>
+                  <li class="guia-sumario__n3"><a href="#comece-hoje-em-45-minutos">Comece hoje, em 45 minutos</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#exercicios-resolvidos">Exercícios resolvidos</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#exercicios-1-o-pedido-e-o-problema">1. O pedido e o problema</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-2-a-eficiencia-do-fluxo">2. A eficiência do fluxo</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-3-onde-mexer">3. Onde mexer</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-4-trava-ou-ajuda">4. Trava ou ajuda</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-5-a-prioridade">5. A prioridade</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-6-quando-a-conta-nao-manda">6. Quando a conta não manda</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-7-a-hipotese">7. A hipótese</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-8-quanto-da-meta">8. Quanto da meta</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-9-foi-a-mudanca">9. Foi a mudança?</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-10-quem-discorda">10. Quem discorda</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-11-a-reuniao-com-a-diretora">11. A reunião com a diretora</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-12-o-caso-na-entrevista">12. O caso na entrevista</a></li>
+                </ul>
+              </li>
+            </ul>
+            </details>
+          </nav>
+
+          <article class="guia-corpo">
+          <section class="guia-parte" aria-labelledby="o-guia">
+            <h2 id="o-guia">O guia</h2>
+<p>Transformação digital <strong>não é comprar um sistema</strong>. É mudar como o trabalho acontece para que o cliente receba algo melhor. A tecnologia é uma das partes.</p>
+<h3 id="o-que-a-pessoa-faz">O que a pessoa faz</h3>
+<ul>
+<li>entende o negócio antes de propor;</li>
+<li>mostra onde o trabalho para;</li>
+<li>ajuda a escolher <strong>o que vem primeiro</strong>;</li>
+<li>organiza times e reuniões em torno do resultado;</li>
+<li>mede, corrige e ensina até a organização andar sozinha.</li>
+</ul>
+<p>Quem consulta não decide no lugar do cliente. Traz fatos, opções e uma recomendação.</p>
+<h3 id="o-metodo-em-seis-passos">O método em seis passos</h3>
+<h4 id="1-entenda-o-negocio">1. Entenda o negócio</h4>
+<p>Quem é o cliente do cliente? O que ele paga para resolver? Como entra o dinheiro? Uma página basta. Monte também um <strong>glossário</strong>: se &quot;pedido&quot; quer dizer duas coisas em dois setores, o sistema vai nascer confuso.</p>
+<h4 id="2-siga-o-trabalho-de-verdade">2. Siga o trabalho de verdade</h4>
+<p>Acompanhe <strong>um</strong> pedido, do começo ao fim, com quem o faz. Anote quanto tempo alguém trabalha nele e quanto tempo ele fica parado:</p>
+<p>eficiência do fluxo = tempo de trabalho ÷ tempo total</p>
+<p>É comum achar muito mais espera que trabalho. Acelerar a parte rápida não ajuda.</p>
+<h4 id="3-separe-o-que-trava-e-o-que-ajuda">3. Separe o que trava e o que ajuda</h4>
+<div class="guia-tabela" role="region" aria-label="Tabela: 3. Separe o que trava e o que ajuda: Trava, Ajuda" tabindex="0"><table>
+<thead><tr><th scope="col">Trava</th><th scope="col">Ajuda</th></tr></thead>
+<tbody>
+<tr><td>só uma pessoa aprova</td><td>uma chefia que quer mudar</td></tr>
+<tr><td>dados em três planilhas</td><td>um time que já testou algo</td></tr>
+<tr><td>medo de perder o emprego</td><td>uma data que importa a todos</td></tr>
+</tbody></table></div>
+<p>Cada trava precisa de um dono e de um próximo passo.</p>
+<h4 id="4-escolha-o-primeiro">4. Escolha o primeiro</h4>
+<p>Dê a cada ideia um valor (1 a 5), quantas pessoas alcança por mês e o esforço em semanas:</p>
+<p>prioridade = valor × alcance ÷ esforço</p>
+<p>As notas são palpites. A conta serve para <strong>conversar</strong>, e não para obedecer. Obrigação legal ou risco grave passa na frente.</p>
+<h4 id="5-teste-pequeno">5. Teste pequeno</h4>
+<p>Planejar, fazer, conferir, ajustar: o ciclo <strong>PDCA</strong>. Escreva antes:</p>
+<blockquote class="guia-copiavel"><p>Acreditamos que [mudança] vai fazer [número] ir de [hoje] para [meta] até [data]. Se não chegar a [mínimo], paramos e revemos.</p></blockquote>
+<h4 id="6-cuide-das-pessoas">6. Cuide das pessoas</h4>
+<ol>
+<li>Diga <strong>por que</strong> mudar, com um exemplo do dia delas.</li>
+<li>Convide para o teste quem faz o trabalho, inclusive quem discorda.</li>
+<li>Ensine na hora do uso.</li>
+<li>Diga o que <strong>não</strong> vai mudar.</li>
+<li>Não prometa o que não depende de você. Se há risco para empregos, a chefia precisa falar com franqueza.</li>
+</ol>
+<h3 id="duas-rotinas">Duas rotinas</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Duas rotinas: Operacional, Executiva" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Operacional</th><th scope="col">Executiva</th></tr></thead>
+<tbody>
+<tr><td>Quando</td><td>toda semana, 30 min</td><td>todo mês, 45 min</td></tr>
+<tr><td>Quem</td><td>quem faz</td><td>quem decide</td></tr>
+<tr><td>Pergunta</td><td>o que travou?</td><td>continuamos, mudamos ou paramos?</td></tr>
+<tr><td>Sai com</td><td>dono e data</td><td>uma decisão escrita</td></tr>
+</tbody></table></div>
+<p>Se a reunião executiva não termina com uma decisão, ela era um relatório. Mande por escrito.</p>
+<h3 id="desenhar-os-times">Desenhar os times</h3>
+<p>Um time que depende de quatro outros espera quatro vezes. Prefira times que cuidam de um <strong>serviço inteiro</strong> para um público: &quot;agendamento&quot;, e não &quot;banco de dados&quot;.</p>
+<ul>
+<li>Junte as pessoas que precisam conversar todo dia.</li>
+<li>Dê a cada serviço um dono claro.</li>
+<li>Separe o que é comum a todos, como acesso e pagamento, quando houver mais de um time usando.</li>
+<li>Mude um time por vez.</li>
+</ul>
+<p>Essa ideia aparece com nomes como <em>domínios de negócio</em> e <em>topologia de times</em>. Entenda o problema antes de usar a palavra.</p>
+<h3 id="o-que-estudar">O que estudar</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: O que estudar: Tema, Prova que você pode criar" tabindex="0"><table>
+<thead><tr><th scope="col">Tema</th><th scope="col">Prova que você pode criar</th></tr></thead>
+<tbody>
+<tr><td>Processos</td><td>o desenho de um fluxo real, com tempos</td></tr>
+<tr><td>Métodos ágeis</td><td>um quadro usado por 4 semanas</td></tr>
+<tr><td>Modelos de negócio</td><td>uma página sobre um comércio do bairro</td></tr>
+<tr><td>Dados</td><td>um painel com 3 números e o que decidir com eles</td></tr>
+<tr><td>Gestão da mudança</td><td>o plano de conversa de uma mudança pequena</td></tr>
+<tr><td>O setor do cliente</td><td>um glossário com 30 termos</td></tr>
+</tbody></table></div>
+<h3 id="como-comecar-sem-ter-o-cargo">Como começar sem ter o cargo</h3>
+<p>Ajude um lugar pequeno: uma associação, uma loja, a escola. Peça licença, combine o que pode ser contado e não leve dados de clientes. Um processo, um mês, um número antes e depois. <strong>Isso vira a sua história de entrevista.</strong></p>
+<h3 id="comece-hoje-em-45-minutos">Comece hoje, em 45 minutos</h3>
+<ul class="guia-marcar">
+<li><label><input type="checkbox" /> <span>Escolhi um processo que conheço.</span></label></li>
+<li><label><input type="checkbox" /> <span>Desenhei os passos e anotei as esperas.</span></label></li>
+<li><label><input type="checkbox" /> <span>Escrevi uma hipótese com número e data.</span></label></li>
+</ul>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="exercicios-resolvidos">
+            <h2 id="exercicios-resolvidos">Exercícios resolvidos</h2>
+            <div class="guia-acoes"></div>
+<p><strong>O caso: a clínica de bairro.</strong> Ele é inventado.</p>
+<blockquote class="guia-copiavel"><p>Uma clínica marca consultas por telefone. A atendente anota no caderno, passa para uma planilha no fim do dia e liga para confirmar. Cada marcação toma 2 horas de trabalho somadas e leva 5 dias úteis, de 8 horas, até ser confirmada. A diretora quer &quot;um aplicativo&quot;.</p></blockquote>
+<h3 id="exercicios-1-o-pedido-e-o-problema">1. O pedido e o problema</h3>
+<p><strong>Enunciado.</strong> O que você pergunta antes de falar em aplicativo?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 1</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;O que acontece hoje que a senhora quer que deixe de acontecer?&quot; Talvez sejam faltas, demora ou ligações perdidas. Cada uma pede uma solução diferente.</p>
+</div></details>
+<h3 id="exercicios-2-a-eficiencia-do-fluxo">2. A eficiência do fluxo</h3>
+<p><strong>Enunciado.</strong> Qual é a eficiência da marcação?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 2</span></summary><div>
+<p><strong>Resolução.</strong> 5 dias × 8 horas = 40 horas. 2 ÷ 40 = 5%.</p>
+<p><strong>Resposta:</strong> 5%. Em 95% do tempo, o pedido espera.</p>
+</div></details>
+<h3 id="exercicios-3-onde-mexer">3. Onde mexer</h3>
+<p><strong>Enunciado.</strong> Um fornecedor promete cortar o trabalho pela metade. A espera continua igual. Quanto cai o tempo total?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 3</span></summary><div>
+<p><strong>Resolução.</strong> O total era 40: 2 de trabalho e 38 de espera. Passa a 1 + 38 = 39.</p>
+<p><strong>Resposta:</strong> 1 hora, ou 2,5%. É melhor atacar a espera, por exemplo confirmando na hora da ligação.</p>
+</div></details>
+<h3 id="exercicios-4-trava-ou-ajuda">4. Trava ou ajuda</h3>
+<p><strong>Enunciado.</strong> Classifique: (a) só a diretora libera horários; (b) a atendente já usa mensagens no celular; (c) cada médico tem a própria agenda; (d) a clínica vai mudar de endereço em junho.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 4</span></summary><div>
+<p><strong>Resposta:</strong> (a) e (c) travam. (b) ajuda. (d) pode ser os dois: toma tempo, mas dá uma boa data para começar do jeito novo.</p>
+</div></details>
+<h3 id="exercicios-5-a-prioridade">5. A prioridade</h3>
+<p><strong>Enunciado.</strong> Ideias: <em>confirmação por mensagem</em> (valor 3, alcance 200, esforço 4 semanas); <em>agenda única</em> (valor 5, alcance 50, esforço 2); <em>aplicativo</em> (valor 2, alcance 400, esforço 8). Calcule.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 5</span></summary><div>
+<p><strong>Resolução.</strong> 3 × 200 ÷ 4 = 150. 5 × 50 ÷ 2 = 125. 2 × 400 ÷ 8 = 100.</p>
+<p><strong>Resposta:</strong> confirmação, agenda, aplicativo.</p>
+</div></details>
+<h3 id="exercicios-6-quando-a-conta-nao-manda">6. Quando a conta não manda</h3>
+<p><strong>Enunciado.</strong> A confirmação depende de a agenda estar certa. A ordem muda?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 6</span></summary><div>
+<p><strong>Resposta:</strong> sim. A agenda única vem primeiro, porque a outra precisa dela. A conta não enxerga dependências.</p>
+</div></details>
+<h3 id="exercicios-7-a-hipotese">7. A hipótese</h3>
+<p><strong>Enunciado.</strong> Escreva a hipótese da agenda única.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 7</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Acreditamos que uma agenda única vai fazer o tempo de confirmação ir de 5 para 2 dias até 30 de abril. Se ficar acima de 4, paramos e revemos.&quot;</p>
+</div></details>
+<h3 id="exercicios-8-quanto-da-meta">8. Quanto da meta</h3>
+<p><strong>Enunciado.</strong> Em outra clínica, a espera média era de 10 dias, e a meta, 6. Chegou a 7. Quanto da melhora prometida foi alcançada?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 8</span></summary><div>
+<p><strong>Resolução.</strong> Queria-se reduzir 4 dias. Reduziram-se 3. 3 ÷ 4 = 75%.</p>
+<p><strong>Resposta:</strong> 75%. Diga os dois lados: melhorou 3 dias e falta 1.</p>
+</div></details>
+<h3 id="exercicios-9-foi-a-mudanca">9. Foi a mudança?</h3>
+<p><strong>Enunciado.</strong> As faltas caíram no mês do teste, que teve menos chuva e um feriado a menos. O que dizer à diretora?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 9</span></summary><div>
+<p><strong>Resposta:</strong> que caíram, e que ainda não dá para garantir a causa. Compare com o mesmo mês do ano anterior ou com um médico que não entrou no teste, e meça mais um mês.</p>
+</div></details>
+<h3 id="exercicios-10-quem-discorda">10. Quem discorda</h3>
+<p><strong>Enunciado.</strong> A atendente diz: &quot;Isso não vai funcionar.&quot; O que você faz?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 10</span></summary><div>
+<p><strong>Resposta possível:</strong> pergunta: &quot;O que você já viu dar errado?&quot; Ela conhece casos que o desenho não mostra. Convide-a para testar e registre o que ela apontou, com o que foi feito.</p>
+</div></details>
+<h3 id="exercicios-11-a-reuniao-com-a-diretora">11. A reunião com a diretora</h3>
+<p><strong>Enunciado.</strong> Você tem 5 minutos. O que mostra?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 11</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;A confirmação caiu de 5 para 3 dias; a meta é 2. O que trava é a agenda de um médico. Recomendo incluí-lo em maio. A senhora autoriza?&quot; Número, trava, recomendação e <strong>uma</strong> decisão.</p>
+</div></details>
+<h3 id="exercicios-12-o-caso-na-entrevista">12. O caso na entrevista</h3>
+<p><strong>Enunciado.</strong> Conte um caso seu em quatro frases, sem revelar o cliente.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 12</span></summary><div>
+<p><strong>Resposta possível, com o caso inventado:</strong> &quot;Uma clínica levava 5 dias para confirmar consultas. Acompanhei o trabalho e vi que quase tudo era espera. Testamos uma agenda única. O prazo caiu para 3 dias, e a meta de 2 ainda não foi alcançada.&quot; Troque por um caso <strong>real</strong> seu. Sem um, faça o pequeno projeto do guia antes.</p>
+</div></details>
+          </section>
+
+          <p class="detalhe-atualizado">Atualizado em <time datetime="2026-12-26">26/12/2026</time></p>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo">
+              <img src="../assets/logo/logo-career-320.webp" alt="" loading="lazy" width="40" height="40" />
+              <span class="brand-text">Learn<span class="highlight">TECH</span></span>
+            </div>
+            <p>Curadoria estratégica de carreira e oportunidades para o ecossistema dev.</p>
+            <p class="footer-conheca"><a href="https://learn-tech-pied.vercel.app/conheca" target="_blank" rel="noopener noreferrer">Conheça o learnTECH<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+
+          <div class="footer-social-section">
+            <span class="social-label">Contato</span>
+            <div class="footer-socials">
+              <a href="https://github.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
+                <i class="bx bxl-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/douglasabnovato/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)">
+                <i class="bx bxl-linkedin-square" aria-hidden="true"></i>
+              </a>
+              <a href="https://instagram.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)">
+                <i class="bx bxl-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; <span id="year"></span> learnTECH. Todos os direitos reservados.</p>
+          <div class="tech-stack">
+            <span>Career, feito com </span>
+            <span class="stack-highlight">HTML + CSS + JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/guias.js"></script>
+  </body>
+</html>

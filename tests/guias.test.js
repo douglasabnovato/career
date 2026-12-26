@@ -27,6 +27,18 @@ test("todo arquivo local citado existe, e toda âncora tem destino", () => {
   }
 });
 
+test("os links entre guias e para os dados levam a arquivo e âncora que existem", () => {
+  let n = 0;
+  for (const p of paginas) {
+    for (const [, arquivo, ancora] of ler(`guias/${p}`).matchAll(/href="([a-z0-9-]+\.(?:html|csv))(?:#([^"]+))?"/g)) {
+      assert.ok(existsSync(new URL(`../guias/${arquivo}`, import.meta.url)), `${p}: ${arquivo}`);
+      if (ancora) assert.ok(ler(`guias/${arquivo}`).includes(`id="${ancora}"`), `${p}: ${arquivo}#${ancora}`);
+      n++;
+    }
+  }
+  assert.ok(n >= 10);
+});
+
 test("cada trecho da busca leva a um título que existe na página", () => {
   for (const g of guias) {
     const html = ler(`guias/${g.slug}.html`);
@@ -44,6 +56,16 @@ test("a CSP é a mesma do detalhe, sem script inline nem on*", () => {
     for (const [tag] of html.matchAll(/<script\b[^>]*>/g)) assert.match(tag, /\ssrc="/, `${p}: ${tag}`);
     assert.doesNotMatch(html, /\son[a-z]+="/, p);
   }
+});
+
+test("toda variável usada em guias.css existe no site", () => {
+  /* Variável que não existe derruba a regra inteira, sem aviso: a sombra da tabela sumiu assim. */
+  const tudo = readdirSync(new URL("../css/", import.meta.url))
+    .map((n) => ler(`css/${n}`))
+    .join("\n");
+  const usadas = new Set([...ler("css/guias.css").matchAll(/var\((--[\w-]+)\)/g)].map((m) => m[1]));
+  assert.ok(usadas.size > 5);
+  for (const v of usadas) assert.match(tudo, new RegExp(`^\\s*${v}:`, "m"), v);
 });
 
 test("a home e o detalhe levam aos guias, e o app não trata o link como seção", () => {

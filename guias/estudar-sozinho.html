@@ -1,0 +1,616 @@
+<!doctype html>
+<!-- GERADO por learntech-content (npm run copias) a partir de content/career/guias/. Não edite à mão. -->
+<html lang="pt-BR" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://learntech-content.douglasabnovato.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https://learntech-content.douglasabnovato.workers.dev https://www.google.com https://*.gstatic.com; connect-src 'self' https://learntech-content.douglasabnovato.workers.dev; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <title>Como estudar sozinho, com pouco tempo | Career | learnTECH</title>
+
+    <meta name="description" content="Um guia para quem estuda sozinho, com pouco tempo, para uma prova, um concurso ou um teste de vaga." />
+
+    <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+
+    <link rel="canonical" href="https://douglasabnovato.github.io/career/guias/estudar-sozinho.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Como estudar sozinho, com pouco tempo | Career | learnTECH" />
+    <meta property="og:description" content="Um guia para quem estuda sozinho, com pouco tempo, para uma prova, um concurso ou um teste de vaga." />
+    <meta property="og:url" content="https://douglasabnovato.github.io/career/guias/estudar-sozinho.html" />
+    <meta property="og:image" content="https://douglasabnovato.github.io/career/public/og-image-career.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="../public/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png" />
+    <link rel="manifest" href="../public/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" /></noscript>
+
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/detalhe.css" />
+    <link rel="stylesheet" href="../css/guias.css" />
+
+    <script src="../js/tema-inicial.js"></script>
+    <!-- Em localhost, impede a janela e o envio do SDK. Tem de vir antes dele. -->
+    <script src="../js/ambiente-local.js" defer></script>
+    <!-- SDK de identificação direto no HTML (o modal costuma ser o LCP): roda logo depois do parse, sem esperar o main.js e os módulos de dados.
+         O id faz o carregarIdentificacao() do api.js não injetar de novo. -->
+    <script
+      id="learntech-sdk"
+      src="https://learntech-content.douglasabnovato.workers.dev/sdk/identificacao.js"
+      data-projeto="career"
+      data-privacidade="https://learn-tech-pied.vercel.app/privacy"
+      defer
+    ></script>
+    <script src="../js/estilos-assincronos.js" defer></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-container">
+        <div class="header-top">
+          <a href="../" class="logo" aria-label="LearnTECH Career, página inicial">
+            <img src="../assets/logo/logo-career-320.webp" alt="" width="40" height="40" />
+            <span class="brand-text">
+              Learn<span class="highlight">TECH</span>
+              <small>Career</small>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Na página de detalhe, cada item do menu volta ao catálogo já na seção escolhida. -->
+        <nav class="header-menu" id="header-menu" aria-label="Seções do catálogo">
+          <a href="../index.html" class="nav-link" data-secao="jobs">Oportunidades</a>
+          <a href="../index.html" class="nav-link" data-secao="companies">Empresas</a>
+          <a href="../index.html" class="nav-link" data-secao="profiles">Devs</a>
+          <a href="../index.html" class="nav-link" data-secao="curriculos">Currículos</a>
+          <a href="./" class="nav-link active">Guias</a>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Alternar tema claro e escuro"
+          >
+            <i class="bx bx-sun" id="theme-icon" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="detalhe-page">
+      <div class="container guia-container" data-guia="estudar-sozinho">
+        <p class="sr-only" id="guia-aviso" role="status"></p>
+        <a href="./" class="detalhe-voltar">
+          <i class="bx bx-arrow-back" aria-hidden="true"></i>
+          <span>Todos os guias</span>
+        </a>
+
+        <header class="guia-cabecalho">
+          <p class="detalhe-tipo">Guia de carreira</p>
+          <h1 class="detalhe-titulo">Como estudar sozinho, com pouco tempo</h1>
+          <p class="guia-resumo">Um guia para quem estuda sozinho, com pouco tempo, para uma prova, um concurso ou um teste de vaga.</p>
+          <p class="guia-meta"><span class="badge">Estudo</span> <span>15 min de leitura</span> <span>30 exercícios com resposta</span></p>
+        </header>
+
+        <div class="guia-colunas">
+          <nav class="guia-sumario" aria-label="Nesta página">
+            <details>
+            <summary>Nesta página</summary>
+            <ul>
+              <li>
+                <a href="#o-guia">O guia</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#o-que-funciona">O que funciona</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-1-conheca-a-prova">Passo 1. Conheça a prova</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-2-descubra-onde-voce-esta">Passo 2. Descubra onde você está</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-3-escolha-a-ordem">Passo 3. Escolha a ordem</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-4-monte-a-semana">Passo 4. Monte a semana</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-5-estude-em-tres-tempos">Passo 5. Estude em três tempos</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-6-volte-no-dia-certo">Passo 6. Volte no dia certo</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-7-trate-o-erro-como-materia">Passo 7. Trate o erro como matéria</a></li>
+                  <li class="guia-sumario__n3"><a href="#um-exemplo-do-comeco-ao-fim">Um exemplo do começo ao fim</a></li>
+                  <li class="guia-sumario__n3"><a href="#redacao">Redação</a></li>
+                  <li class="guia-sumario__n3"><a href="#para-programacao">Para programação</a></li>
+                  <li class="guia-sumario__n3"><a href="#comece-hoje-em-20-minutos">Comece hoje, em 20 minutos</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#modelos-para-copiar">Modelos para copiar</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#modelos-1-semana">1. Semana</a></li>
+                  <li class="guia-sumario__n3"><a href="#modelos-2-diagnostico">2. Diagnóstico</a></li>
+                  <li class="guia-sumario__n3"><a href="#modelos-3-conceitos">3. Conceitos</a></li>
+                  <li class="guia-sumario__n3"><a href="#modelos-4-resumo-de-memoria">4. Resumo de memória</a></li>
+                  <li class="guia-sumario__n3"><a href="#modelos-5-redacao">5. Redação</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#exercicios-resolvidos">Exercícios resolvidos</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#exercicios-metodo">Método</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-1-o-tempo-por-questao">1. O tempo por questão</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-2-a-semana-possivel">2. A semana possível</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-3-a-ordem-de-estudo">3. A ordem de estudo</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-4-as-datas-das-voltas">4. As datas das voltas</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-5-reler-ou-testar">5. Reler ou testar</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-6-a-causa-do-erro">6. A causa do erro</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-7-o-plano-que-nao-cabe">7. O plano que não cabe</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-8-misturar-assuntos">8. Misturar assuntos</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-redacao">Redação</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-9-a-tese">9. A tese</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-10-e-dai">10. E daí?</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-11-o-fato-solto">11. O fato solto</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-12-a-ligacao">12. A ligação</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-13-a-proposta-completa">13. A proposta completa</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-matematica">Matemática</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-14-funcao-afim">14. Função afim</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-15-produto-cartesiano">15. Produto cartesiano</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-16-progressao-aritmetica">16. Progressão aritmética</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-17-progressao-geometrica">17. Progressão geométrica</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-18-porcentagens-seguidas">18. Porcentagens seguidas</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-19-juros">19. Juros</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-20-media-com-pesos">20. Média com pesos</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-21-contagem">21. Contagem</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-22-probabilidade">22. Probabilidade</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-23-logaritmo">23. Logaritmo</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-24-geometria-trigonometria-e-determinantes">24. Geometria, trigonometria e determinantes</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-outras-materias">Outras matérias</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-25-fisica-calor">25. Física: calor</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-26-fisica-dilatacao">26. Física: dilatação</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-27-biologia-energia-na-cadeia">27. Biologia: energia na cadeia</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-28-biologia-evolucao">28. Biologia: evolução</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-29-geografia-energia">29. Geografia: energia</a></li>
+                  <li class="guia-sumario__n4"><a href="#exercicios-30-historia-e-literatura-ligar-as-ideias">30. História e Literatura: ligar as ideias</a></li>
+                </ul>
+              </li>
+            </ul>
+            </details>
+          </nav>
+
+          <article class="guia-corpo">
+          <section class="guia-parte" aria-labelledby="o-guia">
+            <h2 id="o-guia">O guia</h2>
+<p>Estudar bem não é ler mais. É <strong>tentar lembrar, errar cedo e voltar no dia certo</strong>. Este guia transforma isso em 7 passos.</p>
+<h3 id="o-que-funciona">O que funciona</h3>
+<p>Uma <a href="https://www.psychologicalscience.org/journals/pspi/1529100612453266/" target="_blank" rel="noopener noreferrer">revisão de pesquisas de 2013<span class="sr-only"> (abre em nova aba)</span></a> comparou dez técnicas comuns. O resultado surpreende quem gosta de marca-texto:</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: O que funciona: Utilidade, Técnicas, Na prática" tabindex="0"><table>
+<thead><tr><th scope="col">Utilidade</th><th scope="col">Técnicas</th><th scope="col">Na prática</th></tr></thead>
+<tbody>
+<tr><td><strong>Alta</strong></td><td>testar a si mesmo; espaçar os estudos</td><td>fechar o caderno e responder; voltar outro dia</td></tr>
+<tr><td><strong>Moderada</strong></td><td>perguntar &quot;por quê?&quot;; explicar para si; misturar assuntos</td><td>dizer em voz alta o motivo de cada passo</td></tr>
+<tr><td><strong>Baixa</strong></td><td>reler, grifar, resumir</td><td>dão sensação de saber, mas ajudam pouco sozinhas</td></tr>
+</tbody></table></div>
+<p>Baixa não quer dizer proibido. O resumo ajuda quando vira pergunta: escreva-o <strong>de memória</strong> e depois confira.</p>
+<h3 id="passo-1-conheca-a-prova">Passo 1. Conheça a prova</h3>
+<p>Antes de abrir o livro, responda:</p>
+<ol>
+<li>O que cai? Procure o edital ou a descrição da vaga.</li>
+<li>Quanto vale cada parte? Uma matéria de peso 4 merece mais horas que uma de peso 1.</li>
+<li>Qual é o formato? Múltipla escolha, texto, código ou conversa?</li>
+<li>Quanto tempo por questão?</li>
+</ol>
+<p>O tempo muda o treino. Com 90 questões e 5 horas, são 3 min 20 s por questão, sem contar a marcação do cartão.</p>
+<p><strong>Atenção ao chute.</strong> Algumas provas usam a teoria de resposta ao item. Nelas, acertar as difíceis e errar as fáceis vale menos do que o contrário. A estratégia é garantir primeiro as fáceis e as médias.</p>
+<h3 id="passo-2-descubra-onde-voce-esta">Passo 2. Descubra onde você está</h3>
+<p>Liste os assuntos e faça <strong>3 questões de cada um, sem estudar antes</strong>. Marque:</p>
+<ul>
+<li><strong>Verde:</strong> 3 acertos. Só revisar.</li>
+<li><strong>Amarelo:</strong> 1 ou 2 acertos. Praticar.</li>
+<li><strong>Vermelho:</strong> nenhum acerto. Estudar a teoria e praticar.</li>
+</ul>
+<p>A nota ruim aqui é boa notícia: ela mostra onde uma hora rende mais.</p>
+<h3 id="passo-3-escolha-a-ordem">Passo 3. Escolha a ordem</h3>
+<p>Dê a cada assunto dois números e multiplique:</p>
+<p><strong>prioridade = peso na prova × dificuldade</strong> (verde 1, amarelo 2, vermelho 3)</p>
+<p>Comece pela maior. Em caso de empate, escolha o assunto que serve de base para outro.</p>
+<h3 id="passo-4-monte-a-semana">Passo 4. Monte a semana</h3>
+<ol>
+<li>Marque primeiro o que não muda: trabalho, sono, refeições, família e exercício.</li>
+<li>Veja o que sobra e use <strong>no máximo 80%</strong>. O resto absorve os imprevistos.</li>
+<li>Divida em blocos de 25 a 50 minutos, com pausa.</li>
+<li>Em cada dia, ponha um assunto difícil e um que você já domina.</li>
+<li>Deixe um bloco livre no fim da semana para o que atrasou.</li>
+</ol>
+<p><strong>Começou depois dos outros?</strong> Não tente ver tudo. Refaça o passo 3, fique com a metade de cima da lista e aceite por escrito o que vai ficar de fora.</p>
+<h3 id="passo-5-estude-em-tres-tempos">Passo 5. Estude em três tempos</h3>
+<p>Um bloco de 45 minutos:</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Passo 5. Estude em três tempos: Tempo, O que fazer" tabindex="0"><table>
+<thead><tr><th scope="col">Tempo</th><th scope="col">O que fazer</th></tr></thead>
+<tbody>
+<tr><td>5 min</td><td>responder de memória: o que lembro da última vez?</td></tr>
+<tr><td>25 min</td><td>assunto novo, com <strong>pausa a cada ideia</strong> para explicá-la com as suas palavras</td></tr>
+<tr><td>15 min</td><td>questões, com o caderno fechado</td></tr>
+</tbody></table></div>
+<p>O celular fica em outro cômodo. Se a vontade de parar vier, combine só mais 5 minutos. Começar costuma ser a parte mais difícil.</p>
+<h3 id="passo-6-volte-no-dia-certo">Passo 6. Volte no dia certo</h3>
+<p>Quando o assunto terminar, já marque as voltas: <strong>1, 3, 7, 15 e 30 dias</strong> depois. Os números exatos importam menos do que espaçar.</p>
+<p>Em cada volta, responda primeiro e só depois abra o caderno. Errou? O assunto volta para o dia seguinte.</p>
+<h3 id="passo-7-trate-o-erro-como-materia">Passo 7. Trate o erro como matéria</h3>
+<p>Anote cada erro em uma linha, com a causa:</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Passo 7. Trate o erro como matéria: Causa, O que fazer" tabindex="0"><table>
+<thead><tr><th scope="col">Causa</th><th scope="col">O que fazer</th></tr></thead>
+<tbody>
+<tr><td><strong>Não sabia</strong></td><td>voltar à teoria</td></tr>
+<tr><td><strong>Sabia e confundi</strong></td><td>escrever a diferença entre as duas ideias</td></tr>
+<tr><td><strong>Li mal</strong></td><td>grifar o que a pergunta pede, antes de resolver</td></tr>
+<tr><td><strong>Faltou tempo</strong></td><td>treinar com relógio</td></tr>
+</tbody></table></div>
+<p>No fim da semana, conte as causas. A mais frequente decide a semana seguinte.</p>
+<h3 id="um-exemplo-do-comeco-ao-fim">Um exemplo do começo ao fim</h3>
+<p>Uma leitora fictícia tem <strong>6 horas por semana</strong> e uma prova em 4 semanas.</p>
+<p><strong>Passos 1 a 3:</strong></p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Um exemplo do começo ao fim: Assunto, Peso, Cor, Prioridade" tabindex="0"><table>
+<thead><tr><th scope="col">Assunto</th><th scope="col">Peso</th><th scope="col">Cor</th><th scope="col">Prioridade</th></tr></thead>
+<tbody>
+<tr><td>Porcentagem</td><td>3</td><td>amarelo (2)</td><td>6</td></tr>
+<tr><td>Funções</td><td>3</td><td>vermelho (3)</td><td><strong>9</strong></td></tr>
+<tr><td>Interpretação de texto</td><td>4</td><td>verde (1)</td><td>4</td></tr>
+<tr><td>Redação</td><td>4</td><td>amarelo (2)</td><td><strong>8</strong></td></tr>
+</tbody></table></div>
+<p><strong>Passo 4:</strong> 80% de 6 horas são 4 h 48 min. Dá 6 blocos de 45 minutos, que somam 4 h 30 min.</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Um exemplo do começo ao fim: Dia, Bloco" tabindex="0"><table>
+<thead><tr><th scope="col">Dia</th><th scope="col">Bloco</th></tr></thead>
+<tbody>
+<tr><td>Segunda</td><td>Funções</td></tr>
+<tr><td>Terça</td><td>Redação: planejar e escrever a introdução</td></tr>
+<tr><td>Quarta</td><td>Funções</td></tr>
+<tr><td>Quinta</td><td>Porcentagem</td></tr>
+<tr><td>Sábado</td><td>Redação completa e, depois da pausa, Interpretação</td></tr>
+<tr><td>Domingo</td><td>livre, para o que atrasou</td></tr>
+</tbody></table></div>
+<p><strong>Passos 5 a 7:</strong> depois de uma semana, ela anotou 9 erros: 5 por leitura apressada, 3 por não saber e 1 por falta de tempo. Na semana 2, ela não aumenta as horas. Passa a sublinhar o que cada pergunta pede.</p>
+<h3 id="redacao">Redação</h3>
+<p>O texto dissertativo-argumentativo defende <strong>um ponto de vista</strong> com razões. O Enem avalia <a href="https://agenciagov.ebc.com.br/noticias/202609/enem-2026-cartilha-da-redacao-esta-disponivel-1" target="_blank" rel="noopener noreferrer">cinco competências, com até 200 pontos cada<span class="sr-only"> (abre em nova aba)</span></a> (regra de 2026): norma escrita, compreensão do tema, argumentação, ligação entre as partes e proposta de intervenção.</p>
+<p><strong>Planeje em 10 minutos, antes de escrever:</strong></p>
+<ol>
+<li>Sublinhe as palavras do tema que você <strong>não pode ignorar</strong>.</li>
+<li>Escreva a tese em uma frase: <em>eu defendo que… porque… e porque…</em></li>
+<li>Cada &quot;porque&quot; vira um parágrafo.</li>
+<li>Em cada parágrafo: a ideia, a explicação, um exemplo que você sabe ser verdadeiro e a volta à tese.</li>
+<li>Na conclusão, diga <strong>quem</strong> faz <strong>o quê</strong>, <strong>como</strong> e <strong>para quê</strong>.</li>
+</ol>
+<p><strong>Três defeitos comuns nas redações comentadas:</strong></p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Redação: Defeito, Conserto" tabindex="0"><table>
+<thead><tr><th scope="col">Defeito</th><th scope="col">Conserto</th></tr></thead>
+<tbody>
+<tr><td>O fato histórico aparece solto no começo</td><td>uma frase que ligue o fato ao tema de hoje</td></tr>
+<tr><td>O argumento é citado e abandonado</td><td>perguntar &quot;e daí?&quot; até chegar à consequência</td></tr>
+<tr><td>Frases empilhadas, sem ligação</td><td>dizer a relação: causa, contraste, soma ou conclusão</td></tr>
+</tbody></table></div>
+<p>O mesmo esqueleto serve para uma resposta escrita em processo seletivo: posição, razões, exemplo e próximo passo.</p>
+<h3 id="para-programacao">Para programação</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Para programação: Na escola, No código" tabindex="0"><table>
+<thead><tr><th scope="col">Na escola</th><th scope="col">No código</th></tr></thead>
+<tbody>
+<tr><td>Fechar o caderno e responder</td><td>reescrever a função sem olhar</td></tr>
+<tr><td>Caderno de erros</td><td>lista de defeitos, com causa e conserto</td></tr>
+<tr><td>Explicar com as suas palavras</td><td>escrever o README do que você fez</td></tr>
+<tr><td>Prova antiga com relógio</td><td>exercício cronometrado, sem pesquisar</td></tr>
+</tbody></table></div>
+<h3 id="comece-hoje-em-20-minutos">Comece hoje, em 20 minutos</h3>
+<ul class="guia-marcar">
+<li><label><input type="checkbox" /> <span>Escrevi qual é a prova e a data.</span></label></li>
+<li><label><input type="checkbox" /> <span>Listei 5 assuntos e fiz 3 questões de um deles.</span></label></li>
+<li><label><input type="checkbox" /> <span>Marquei o primeiro bloco da semana.</span></label></li>
+<li><label><input type="checkbox" /> <span>Marquei a primeira volta, para amanhã.</span></label></li>
+</ul>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="modelos-para-copiar">
+            <h2 id="modelos-para-copiar">Modelos para copiar</h2>
+<p>Copie para o caderno, para uma planilha ou para um arquivo de texto.</p>
+<h3 id="modelos-1-semana">1. Semana</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: 1. Semana: Seg, Ter, Qua, Qui, Sex, Sáb, Dom" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Seg</th><th scope="col">Ter</th><th scope="col">Qua</th><th scope="col">Qui</th><th scope="col">Sex</th><th scope="col">Sáb</th><th scope="col">Dom</th></tr></thead>
+<tbody>
+<tr><td>Fixo (trabalho, sono, família)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Bloco 1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Bloco 2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Voltas do dia</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Horas livres:</strong> ___ × 0,8 = ___ horas para planejar</li>
+<li><strong>No domingo:</strong> o que funcionou? O que sai da próxima semana?</li>
+</ul>
+<h3 id="modelos-2-diagnostico">2. Diagnóstico</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: 2. Diagnóstico: Assunto, Peso, Acertos em 3, Cor, Prioridade, Última volta" tabindex="0"><table>
+<thead><tr><th scope="col">Assunto</th><th scope="col">Peso</th><th scope="col">Acertos em 3</th><th scope="col">Cor</th><th scope="col">Prioridade</th><th scope="col">Última volta</th></tr></thead>
+<tbody>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<p>Verde 1, amarelo 2, vermelho 3. Prioridade = peso × cor. Refaça a cada 2 semanas.</p>
+<h3 id="modelos-3-conceitos">3. Conceitos</h3>
+<p>Cubra a coluna da direita e responda.</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: 3. Conceitos: Pergunta, Resposta, com as minhas palavras, Exemplo meu" tabindex="0"><table>
+<thead><tr><th scope="col">Pergunta</th><th scope="col">Resposta, com as minhas palavras</th><th scope="col">Exemplo meu</th></tr></thead>
+<tbody>
+<tr><td>O que é…?</td><td></td><td></td></tr>
+<tr><td>Qual a diferença entre… e…?</td><td></td><td></td></tr>
+</tbody></table></div>
+<h3 id="modelos-4-resumo-de-memoria">4. Resumo de memória</h3>
+<ol>
+<li><strong>Assunto e data:</strong></li>
+<li><strong>Sem olhar, em até 5 frases:</strong></li>
+<li><strong>Depois de conferir, faltou:</strong></li>
+<li><strong>Duas perguntas que uma prova faria:</strong></li>
+<li><strong>Voltar em:</strong> +1, +3, +7, +15 e +30 dias</li>
+</ol>
+<h3 id="modelos-5-redacao">5. Redação</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: 5. Redação: Parte, Linhas, de 30, O que não pode faltar" tabindex="0"><table>
+<thead><tr><th scope="col">Parte</th><th scope="col">Linhas, de 30</th><th scope="col">O que não pode faltar</th></tr></thead>
+<tbody>
+<tr><td>Introdução</td><td>5 a 6</td><td>tema e tese</td></tr>
+<tr><td>Desenvolvimento 1</td><td>8 a 9</td><td>primeiro &quot;porque&quot;, explicado, com exemplo</td></tr>
+<tr><td>Desenvolvimento 2</td><td>8 a 9</td><td>segundo &quot;porque&quot;, explicado, com exemplo</td></tr>
+<tr><td>Conclusão</td><td>5 a 6</td><td>quem, o quê, como e para quê</td></tr>
+</tbody></table></div>
+<p>Antes de entregar:</p>
+<ul class="guia-marcar">
+<li><label><input type="checkbox" /> <span>As palavras principais do tema aparecem no texto.</span></label></li>
+<li><label><input type="checkbox" /> <span>Cada parágrafo volta à tese.</span></label></li>
+<li><label><input type="checkbox" /> <span>Nenhum dado foi inventado.</span></label></li>
+<li><label><input type="checkbox" /> <span>Reli procurando só erros de escrita.</span></label></li>
+</ul>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="exercicios-resolvidos">
+            <h2 id="exercicios-resolvidos">Exercícios resolvidos</h2>
+            <div class="guia-acoes"></div>
+<p>Os enunciados, os nomes e os valores são nossos. Tente responder antes de ler a resolução: é o próprio método do guia. Um programa refez as contas.</p>
+<h3 id="exercicios-metodo">Método</h3>
+<h4 id="exercicios-1-o-tempo-por-questao">1. O tempo por questão</h4>
+<p><strong>Enunciado.</strong> Uma prova tem 40 questões e 2 horas. Você quer guardar 20 minutos para revisar. Quanto tempo há por questão?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 1</span></summary><div>
+<p><strong>Resolução.</strong> Sobram 120 − 20 = 100 minutos. 100 ÷ 40 = 2,5.</p>
+<p><strong>Resposta:</strong> 2 min 30 s.</p>
+</div></details>
+<h4 id="exercicios-2-a-semana-possivel">2. A semana possível</h4>
+<p><strong>Enunciado.</strong> Rui tem 10 horas livres e quer blocos de 50 minutos. Usando a regra dos 80%, quantos blocos cabem?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 2</span></summary><div>
+<p><strong>Resolução.</strong> 80% de 10 h são 8 h, ou 480 minutos. 480 ÷ 50 = 9,6.</p>
+<p><strong>Resposta:</strong> 9 blocos. O décimo só caberia usando a folga dos imprevistos.</p>
+</div></details>
+<h4 id="exercicios-3-a-ordem-de-estudo">3. A ordem de estudo</h4>
+<p><strong>Enunciado.</strong> Lógica tem peso 2 e está vermelha. Português tem peso 5 e está verde. Banco de dados tem peso 4 e está amarelo. Qual vem primeiro?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 3</span></summary><div>
+<p><strong>Resolução.</strong> Lógica: 2 × 3 = 6. Português: 5 × 1 = 5. Banco de dados: 4 × 2 = 8.</p>
+<p><strong>Resposta:</strong> Banco de dados, Lógica e Português. O maior peso não ficou em primeiro, porque já está dominado.</p>
+</div></details>
+<h4 id="exercicios-4-as-datas-das-voltas">4. As datas das voltas</h4>
+<p><strong>Enunciado.</strong> Você terminou um assunto em 10 de março. Quando são as voltas de 1, 3, 7, 15 e 30 dias?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 4</span></summary><div>
+<p><strong>Resolução.</strong> Some cada número à data de término. Março tem 31 dias: 10 + 30 = 40, e 40 − 31 = 9.</p>
+<p><strong>Resposta:</strong> 11, 13, 17 e 25 de março, e 9 de abril.</p>
+</div></details>
+<h4 id="exercicios-5-reler-ou-testar">5. Reler ou testar</h4>
+<p><strong>Enunciado.</strong> Bia leu o capítulo quatro vezes e &quot;sabe tudo&quot;. Na prova, travou. O que ela pode mudar sem gastar mais tempo?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 5</span></summary><div>
+<p><strong>Resolução.</strong> Reconhecer um texto é mais fácil do que lembrar dele. As quatro leituras treinaram só o reconhecimento.</p>
+<p><strong>Resposta:</strong> uma leitura e três tentativas de responder com o livro fechado, em dias diferentes.</p>
+</div></details>
+<h4 id="exercicios-6-a-causa-do-erro">6. A causa do erro</h4>
+<p><strong>Enunciado.</strong> Classifique: (a) marcou a correta quando se pedia a <strong>incorreta</strong>; (b) nunca viu juros compostos; (c) trocou média por mediana.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 6</span></summary><div>
+<p><strong>Resposta:</strong> (a) leu mal; (b) não sabia; (c) sabia e confundiu. Cada um pede um treino: sublinhar o comando, estudar a teoria e escrever a diferença entre as duas.</p>
+</div></details>
+<h4 id="exercicios-7-o-plano-que-nao-cabe">7. O plano que não cabe</h4>
+<p><strong>Enunciado.</strong> Um plano prevê 4 horas por dia, todos os dias, para quem trabalha 8 horas. Falhou na primeira semana. O defeito é falta de disciplina?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 7</span></summary><div>
+<p><strong>Resposta:</strong> o defeito está no plano. Ele não tem folga: um único imprevisto atrasa tudo. Conte as horas reais, use 80% e reserve um bloco livre.</p>
+</div></details>
+<h4 id="exercicios-8-misturar-assuntos">8. Misturar assuntos</h4>
+<p><strong>Enunciado.</strong> Ana resolve 20 questões de porcentagem seguidas e acerta 18. No simulado, erra quase todas as de porcentagem. O que pode explicar?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 8</span></summary><div>
+<p><strong>Resolução.</strong> Na lista, ela já sabia qual conta usar. No simulado, precisava <strong>descobrir</strong> isso.</p>
+<p><strong>Resposta:</strong> faltou treinar a escolha do método. Misture porcentagem, regra de três e média na mesma lista.</p>
+</div></details>
+<h3 id="exercicios-redacao">Redação</h3>
+<h4 id="exercicios-9-a-tese">9. A tese</h4>
+<p><strong>Enunciado.</strong> Tema: <em>o acesso à internet nas cidades pequenas</em>. Qual frase é uma tese? (a) &quot;A internet é muito usada.&quot; (b) &quot;Levar internet às cidades pequenas deve ser prioridade, porque dela dependem o estudo e o trabalho.&quot;</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 9</span></summary><div>
+<p><strong>Resposta:</strong> a (b). Ela toma posição e já anuncia as duas razões. A (a) é um fato de que ninguém discorda.</p>
+</div></details>
+<h4 id="exercicios-10-e-dai">10. E daí?</h4>
+<p><strong>Enunciado.</strong> Complete o argumento: &quot;Muitos moradores não têm sinal em casa.&quot;</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 10</span></summary><div>
+<p><strong>Resolução.</strong> E daí? Não assistem às aulas a distância. E daí? Estudam menos que os outros. E daí? Disputam as vagas em desvantagem.</p>
+<p><strong>Resposta possível:</strong> &quot;Muitos moradores não têm sinal em casa. Sem ele, perdem as aulas a distância e chegam às seleções com menos preparo, o que aumenta uma diferença que já existia.&quot;</p>
+</div></details>
+<h4 id="exercicios-11-o-fato-solto">11. O fato solto</h4>
+<p><strong>Enunciado.</strong> Conserte: &quot;A escrita surgiu há milhares de anos. O lixo eletrônico é um problema.&quot;</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 11</span></summary><div>
+<p><strong>Resposta possível:</strong> troque o fato por um que converse com o tema: &quot;Um celular é trocado em poucos anos, mas os seus materiais duram muito mais. Essa diferença explica por que o lixo eletrônico cresce.&quot; Se o fato não ajuda a defender a tese, ele sai.</p>
+</div></details>
+<h4 id="exercicios-12-a-ligacao">12. A ligação</h4>
+<p><strong>Enunciado.</strong> Ligue com a relação certa: &quot;O ônibus é barato. Pouca gente o usa.&quot; E depois: &quot;Ele atrasa.&quot;</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 12</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;O ônibus é barato; <strong>no entanto</strong>, pouca gente o usa, <strong>porque</strong> ele atrasa.&quot; A primeira relação é de contraste, e a segunda, de causa.</p>
+</div></details>
+<h4 id="exercicios-13-a-proposta-completa">13. A proposta completa</h4>
+<p><strong>Enunciado.</strong> &quot;O governo precisa fazer alguma coisa sobre a leitura.&quot; O que falta?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 13</span></summary><div>
+<p><strong>Resolução.</strong> <em>Governo</em> é vago, <em>alguma coisa</em> não é ação, e não há meio nem finalidade.</p>
+<p><strong>Resposta possível:</strong> &quot;As prefeituras devem abrir as bibliotecas escolares aos sábados, com monitores da própria comunidade, para que as famílias tenham onde ler perto de casa.&quot;</p>
+</div></details>
+<h3 id="exercicios-matematica">Matemática</h3>
+<h4 id="exercicios-14-funcao-afim">14. Função afim</h4>
+<p><strong>Enunciado.</strong> Um livro tem 240 páginas, e você lê 18 por dia. Quantas faltam depois de 8 dias? Em que dia o livro termina?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 14</span></summary><div>
+<p><strong>Resolução.</strong> Faltam f(d) = 240 − 18d. f(8) = 240 − 144 = 96. Para acabar, 240 ÷ 18 ≈ 13,3.</p>
+<p><strong>Resposta:</strong> faltam 96 páginas, e ele termina no 14º dia.</p>
+</div></details>
+<h4 id="exercicios-15-produto-cartesiano">15. Produto cartesiano</h4>
+<p><strong>Enunciado.</strong> A = {manhã, noite} e B = {Lógica, Texto, Inglês}. Quantos pares (turno, matéria) existem? A relação que liga <em>manhã</em> a Lógica e a Texto é uma função de A em B?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 15</span></summary><div>
+<p><strong>Resposta:</strong> 2 × 3 = 6 pares. Não é função: <em>manhã</em> tem dois resultados, e <em>noite</em> não tem nenhum.</p>
+</div></details>
+<h4 id="exercicios-16-progressao-aritmetica">16. Progressão aritmética</h4>
+<p><strong>Enunciado.</strong> No primeiro dia, você faz 12 cartões de pergunta. A cada dia, faz 5 a mais. Quantos faz no 10º dia? E no total?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 16</span></summary><div>
+<p><strong>Resolução.</strong> a₁₀ = 12 + 9 × 5 = 57. A soma é (12 + 57) × 10 ÷ 2 = 345.</p>
+<p><strong>Resposta:</strong> 57 no 10º dia e 345 no total.</p>
+</div></details>
+<h4 id="exercicios-17-progressao-geometrica">17. Progressão geométrica</h4>
+<p><strong>Enunciado.</strong> Os intervalos entre as revisões triplicam: 1, 3, 9, 27 e 81 dias. Quantos dias depois do estudo acontece a quinta revisão?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 17</span></summary><div>
+<p><strong>Resolução.</strong> É a soma: 1 + 3 + 9 + 27 + 81. Pela fórmula, 1 × (3⁵ − 1) ÷ (3 − 1) = 242 ÷ 2.</p>
+<p><strong>Resposta:</strong> 121 dias.</p>
+</div></details>
+<h4 id="exercicios-18-porcentagens-seguidas">18. Porcentagens seguidas</h4>
+<p><strong>Enunciado.</strong> Sua nota era 650. Subiu 10% e, no simulado seguinte, caiu 10%. Voltou a 650?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 18</span></summary><div>
+<p><strong>Resolução.</strong> 650 × 1,10 = 715. 715 × 0,90 = 643,5.</p>
+<p><strong>Resposta:</strong> não. Ficou em 643,5, porque os 10% da queda são calculados sobre um valor maior.</p>
+</div></details>
+<h4 id="exercicios-19-juros">19. Juros</h4>
+<p><strong>Enunciado.</strong> R$ 500 rendem 2% ao mês, por 3 meses. Compare juros simples e compostos.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 19</span></summary><div>
+<p><strong>Resolução.</strong> Simples: 500 + 3 × 10 = 530. Compostos: 500 × 1,02³ = 530,604.</p>
+<p><strong>Resposta:</strong> R$ 530,00 e R$ 530,60.</p>
+</div></details>
+<h4 id="exercicios-20-media-com-pesos">20. Média com pesos</h4>
+<p><strong>Enunciado.</strong> As notas foram Redação 800 (peso 3), Matemática 600 (peso 4), Natureza 500 (peso 2), Humanas 640 (peso 1) e Linguagens 620 (peso 1). Qual é a média? Em qual matéria 50 pontos a mais rendem mais?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 20</span></summary><div>
+<p><strong>Resolução.</strong> 2.400 + 2.400 + 1.000 + 640 + 620 = 7.060. Os pesos somam 11. 7.060 ÷ 11 ≈ 641,8.</p>
+<p><strong>Resposta:</strong> 641,8. Em Matemática, 50 pontos a mais sobem a média em 200 ÷ 11 ≈ 18,2.</p>
+</div></details>
+<h4 id="exercicios-21-contagem">21. Contagem</h4>
+<p><strong>Enunciado.</strong> (a) De quantos modos você escolhe 2 de 6 matérias para o dia? (b) E se a ordem importar? (c) Quantos anagramas tem REVISAR? (d) De quantos modos 5 colegas se sentam em volta de uma mesa redonda?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 21</span></summary><div>
+<p><strong>Resolução.</strong> (a) 6 × 5 ÷ 2 = 15. (b) 6 × 5 = 30. (c) São 7 letras, com o R repetido: 7! ÷ 2! = 2.520. (d) (5 − 1)! = 24.</p>
+<p><strong>Resposta:</strong> 15, 30, 2.520 e 24.</p>
+</div></details>
+<h4 id="exercicios-22-probabilidade">22. Probabilidade</h4>
+<p><strong>Enunciado.</strong> Você chuta 5 questões, cada uma com 5 alternativas. Qual é a chance de acertar pelo menos uma?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 22</span></summary><div>
+<p><strong>Resolução.</strong> É mais fácil contar o contrário. A chance de errar todas é (4/5)⁵ = 0,32768.</p>
+<p><strong>Resposta:</strong> 1 − 0,32768 = 0,67232, cerca de 67%.</p>
+</div></details>
+<h4 id="exercicios-23-logaritmo">23. Logaritmo</h4>
+<p><strong>Enunciado.</strong> Um canal tem 50 inscritos, e o número dobra a cada 3 dias. Em quantos dias chega a 1.600?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 23</span></summary><div>
+<p><strong>Resolução.</strong> 50 × 2^(d/3) = 1.600, logo 2^(d/3) = 32. Como log₂ 32 = 5, d ÷ 3 = 5.</p>
+<p><strong>Resposta:</strong> 15 dias.</p>
+</div></details>
+<h4 id="exercicios-24-geometria-trigonometria-e-determinantes">24. Geometria, trigonometria e determinantes</h4>
+<p><strong>Enunciado.</strong> (a) Uma rampa de 10 m faz 30° com o chão. Que altura alcança? (b) Um prisma reto tem 10 cm de altura e base triangular de lados 3, 4 e 5 cm. Qual é o volume? E a área total? (c) Um poliedro convexo tem 8 vértices e 12 arestas. Quantas faces? (d) Calcule os determinantes de [3 2; 1 4] e de [1 2 0; 3 1 2; 0 1 4].</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 24</span></summary><div>
+<p><strong>Resolução.</strong></p>
+<ul>
+<li>(a) 10 × sen 30° = 10 × 0,5 = 5.</li>
+<li>(b) O triângulo é retângulo, com área 3 × 4 ÷ 2 = 6. Volume: 6 × 10 = 60. Área: 2 × 6 + (3 + 4 + 5) × 10 = 132.</li>
+<li>(c) V − A + F = 2, então 8 − 12 + F = 2.</li>
+<li>(d) 3 × 4 − 2 × 1 = 10. Pela primeira linha: 1 × (1 × 4 − 2 × 1) − 2 × (3 × 4 − 2 × 0) + 0 = 2 − 24.</li>
+</ul>
+<p><strong>Resposta:</strong> 5 m; 60 cm³ e 132 cm²; 6 faces; 10 e −22.</p>
+</div></details>
+<h3 id="exercicios-outras-materias">Outras matérias</h3>
+<h4 id="exercicios-25-fisica-calor">25. Física: calor</h4>
+<p><strong>Enunciado.</strong> Quantas calorias aquecem 200 g de água de 20 °C a 80 °C? Use 1 cal/(g·°C).</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 25</span></summary><div>
+<p><strong>Resolução.</strong> Q = m × c × ΔT = 200 × 1 × 60.</p>
+<p><strong>Resposta:</strong> 12.000 cal.</p>
+</div></details>
+<h4 id="exercicios-26-fisica-dilatacao">26. Física: dilatação</h4>
+<p><strong>Enunciado.</strong> Uma barra de 10 m aquece 40 °C. O coeficiente é 1,2 × 10⁻⁵ por °C. Quanto ela cresce?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 26</span></summary><div>
+<p><strong>Resolução.</strong> 10 × 1,2 × 10⁻⁵ × 40 = 0,0048 m.</p>
+<p><strong>Resposta:</strong> 4,8 mm. Por isso pontes e trilhos têm folgas.</p>
+</div></details>
+<h4 id="exercicios-27-biologia-energia-na-cadeia">27. Biologia: energia na cadeia</h4>
+<p><strong>Enunciado.</strong> Os produtores de um lago guardam 20.000 kcal. Se cerca de 10% passam a cada nível, quanto chega ao consumidor secundário?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 27</span></summary><div>
+<p><strong>Resolução.</strong> Primário: 2.000. Secundário: 200.</p>
+<p><strong>Resposta:</strong> 200 kcal. A perda explica por que as cadeias são curtas. Os 10% são uma aproximação.</p>
+</div></details>
+<h4 id="exercicios-28-biologia-evolucao">28. Biologia: evolução</h4>
+<p><strong>Enunciado.</strong> &quot;A bactéria criou resistência porque precisava.&quot; Corrija a frase.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 28</span></summary><div>
+<p><strong>Resposta:</strong> a necessidade não cria a característica. Algumas bactérias já eram resistentes, por variação genética. O antibiótico matou as outras, e as que ficaram se multiplicaram.</p>
+</div></details>
+<h4 id="exercicios-29-geografia-energia">29. Geografia: energia</h4>
+<p><strong>Enunciado.</strong> Energia <em>alternativa</em> e energia <em>renovável</em> são a mesma coisa?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 29</span></summary><div>
+<p><strong>Resposta:</strong> não. Renovável é a que a natureza repõe em pouco tempo, como sol e vento. Alternativa é a que substitui as fontes tradicionais. A nuclear às vezes é chamada de alternativa ao petróleo, mas usa urânio, que não se renova.</p>
+</div></details>
+<h4 id="exercicios-30-historia-e-literatura-ligar-as-ideias">30. História e Literatura: ligar as ideias</h4>
+<p><strong>Enunciado.</strong> Ponha em ordem e ligue com uma causa: revoluções de 1848, formação dos Estados modernos, Congresso de Viena. Depois, diga uma marca da poesia romântica que combina com esse século.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 30</span></summary><div>
+<p><strong>Resolução.</strong> Os Estados modernos se formam a partir do fim da Idade Média, com o poder reunido nas mãos do rei. O Congresso de Viena, de 1814 a 1815, tenta restaurar os reis depois de Napoleão. As revoluções de 1848 reagem a essa ordem.</p>
+<p><strong>Resposta:</strong> Estados modernos, Congresso de Viena e 1848. Na poesia romântica, uma marca é a valorização da nação e da liberdade, ao lado do sentimento individual.</p>
+</div></details>
+          </section>
+
+          <p class="detalhe-atualizado">Atualizado em <time datetime="2026-12-26">26/12/2026</time></p>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo">
+              <img src="../assets/logo/logo-career-320.webp" alt="" loading="lazy" width="40" height="40" />
+              <span class="brand-text">Learn<span class="highlight">TECH</span></span>
+            </div>
+            <p>Curadoria estratégica de carreira e oportunidades para o ecossistema dev.</p>
+            <p class="footer-conheca"><a href="https://learn-tech-pied.vercel.app/conheca" target="_blank" rel="noopener noreferrer">Conheça o learnTECH<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+
+          <div class="footer-social-section">
+            <span class="social-label">Contato</span>
+            <div class="footer-socials">
+              <a href="https://github.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
+                <i class="bx bxl-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/douglasabnovato/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)">
+                <i class="bx bxl-linkedin-square" aria-hidden="true"></i>
+              </a>
+              <a href="https://instagram.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)">
+                <i class="bx bxl-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; <span id="year"></span> learnTECH. Todos os direitos reservados.</p>
+          <div class="tech-stack">
+            <span>Career, feito com </span>
+            <span class="stack-highlight">HTML + CSS + JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/guias.js"></script>
+  </body>
+</html>

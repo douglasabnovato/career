@@ -175,9 +175,9 @@ function ligarCopiar() {
   });
 }
 
-/* As marcas das listas ficam só neste navegador. */
+/* As marcas das listas e das tabelas ficam só neste navegador. */
 function ligarMarcas(slug) {
-  const caixas = [...document.querySelectorAll('.guia-marcar input[type="checkbox"]')];
+  const caixas = [...document.querySelectorAll('.guia-corpo input[type="checkbox"]')];
   const chave = `career:guia:${slug}`;
   let marcadas = [];
   try {
@@ -187,7 +187,7 @@ function ligarMarcas(slug) {
     void e;
   }
   /* A marca é guardada pelo texto do item, e não pela posição: se o guia mudar, ela não vai para o item errado. */
-  const nome = (c) => c.closest("label").textContent.trim();
+  const nome = (c) => c.getAttribute("aria-label") ?? c.closest("label").textContent.trim();
   caixas.forEach((c) => {
     c.checked = marcadas.includes(nome(c));
     c.addEventListener("change", () => {

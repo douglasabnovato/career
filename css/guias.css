@@ -7,7 +7,7 @@
   src: local("Arial"), local("ArialMT"), local("Liberation Sans");
   font-weight: 400;
   size-adjust: 112.06%;
-  ascent-override: 93.70%;
+  ascent-override: 93.7%;
   descent-override: 31.23%;
   line-gap-override: 0%;
 }
@@ -240,8 +240,14 @@
   padding-top: 3.5rem;
 }
 
+/* A sombra só aparece do lado que ainda tem coluna escondida: as duas primeiras camadas andam com o conteúdo e a cobrem. */
 .guia-tabela {
   overflow-x: auto;
+  background:
+    linear-gradient(to right, var(--bg-body) 40%, transparent) left / 2.5rem 100% no-repeat local,
+    linear-gradient(to left, var(--bg-body) 40%, transparent) right / 2.5rem 100% no-repeat local,
+    linear-gradient(to right, var(--border-campo), transparent) left / 0.6rem 100% no-repeat scroll,
+    linear-gradient(to left, var(--border-campo), transparent) right / 0.6rem 100% no-repeat scroll;
   border: 1px solid var(--border);
   border-radius: 10px;
 }
@@ -264,6 +270,29 @@
   background: var(--bg-subtle);
 }
 
+@media (max-width: 30rem) {
+  .guia-tabela :is(th, td) {
+    min-width: 0;
+    padding: 0.55rem 0.6rem;
+  }
+}
+
+/* Linha em branco é para preencher à mão: tem a altura de uma linha escrita. */
+.guia-tabela tbody tr {
+  height: 2.75rem;
+}
+
+/* A área de toque ocupa a célula, sem engordar a linha. */
+.guia-caixa {
+  display: flex;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  margin: -0.65rem -0.6rem;
+  padding: 0.65rem 0.6rem;
+  cursor: pointer;
+}
+
 .guia-tabela tbody tr:last-child td {
   border-bottom: 0;
 }
@@ -282,7 +311,7 @@
   cursor: pointer;
 }
 
-.guia-marcar input {
+:is(.guia-marcar, .guia-caixa) input {
   flex: none;
   width: 1.25rem;
   height: 1.25rem;

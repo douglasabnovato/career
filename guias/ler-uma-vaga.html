@@ -1,0 +1,412 @@
+<!doctype html>
+<!-- GERADO por learntech-content (npm run copias) a partir de content/career/guias/. Não edite à mão. -->
+<html lang="pt-BR" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://learntech-content.douglasabnovato.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https://learntech-content.douglasabnovato.workers.dev https://www.google.com https://*.gstatic.com; connect-src 'self' https://learntech-content.douglasabnovato.workers.dev; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <title>Ler uma vaga e escolher onde se candidatar | Career | learnTECH</title>
+
+    <meta name="description" content="Como ler um anúncio de vaga, decidir se vale a candidatura, acompanhar as etapas e comparar propostas." />
+
+    <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+
+    <link rel="canonical" href="https://douglasabnovato.github.io/career/guias/ler-uma-vaga.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Ler uma vaga e escolher onde se candidatar | Career | learnTECH" />
+    <meta property="og:description" content="Como ler um anúncio de vaga, decidir se vale a candidatura, acompanhar as etapas e comparar propostas." />
+    <meta property="og:url" content="https://douglasabnovato.github.io/career/guias/ler-uma-vaga.html" />
+    <meta property="og:image" content="https://douglasabnovato.github.io/career/public/og-image-career.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="../public/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png" />
+    <link rel="manifest" href="../public/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" /></noscript>
+
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/detalhe.css" />
+    <link rel="stylesheet" href="../css/guias.css" />
+
+    <script src="../js/tema-inicial.js"></script>
+    <!-- Em localhost, impede a janela e o envio do SDK. Tem de vir antes dele. -->
+    <script src="../js/ambiente-local.js" defer></script>
+    <!-- SDK de identificação direto no HTML (o modal costuma ser o LCP): roda logo depois do parse, sem esperar o main.js e os módulos de dados.
+         O id faz o carregarIdentificacao() do api.js não injetar de novo. -->
+    <script
+      id="learntech-sdk"
+      src="https://learntech-content.douglasabnovato.workers.dev/sdk/identificacao.js"
+      data-projeto="career"
+      data-privacidade="https://learn-tech-pied.vercel.app/privacy"
+      defer
+    ></script>
+    <script src="../js/estilos-assincronos.js" defer></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-container">
+        <div class="header-top">
+          <a href="../" class="logo" aria-label="LearnTECH Career, página inicial">
+            <img src="../assets/logo/logo-career-320.webp" alt="" width="40" height="40" />
+            <span class="brand-text">
+              Learn<span class="highlight">TECH</span>
+              <small>Career</small>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Na página de detalhe, cada item do menu volta ao catálogo já na seção escolhida. -->
+        <nav class="header-menu" id="header-menu" aria-label="Seções do catálogo">
+          <a href="../index.html" class="nav-link" data-secao="jobs">Oportunidades</a>
+          <a href="../index.html" class="nav-link" data-secao="companies">Empresas</a>
+          <a href="../index.html" class="nav-link" data-secao="profiles">Devs</a>
+          <a href="../index.html" class="nav-link" data-secao="curriculos">Currículos</a>
+          <a href="./" class="nav-link active">Guias</a>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Alternar tema claro e escuro"
+          >
+            <i class="bx bx-sun" id="theme-icon" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="detalhe-page">
+      <div class="container guia-container" data-guia="ler-uma-vaga">
+        <p class="sr-only" id="guia-aviso" role="status"></p>
+        <a href="./" class="detalhe-voltar">
+          <i class="bx bx-arrow-back" aria-hidden="true"></i>
+          <span>Todos os guias</span>
+        </a>
+
+        <header class="guia-cabecalho">
+          <p class="detalhe-tipo">Guia de carreira</p>
+          <h1 class="detalhe-titulo">Ler uma vaga e escolher onde se candidatar</h1>
+          <p class="guia-resumo">Como ler um anúncio de vaga, decidir se vale a candidatura, acompanhar as etapas e comparar propostas.</p>
+          <p class="guia-meta"><span class="badge">Seleção</span> <span>8 min de leitura</span> <span>12 exercícios com resposta</span></p>
+        </header>
+
+        <div class="guia-colunas">
+          <nav class="guia-sumario" aria-label="Nesta página">
+            <details>
+            <summary>Nesta página</summary>
+            <ul>
+              <li>
+                <a href="#o-guia">O guia</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#1-leia-em-cinco-partes">1. Leia em cinco partes</a></li>
+                  <li class="guia-sumario__n3"><a href="#2-calcule-a-aderencia">2. Calcule a aderência</a></li>
+                  <li class="guia-sumario__n3"><a href="#3-olhe-quem-oferece">3. Olhe quem oferece</a></li>
+                  <li class="guia-sumario__n3"><a href="#4-candidate-se-com-foco">4. Candidate-se com foco</a></li>
+                  <li class="guia-sumario__n3"><a href="#5-conheca-as-etapas">5. Conheça as etapas</a></li>
+                  <li class="guia-sumario__n3"><a href="#6-se-for-estagio">6. Se for estágio</a></li>
+                  <li class="guia-sumario__n3"><a href="#7-compare-propostas">7. Compare propostas</a></li>
+                  <li class="guia-sumario__n3"><a href="#8-fuja-dos-golpes">8. Fuja dos golpes</a></li>
+                  <li class="guia-sumario__n3"><a href="#9-aprenda-com-os-numeros">9. Aprenda com os números</a></li>
+                  <li class="guia-sumario__n3"><a href="#comece-hoje-em-40-minutos">Comece hoje, em 40 minutos</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#modelos-para-copiar">Modelos para copiar</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#modelos-ficha-da-vaga">Ficha da vaga</a></li>
+                  <li class="guia-sumario__n3"><a href="#modelos-quadro-de-acompanhamento">Quadro de acompanhamento</a></li>
+                  <li class="guia-sumario__n3"><a href="#modelos-tirar-uma-duvida">Tirar uma dúvida</a></li>
+                  <li class="guia-sumario__n3"><a href="#modelos-pedir-noticias">Pedir notícias</a></li>
+                  <li class="guia-sumario__n3"><a href="#modelos-pedir-tempo-para-responder">Pedir tempo para responder</a></li>
+                  <li class="guia-sumario__n3"><a href="#modelos-sair-de-um-processo">Sair de um processo</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#exercicios-resolvidos">Exercícios resolvidos</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#exercicios-1-uma-terca-feira-comum">1. Uma terça-feira comum</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-2-a-aderencia">2. A aderência</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-3-o-desejavel-conta">3. O desejável conta?</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-4-o-impedimento">4. O impedimento</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-5-o-titulo-engana">5. O título engana</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-6-a-contradicao">6. A contradição</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-7-comparar-propostas">7. Comparar propostas</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-8-o-limite-do-estagio">8. O limite do estágio</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-9-os-numeros-da-semana">9. Os números da semana</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-10-o-grupo-que-nao-termina">10. O grupo que não termina</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-11-golpe-ou-vaga">11. Golpe ou vaga?</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-12-a-decisao">12. A decisão</a></li>
+                </ul>
+              </li>
+            </ul>
+            </details>
+          </nav>
+
+          <article class="guia-corpo">
+          <section class="guia-parte" aria-labelledby="o-guia">
+            <h2 id="o-guia">O guia</h2>
+<p>Um anúncio é uma lista de desejos escrita às pressas. Sua tarefa é descobrir <strong>qual problema a empresa quer resolver</strong> e mostrar que você ajuda.</p>
+<h3 id="1-leia-em-cinco-partes">1. Leia em cinco partes</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: 1. Leia em cinco partes: Parte, Pergunta" tabindex="0"><table>
+<thead><tr><th scope="col">Parte</th><th scope="col">Pergunta</th></tr></thead>
+<tbody>
+<tr><td>Tarefas</td><td>o que eu faria numa terça-feira comum?</td></tr>
+<tr><td>Obrigatório</td><td>sem o que eu não consigo começar?</td></tr>
+<tr><td>Desejável</td><td>o que me colocaria na frente?</td></tr>
+<tr><td>Condições</td><td>contrato, lugar, horário, salário</td></tr>
+<tr><td>Processo</td><td>quantas etapas, e até quando?</td></tr>
+</tbody></table></div>
+<p><strong>As tarefas dizem mais que o título.</strong> &quot;Consultor técnico&quot; pode ser atender clientes, abrir chamados e testar correções. &quot;Desenvolvedor júnior&quot; pode incluir corrigir erros, escrever testes e revisar código.</p>
+<p>Palavras que ajudam a medir o nível:</p>
+<ul>
+<li><em>com apoio, baixa complexidade, noções</em>: começo de carreira;</li>
+<li><em>autonomia, define, orienta</em>: experiência;</li>
+<li><em>conhecimento básico em…</em>: saber explicar e ter feito algo pequeno.</li>
+</ul>
+<p><strong>Quando o anúncio se contradiz</strong> (escolaridade &quot;indiferente&quot; num campo e &quot;superior completo&quot; no outro), pergunte antes de desistir.</p>
+<h3 id="2-calcule-a-aderencia">2. Calcule a aderência</h3>
+<p>Para cada item <strong>obrigatório</strong>: 1 se você já fez, 0,5 se está aprendendo, 0 se nunca viu. Some e divida pelo número de itens.</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: 2. Calcule a aderência: Resultado, Decisão" tabindex="0"><table>
+<thead><tr><th scope="col">Resultado</th><th scope="col">Decisão</th></tr></thead>
+<tbody>
+<tr><td>60% ou mais</td><td>candidate-se</td></tr>
+<tr><td>de 40% a 59%</td><td>candidate-se se as tarefas combinam com um projeto seu</td></tr>
+<tr><td>menos de 40%</td><td>guarde como mapa de estudo</td></tr>
+</tbody></table></div>
+<p>O corte de 60% é uma regra prática deste guia, não uma lei do mercado. Um impedimento real (registro profissional, cidade, horário) vale mais que a conta.</p>
+<p>Use o mesmo critério para todas. E não marque 1 no que você não consegue explicar.</p>
+<h3 id="3-olhe-quem-oferece">3. Olhe quem oferece</h3>
+<p>Em 15 minutos: o que a empresa faz, quem paga por isso, como fala com clientes e o que dizem as pessoas que trabalharam lá. Uma opinião isolada não decide. A mesma queixa, muitas vezes, sim.</p>
+<h3 id="4-candidate-se-com-foco">4. Candidate-se com foco</h3>
+<ol>
+<li>Ponha no alto do currículo o que responde às tarefas, <strong>só com fatos</strong>.</li>
+<li>Use as palavras do anúncio quando forem verdade para você.</li>
+<li>Leve uma prova: projeto no ar, código, texto.</li>
+<li>Salve o anúncio em PDF. Ele pode sair do ar antes da entrevista.</li>
+<li>Anote no <a href="#modelos-quadro-de-acompanhamento">quadro de acompanhamento</a>.</li>
+</ol>
+<p>Cinco candidaturas cuidadas por semana ensinam mais que cinquenta iguais.</p>
+<h3 id="5-conheca-as-etapas">5. Conheça as etapas</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: 5. Conheça as etapas: Etapa, O que mostrar, Guia" tabindex="0"><table>
+<thead><tr><th scope="col">Etapa</th><th scope="col">O que mostrar</th><th scope="col">Guia</th></tr></thead>
+<tbody>
+<tr><td>Inscrição</td><td>dados certos, dentro do prazo</td><td>este</td></tr>
+<tr><td>Testes online</td><td>atenção e honestidade</td><td><a href="testes-de-perfil.html">Testes de perfil</a> e <a href="raciocinio-logico.html">Raciocínio lógico</a></td></tr>
+<tr><td>Desafio técnico</td><td>código que roda</td><td><a href="desafio-tecnico.html">O desafio técnico</a></td></tr>
+<tr><td>Dinâmica em grupo</td><td>ouvir, organizar, concluir</td><td>abaixo</td></tr>
+<tr><td>Entrevistas</td><td>histórias reais</td><td><a href="entrevistas.html">Entrevistas</a></td></tr>
+<tr><td>Proposta</td><td>perguntas e comparação</td><td>abaixo</td></tr>
+</tbody></table></div>
+<p><strong>Na dinâmica:</strong> ajude o grupo a terminar. Marque o tempo, chame quem não falou, resuma o que foi decidido. Falar mais não é participar melhor.</p>
+<p>Leia as perguntas frequentes do processo <strong>antes</strong> de se inscrever. Lá estão o prazo, se dá para refazer um teste e se existe etapa presencial.</p>
+<h3 id="6-se-for-estagio">6. Se for estágio</h3>
+<p>No Brasil, a <a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm" target="_blank" rel="noopener noreferrer">lei do estágio, de 2008<span class="sr-only"> (abre em nova aba)</span></a>, pede matrícula ativa e um termo de compromisso entre você, a empresa e a escola. Para o ensino superior, o limite da lei é de 6 horas por dia e 30 por semana. Na mesma empresa, até 2 anos, com exceção para pessoas com deficiência. No estágio não obrigatório, a bolsa e o auxílio-transporte são devidos. A lei também prevê seguro contra acidentes pessoais e, no estágio de um ano ou mais, 30 dias de recesso, pagos para quem recebe bolsa.</p>
+<p>Pergunte: quem vai me orientar? O que o último estagiário fez? Há chance de efetivação?</p>
+<h3 id="7-compare-propostas">7. Compare propostas</h3>
+<p>Não compare só o salário. Some o que entra, tire o que você gasta para trabalhar e olhe o tempo:</p>
+<p><strong>valor mensal = salário + benefícios que você usaria − custos para trabalhar</strong></p>
+<p>Compare o mesmo tipo de contrato. Quem trabalha como empresa (PJ) paga os próprios impostos, férias, 13º e plano de saúde.</p>
+<p>Depois, o que não cabe na conta: com quem vou aprender? O trabalho aparece no meu portfólio? A rotina cabe na minha vida?</p>
+<h3 id="8-fuja-dos-golpes">8. Fuja dos golpes</h3>
+<ul>
+<li>Pedem dinheiro por curso, exame, material ou &quot;reserva de vaga&quot;.</li>
+<li>Pedem senha, código recebido por SMS, foto de cartão ou de documento logo no começo.</li>
+<li>O endereço do e-mail não é o do site da empresa.</li>
+<li>Oferecem muito, por pouco, com pressa.</li>
+</ul>
+<p>Procure a vaga no site oficial. Documentos só depois da proposta, pelo canal oficial.</p>
+<p><strong>Senhas:</strong> crie uma diferente para cada site de vagas e guarde num gerenciador. Nunca num arquivo de texto.</p>
+<h3 id="9-aprenda-com-os-numeros">9. Aprenda com os números</h3>
+<p>Toda sexta, conte: enviadas, respondidas, entrevistas, propostas.</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: 9. Aprenda com os números: Onde trava, O que mudar" tabindex="0"><table>
+<thead><tr><th scope="col">Onde trava</th><th scope="col">O que mudar</th></tr></thead>
+<tbody>
+<tr><td>Poucas respostas</td><td>currículo, foco, tipo de vaga</td></tr>
+<tr><td>Respostas, mas sem entrevista</td><td>testes e mensagens</td></tr>
+<tr><td>Entrevistas, mas sem proposta</td><td>histórias e parte técnica</td></tr>
+</tbody></table></div>
+<p>Com menos de 20 candidaturas, o número ainda é pequeno para conclusões.</p>
+<h3 id="comece-hoje-em-40-minutos">Comece hoje, em 40 minutos</h3>
+<ul class="guia-marcar">
+<li><label><input type="checkbox" /> <span>Salvei uma vaga e a separei nas cinco partes.</span></label></li>
+<li><label><input type="checkbox" /> <span>Calculei a aderência.</span></label></li>
+<li><label><input type="checkbox" /> <span>Preenchi a primeira linha do quadro.</span></label></li>
+</ul>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="modelos-para-copiar">
+            <h2 id="modelos-para-copiar">Modelos para copiar</h2>
+<p>Troque o que está entre colchetes. Não deixe nada que não seja verdade.</p>
+<h3 id="modelos-ficha-da-vaga">Ficha da vaga</h3>
+<div class="guia-copiavel"><pre tabindex="0"><code>Vaga: [título]            Link e PDF salvo em: [onde]
+Problema que a vaga resolve: [uma frase]
+Três tarefas principais: [1] [2] [3]
+Obrigatórios:  [item] = [0, 0,5 ou 1]
+Aderência: [soma] / [itens] = [%]
+Impedimentos: [cidade, horário, registro]
+Minha melhor prova: [projeto ou história]
+Dúvidas: [até três]
+Decisão: [candidatar | estudar | deixar]</code></pre></div>
+<h3 id="modelos-quadro-de-acompanhamento">Quadro de acompanhamento</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Quadro de acompanhamento: Vaga, Enviada em, Etapa, Próximo passo, Até" tabindex="0"><table>
+<thead><tr><th scope="col">Vaga</th><th scope="col">Enviada em</th><th scope="col">Etapa</th><th scope="col">Próximo passo</th><th scope="col">Até</th></tr></thead>
+<tbody>
+<tr><td>[título]</td><td>[data]</td><td>[etapa]</td><td>[ação minha]</td><td>[data]</td></tr>
+</tbody></table></div>
+<p>Toda linha aberta tem um próximo passo e uma data.</p>
+<h3 id="modelos-tirar-uma-duvida">Tirar uma dúvida</h3>
+<blockquote class="guia-copiavel"><p>Olá! Vi a vaga de [título]. No anúncio, a escolaridade aparece como [A] em um ponto e [B] em outro. Qual vale? Tenho [fato]. Obrigado pela atenção.</p></blockquote>
+<h3 id="modelos-pedir-noticias">Pedir notícias</h3>
+<blockquote class="guia-copiavel"><p>Olá! Participei da etapa de [etapa] em [data]. O retorno estava previsto para [data]. Vocês têm uma nova previsão? Continuo com interesse. Obrigado.</p></blockquote>
+<h3 id="modelos-pedir-tempo-para-responder">Pedir tempo para responder</h3>
+<blockquote class="guia-copiavel"><p>Obrigado pela proposta! Quero ler as condições com calma. Posso responder até [dia e hora]?</p></blockquote>
+<h3 id="modelos-sair-de-um-processo">Sair de um processo</h3>
+<blockquote class="guia-copiavel"><p>Olá! Agradeço o tempo de vocês. Decidi não seguir neste processo, porque [motivo breve]. Desejo sucesso na escolha.</p></blockquote>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="exercicios-resolvidos">
+            <h2 id="exercicios-resolvidos">Exercícios resolvidos</h2>
+            <div class="guia-acoes"></div>
+<p>Vagas, pessoas e valores são inventados.</p>
+<blockquote class="guia-copiavel"><p><strong>Vaga A. Pessoa desenvolvedora front-end júnior.</strong> Criar telas com apoio do time, corrigir erros, escrever testes simples e documentar. <strong>Obrigatório:</strong> HTML e CSS, JavaScript, Git, testes de unidade (noções), um framework de componentes. <strong>Desejável:</strong> noções de nuvem. Remoto, 40 horas.</p></blockquote>
+<h3 id="exercicios-1-uma-terca-feira-comum">1. Uma terça-feira comum</h3>
+<p><strong>Enunciado.</strong> Descreva em uma frase o dia de quem ocupa a Vaga A.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 1</span></summary><div>
+<p><strong>Resposta possível:</strong> recebe uma tela ou um erro para resolver, faz a mudança com a ajuda do time, escreve um teste e anota o que mudou.</p>
+</div></details>
+<h3 id="exercicios-2-a-aderencia">2. A aderência</h3>
+<p><strong>Enunciado.</strong> Lia já fez HTML e CSS, JavaScript e Git. Está aprendendo testes. Nunca usou um framework. Qual é a aderência? O que ela faz?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 2</span></summary><div>
+<p><strong>Resolução.</strong> 1 + 1 + 1 + 0,5 + 0 = 3,5. Dividido por 5, dá 70%.</p>
+<p><strong>Resposta:</strong> 70%. Ela se candidata e começa um projeto pequeno com um framework.</p>
+</div></details>
+<h3 id="exercicios-3-o-desejavel-conta">3. O desejável conta?</h3>
+<p><strong>Enunciado.</strong> Lia não sabe nada de nuvem. A aderência cai?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 3</span></summary><div>
+<p><strong>Resposta:</strong> não. A conta usa só os obrigatórios. O desejável serve para desempatar.</p>
+</div></details>
+<h3 id="exercicios-4-o-impedimento">4. O impedimento</h3>
+<p><strong>Enunciado.</strong> Rui tem 90% de aderência, mas a vaga é presencial em outro estado e ele não pode se mudar. Vale a candidatura?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 4</span></summary><div>
+<p><strong>Resposta:</strong> só depois de perguntar se há trabalho remoto. O impedimento vale mais que a conta.</p>
+</div></details>
+<h3 id="exercicios-5-o-titulo-engana">5. O título engana</h3>
+<p><strong>Enunciado.</strong> &quot;Consultor técnico: atender clientes desenvolvedores, abrir chamados, acompanhar testes e avisar sobre riscos. Obrigatório: gostar de atendimento e noções de JavaScript.&quot; Quem quer programar o dia inteiro deve ir?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 5</span></summary><div>
+<p><strong>Resposta:</strong> provavelmente não. A maior parte do dia é atendimento. Para quem gosta de explicar e quer entrar na área, pode ser uma boa porta. Pergunte quanto tempo se passa programando.</p>
+</div></details>
+<h3 id="exercicios-6-a-contradicao">6. A contradição</h3>
+<p><strong>Enunciado.</strong> O anúncio diz &quot;escolaridade: indiferente&quot; e, abaixo, &quot;superior completo&quot;. Lia está no segundo ano. O que ela faz?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 6</span></summary><div>
+<p><strong>Resposta:</strong> pergunta, com o modelo &quot;Tirar uma dúvida&quot;, ou se candidata e escreve &quot;cursando, com conclusão em [ano]&quot;. Nunca escreve que terminou.</p>
+</div></details>
+<h3 id="exercicios-7-comparar-propostas">7. Comparar propostas</h3>
+<p><strong>Enunciado.</strong> Proposta 1: salário de 3.000, vale-refeição de 600, presencial, com 350 de transporte e 2 horas por dia no caminho. Proposta 2: salário de 2.900, vale de 500, 100 de auxílio para trabalhar em casa e 0 de transporte. As duas são do mesmo tipo de contrato, com 22 dias por mês. Qual vale mais?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 7</span></summary><div>
+<p><strong>Resolução.</strong> Proposta 1: 3.000 + 600 − 350 = 3.250. Proposta 2: 2.900 + 500 + 100 = 3.500. O caminho da primeira custa 2 × 22 = 44 horas por mês.</p>
+<p><strong>Resposta:</strong> em dinheiro e tempo, a 2: 250 a mais e 44 horas livres. Falta comparar com quem se aprende mais.</p>
+</div></details>
+<h3 id="exercicios-8-o-limite-do-estagio">8. O limite do estágio</h3>
+<p><strong>Enunciado.</strong> Uma vaga de estágio para o ensino superior pede 8 horas por dia, de segunda a sexta. O que há de errado?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 8</span></summary><div>
+<p><strong>Resolução.</strong> 8 × 5 = 40 horas. O limite da lei é de 6 por dia e 30 por semana.</p>
+<p><strong>Resposta:</strong> passa do limite em 2 horas por dia e 10 por semana. Pergunte e leve o caso ao setor de estágios da escola.</p>
+</div></details>
+<h3 id="exercicios-9-os-numeros-da-semana">9. Os números da semana</h3>
+<p><strong>Enunciado.</strong> Em dois meses: 40 candidaturas, 6 respostas, 2 entrevistas, nenhuma proposta. Onde trava mais?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 9</span></summary><div>
+<p><strong>Resolução.</strong> Respostas: 6 ÷ 40 = 15%. Entrevistas: 2 ÷ 6 = 33%.</p>
+<p><strong>Resposta:</strong> no começo: 34 das 40 não tiveram resposta. Primeiro mexa no currículo e na escolha das vagas. Duas entrevistas são poucas para julgar a conversa.</p>
+</div></details>
+<h3 id="exercicios-10-o-grupo-que-nao-termina">10. O grupo que não termina</h3>
+<p><strong>Enunciado.</strong> Na dinâmica, faltam 5 minutos e duas pessoas ainda discutem. O que você diz?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 10</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Temos cinco minutos. As duas ideias servem; a primeira cabe no prazo. Podemos ficar com ela e citar a segunda como próximo passo? Cida, você concorda?&quot;</p>
+</div></details>
+<h3 id="exercicios-11-golpe-ou-vaga">11. Golpe ou vaga?</h3>
+<p><strong>Enunciado.</strong> &quot;Parabéns, você foi aprovado! Envie a foto do cartão e 80 reais do exame até hoje.&quot; O que fazer?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 11</span></summary><div>
+<p><strong>Resposta:</strong> não pagar nem enviar nada. Procurar a empresa pelo site oficial, avisar e denunciar o perfil. Aprovação sem entrevista, cobrança e pressa são três sinais juntos.</p>
+</div></details>
+<h3 id="exercicios-12-a-decisao">12. A decisão</h3>
+<p><strong>Enunciado.</strong> Lia tem duas horas no sábado: enviar 20 candidaturas iguais ou 3 cuidadas?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 12</span></summary><div>
+<p><strong>Resposta:</strong> 3 cuidadas, com cerca de 40 minutos cada: ler, calcular a aderência, ajustar o currículo e anotar no quadro. E, no fim do mês, conferir nos números se funcionou.</p>
+</div></details>
+          </section>
+
+          <p class="detalhe-atualizado">Atualizado em <time datetime="2026-12-26">26/12/2026</time></p>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo">
+              <img src="../assets/logo/logo-career-320.webp" alt="" loading="lazy" width="40" height="40" />
+              <span class="brand-text">Learn<span class="highlight">TECH</span></span>
+            </div>
+            <p>Curadoria estratégica de carreira e oportunidades para o ecossistema dev.</p>
+            <p class="footer-conheca"><a href="https://learn-tech-pied.vercel.app/conheca" target="_blank" rel="noopener noreferrer">Conheça o learnTECH<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+
+          <div class="footer-social-section">
+            <span class="social-label">Contato</span>
+            <div class="footer-socials">
+              <a href="https://github.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
+                <i class="bx bxl-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/douglasabnovato/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)">
+                <i class="bx bxl-linkedin-square" aria-hidden="true"></i>
+              </a>
+              <a href="https://instagram.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)">
+                <i class="bx bxl-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; <span id="year"></span> learnTECH. Todos os direitos reservados.</p>
+          <div class="tech-stack">
+            <span>Career, feito com </span>
+            <span class="stack-highlight">HTML + CSS + JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/guias.js"></script>
+  </body>
+</html>

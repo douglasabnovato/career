@@ -1,0 +1,464 @@
+<!doctype html>
+<!-- GERADO por learntech-content (npm run copias) a partir de content/career/guias/. Não edite à mão. -->
+<html lang="pt-BR" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://learntech-content.douglasabnovato.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https://learntech-content.douglasabnovato.workers.dev https://www.google.com https://*.gstatic.com; connect-src 'self' https://learntech-content.douglasabnovato.workers.dev; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <title>O desafio técnico para levar para casa | Career | learnTECH</title>
+
+    <meta name="description" content="Como fazer o desafio técnico que se leva para casa: ler, cortar, construir, testar e entregar." />
+
+    <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+
+    <link rel="canonical" href="https://douglasabnovato.github.io/career/guias/desafio-tecnico.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="O desafio técnico para levar para casa | Career | learnTECH" />
+    <meta property="og:description" content="Como fazer o desafio técnico que se leva para casa: ler, cortar, construir, testar e entregar." />
+    <meta property="og:url" content="https://douglasabnovato.github.io/career/guias/desafio-tecnico.html" />
+    <meta property="og:image" content="https://douglasabnovato.github.io/career/public/og-image-career.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="../public/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png" />
+    <link rel="manifest" href="../public/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" /></noscript>
+
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/detalhe.css" />
+    <link rel="stylesheet" href="../css/guias.css" />
+
+    <script src="../js/tema-inicial.js"></script>
+    <!-- Em localhost, impede a janela e o envio do SDK. Tem de vir antes dele. -->
+    <script src="../js/ambiente-local.js" defer></script>
+    <!-- SDK de identificação direto no HTML (o modal costuma ser o LCP): roda logo depois do parse, sem esperar o main.js e os módulos de dados.
+         O id faz o carregarIdentificacao() do api.js não injetar de novo. -->
+    <script
+      id="learntech-sdk"
+      src="https://learntech-content.douglasabnovato.workers.dev/sdk/identificacao.js"
+      data-projeto="career"
+      data-privacidade="https://learn-tech-pied.vercel.app/privacy"
+      defer
+    ></script>
+    <script src="../js/estilos-assincronos.js" defer></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-container">
+        <div class="header-top">
+          <a href="../" class="logo" aria-label="LearnTECH Career, página inicial">
+            <img src="../assets/logo/logo-career-320.webp" alt="" width="40" height="40" />
+            <span class="brand-text">
+              Learn<span class="highlight">TECH</span>
+              <small>Career</small>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Na página de detalhe, cada item do menu volta ao catálogo já na seção escolhida. -->
+        <nav class="header-menu" id="header-menu" aria-label="Seções do catálogo">
+          <a href="../index.html" class="nav-link" data-secao="jobs">Oportunidades</a>
+          <a href="../index.html" class="nav-link" data-secao="companies">Empresas</a>
+          <a href="../index.html" class="nav-link" data-secao="profiles">Devs</a>
+          <a href="../index.html" class="nav-link" data-secao="curriculos">Currículos</a>
+          <a href="./" class="nav-link active">Guias</a>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Alternar tema claro e escuro"
+          >
+            <i class="bx bx-sun" id="theme-icon" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="detalhe-page">
+      <div class="container guia-container" data-guia="desafio-tecnico">
+        <p class="sr-only" id="guia-aviso" role="status"></p>
+        <a href="./" class="detalhe-voltar">
+          <i class="bx bx-arrow-back" aria-hidden="true"></i>
+          <span>Todos os guias</span>
+        </a>
+
+        <header class="guia-cabecalho">
+          <p class="detalhe-tipo">Guia de carreira</p>
+          <h1 class="detalhe-titulo">O desafio técnico para levar para casa</h1>
+          <p class="guia-resumo">Como fazer o desafio técnico que se leva para casa: ler, cortar, construir, testar e entregar.</p>
+          <p class="guia-meta"><span class="badge">Seleção</span> <span>9 min de leitura</span> <span>11 exercícios com resposta</span></p>
+        </header>
+
+        <div class="guia-colunas">
+          <nav class="guia-sumario" aria-label="Nesta página">
+            <details>
+            <summary>Nesta página</summary>
+            <ul>
+              <li>
+                <a href="#o-guia">O guia</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#o-que-costuma-ser-avaliado">O que costuma ser avaliado</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-1-leia-duas-vezes">Passo 1. Leia duas vezes</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-2-corte-antes-de-comecar">Passo 2. Corte antes de começar</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-3-faca-uma-fatia-inteira">Passo 3. Faça uma fatia inteira</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-4-verifique-como-quem-avalia">Passo 4. Verifique como quem avalia</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-5-entregue-com-um-bom-readme">Passo 5. Entregue com um bom README</a></li>
+                  <li class="guia-sumario__n3"><a href="#usou-inteligencia-artificial-ou-um-tutorial">Usou inteligência artificial ou um tutorial?</a></li>
+                  <li class="guia-sumario__n3"><a href="#quando-dizer-nao">Quando dizer não</a></li>
+                  <li class="guia-sumario__n3"><a href="#depois">Depois</a></li>
+                  <li class="guia-sumario__n3"><a href="#comece-hoje-em-1-hora">Comece hoje, em 1 hora</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#exercicios-resolvidos">Exercícios resolvidos</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#exercicios-1-o-modelo-de-dados">1. O modelo de dados</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-2-as-classes">2. As classes</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-3-o-contrato-da-api">3. O contrato da API</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-4-a-mensagem-de-erro">4. A mensagem de erro</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-5-quem-nao-tem-telefone">5. Quem não tem telefone</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-6-todas-as-ordens-com-ou-sem-mecanico">6. Todas as ordens, com ou sem mecânico</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-7-quem-voltou">7. Quem voltou</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-8-a-tela-em-12-colunas">8. A tela em 12 colunas</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-9-a-critica-ao-layout">9. A crítica ao layout</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-10-apagar-com-regra">10. Apagar com regra</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-11-a-fila">11. A fila</a></li>
+                </ul>
+              </li>
+            </ul>
+            </details>
+          </nav>
+
+          <article class="guia-corpo">
+          <section class="guia-parte" aria-labelledby="o-guia">
+            <h2 id="o-guia">O guia</h2>
+<p>Quem avalia tem pouco tempo e muitas entregas. A sua precisa <strong>rodar de primeira</strong>, fazer o que foi pedido e mostrar como você decide.</p>
+<h3 id="o-que-costuma-ser-avaliado">O que costuma ser avaliado</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: O que costuma ser avaliado: Nesta ordem, A pergunta" tabindex="0"><table>
+<thead><tr><th scope="col">Nesta ordem</th><th scope="col">A pergunta</th></tr></thead>
+<tbody>
+<tr><td>1. Roda</td><td>segui o README e funcionou?</td></tr>
+<tr><td>2. Atende</td><td>cada requisito está lá?</td></tr>
+<tr><td>3. Dá para ler</td><td>entendo o código sem perguntar?</td></tr>
+<tr><td>4. É cuidado</td><td>trata vazio, erro e celular? Tem teste?</td></tr>
+<tr><td>5. Tem critério</td><td>explicou o que escolheu e o que cortou?</td></tr>
+</tbody></table></div>
+<p>Um extra vistoso não compensa um requisito que falta.</p>
+<h3 id="passo-1-leia-duas-vezes">Passo 1. Leia duas vezes</h3>
+<p>Na primeira, só leia. Na segunda, faça três listas:</p>
+<ul>
+<li><strong>obrigatório:</strong> tudo o que tem &quot;deve&quot;, &quot;precisa&quot; ou &quot;garanta&quot;;</li>
+<li><strong>desejável:</strong> &quot;será um diferencial&quot;;</li>
+<li><strong>dúvidas:</strong> o que está ambíguo.</li>
+</ul>
+<p>Procure as <strong>regras que eliminam</strong>: prazo, forma de entrega, proibição de copiar o repositório para a sua conta, verificação de estilo. Muita gente perde aí, e não no código.</p>
+<p>Mande as dúvidas de uma vez, logo no começo. Sem resposta? Escolha, siga e escreva a escolha no README.</p>
+<h3 id="passo-2-corte-antes-de-comecar">Passo 2. Corte antes de começar</h3>
+<p>Um exemplo para 8 horas:</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Passo 2. Corte antes de começar: Tempo, O que fazer" tabindex="0"><table>
+<thead><tr><th scope="col">Tempo</th><th scope="col">O que fazer</th></tr></thead>
+<tbody>
+<tr><td>30 min</td><td>ler, listar e perguntar</td></tr>
+<tr><td>30 min</td><td>desenhar os dados e as telas no papel</td></tr>
+<tr><td>1 h</td><td>projeto vazio no ar, com README e um teste</td></tr>
+<tr><td>3 h</td><td>os requisitos obrigatórios, um por vez</td></tr>
+<tr><td>1 h</td><td>erros, vazios, celular e teclado</td></tr>
+<tr><td>1 h</td><td>testes do que mais importa</td></tr>
+<tr><td>1 h</td><td>README, revisão e entrega</td></tr>
+</tbody></table></div>
+<p>Não vai caber tudo? Entregue <strong>menos funções, completas</strong>. E diga o que ficou de fora.</p>
+<h3 id="passo-3-faca-uma-fatia-inteira">Passo 3. Faça uma fatia inteira</h3>
+<p>Uma fatia vai do banco à tela: criar <strong>uma</strong> ordem e vê-la na lista. Só depois faça a próxima. Assim, em qualquer momento há algo que funciona.</p>
+<p>A API ainda não está pronta? Use um arquivo com dados de mentira, no formato combinado. Depois é só trocar a origem.</p>
+<h3 id="passo-4-verifique-como-quem-avalia">Passo 4. Verifique como quem avalia</h3>
+<ul class="guia-marcar">
+<li><label><input type="checkbox" /> <span>Clonei em outra pasta e segui só o README.</span></label></li>
+<li><label><input type="checkbox" /> <span>Rodei os testes e a verificação de estilo que eles pedem.</span></label></li>
+<li><label><input type="checkbox" /> <span>Usei no navegador, e não só pelos testes.</span></label></li>
+<li><label><input type="checkbox" /> <span>O console está sem erros.</span></label></li>
+<li><label><input type="checkbox" /> <span>Testei lista vazia, campo vazio, texto enorme e internet fora do ar.</span></label></li>
+<li><label><input type="checkbox" /> <span>Não há senha, chave nem arquivo <code>.env</code> no repositório.</span></label></li>
+<li><label><input type="checkbox" /> <span>Li cada linha alterada.</span></label></li>
+</ul>
+<h3 id="passo-5-entregue-com-um-bom-readme">Passo 5. Entregue com um bom README</h3>
+<div class="guia-copiavel"><pre tabindex="0"><code># [Nome do projeto]
+[O que faz, em uma frase.] No ar em: [link]
+
+## Como rodar
+[Versões necessárias e os comandos, na ordem.]
+
+## O que está pronto
+- [x] [requisito]
+- [ ] [requisito]: [por que ficou de fora]
+
+## Decisões
+- [Escolha]: [motivo]. A alternativa era [outra].
+
+## Com mais tempo
+1. [melhoria]</code></pre></div>
+<p>No pull request, conte o que foi fácil, o que foi difícil e onde quer uma opinião.</p>
+<h3 id="usou-inteligencia-artificial-ou-um-tutorial">Usou inteligência artificial ou um tutorial?</h3>
+<p>Siga a regra da prova. Se ela não diz nada, pergunte ou declare. E não entregue nenhuma linha que você não saiba explicar: a próxima etapa costuma ser uma conversa sobre o código.</p>
+<h3 id="quando-dizer-nao">Quando dizer não</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Quando dizer não: Sinal, O que fazer" tabindex="0"><table>
+<thead><tr><th scope="col">Sinal</th><th scope="col">O que fazer</th></tr></thead>
+<tbody>
+<tr><td>Pede mais de 8 ou 10 horas</td><td>propor uma parte, com prazo</td></tr>
+<tr><td>É uma função real do produto deles</td><td>perguntar como será usado</td></tr>
+<tr><td>Exige conta paga ou cartão</td><td>pedir alternativa; não ponha o seu cartão</td></tr>
+<tr><td>Nenhuma conversa antes</td><td>pedir 15 minutos para entender a vaga</td></tr>
+<tr><td>Não prometem retorno</td><td>combinar uma data</td></tr>
+</tbody></table></div>
+<p>Recusar com educação é uma escolha legítima: &quot;Neste prazo, consigo entregar a parte X, completa. Serve para vocês?&quot;</p>
+<h3 id="depois">Depois</h3>
+<p>Guarde uma cópia, se puderem existir cópias. Sem resposta? Pergunte uma vez. Reprovou? Peça um ponto. E refaça a parte que travou: a próxima prova vai pedir algo parecido.</p>
+<h3 id="comece-hoje-em-1-hora">Comece hoje, em 1 hora</h3>
+<ul class="guia-marcar">
+<li><label><input type="checkbox" /> <span>Li a <a href="#exercicios-resolvidos">prova da oficina</a> e fiz as três listas.</span></label></li>
+<li><label><input type="checkbox" /> <span>Desenhei as tabelas sem olhar a resposta.</span></label></li>
+<li><label><input type="checkbox" /> <span>Resolvi a questão 5.</span></label></li>
+</ul>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="exercicios-resolvidos">
+            <h2 id="exercicios-resolvidos">Exercícios resolvidos</h2>
+            <div class="guia-acoes"></div>
+<p><strong>Prova: a oficina de bicicletas.</strong> O caso e os dados são inventados. Tempo sugerido: 4 horas.</p>
+<blockquote class="guia-copiavel"><p><strong>O caso.</strong> Uma oficina recebe bicicletas para conserto. Cada cliente pode ter várias bicicletas. Para cada conserto, abre-se uma ordem, com a data, o problema contado e a situação: <em>aberta</em>, <em>em conserto</em> ou <em>entregue</em>. Um mecânico cuida de cada ordem, mas ela pode ser aberta antes de haver um mecânico. Uma ordem usa várias peças, em quantidades diferentes, e uma peça aparece em várias ordens. O telefone do cliente é opcional. O preço da peça muda com o tempo, e a ordem antiga guarda o preço do dia.</p></blockquote>
+<h3 id="exercicios-1-o-modelo-de-dados">1. O modelo de dados</h3>
+<p><strong>Enunciado.</strong> Quais são as tabelas, as chaves e as ligações?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 1</span></summary><div>
+<p><strong>Resolução.</strong> Procure os substantivos que têm vida própria e pergunte &quot;quantos de cada lado?&quot;. Ordem e peça é de muitos para muitos: precisa de uma tabela no meio.</p>
+<p><strong>Resposta:</strong></p>
+<div class="guia-copiavel"><pre tabindex="0"><code>CREATE TABLE clientes (id INTEGER PRIMARY KEY, nome TEXT NOT NULL, telefone TEXT);
+CREATE TABLE bicicletas (id INTEGER PRIMARY KEY, cliente_id INTEGER NOT NULL REFERENCES clientes(id), modelo TEXT NOT NULL);
+CREATE TABLE mecanicos (id INTEGER PRIMARY KEY, nome TEXT NOT NULL);
+CREATE TABLE pecas (id INTEGER PRIMARY KEY, nome TEXT NOT NULL, preco_centavos INTEGER NOT NULL);
+CREATE TABLE ordens (
+  id INTEGER PRIMARY KEY,
+  bicicleta_id INTEGER NOT NULL REFERENCES bicicletas(id),
+  mecanico_id INTEGER REFERENCES mecanicos(id),
+  aberta_em TEXT NOT NULL,
+  problema TEXT NOT NULL,
+  situacao TEXT NOT NULL CHECK (situacao IN ('aberta', 'em conserto', 'entregue'))
+);
+CREATE TABLE ordem_pecas (
+  ordem_id INTEGER NOT NULL REFERENCES ordens(id),
+  peca_id INTEGER NOT NULL REFERENCES pecas(id),
+  quantidade INTEGER NOT NULL CHECK (quantidade &gt; 0),
+  preco_centavos INTEGER NOT NULL,
+  PRIMARY KEY (ordem_id, peca_id)
+);</code></pre></div>
+<p>Três detalhes que contam: <code>mecanico_id</code> aceita vazio, o preço é <strong>copiado</strong> para <code>ordem_pecas</code>, e o dinheiro fica em centavos.</p>
+</div></details>
+<h3 id="exercicios-2-as-classes">2. As classes</h3>
+<p><strong>Enunciado.</strong> Que métodos a classe <code>Ordem</code> precisa, e por quê?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 2</span></summary><div>
+<p><strong>Resposta:</strong> <code>atribuir(mecanico)</code>, <code>iniciar()</code>, <code>usarPeca(peca, quantidade)</code>, <code>entregar()</code> e <code>total()</code>. Eles protegem as regras: não se entrega uma ordem que não começou, e peça não entra em ordem entregue.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>class Ordem {
+  #situacao = 'aberta';
+  #mecanico = null;
+  #itens = [];
+  get situacao() { return this.#situacao; }
+  atribuir(mecanico) { this.#mecanico = mecanico; }
+  iniciar() {
+    if (this.#situacao !== 'aberta') throw new Error('Só uma ordem aberta pode começar.');
+    if (!this.#mecanico) throw new Error('Escolha um mecânico antes.');
+    this.#situacao = 'em conserto';
+  }
+  usarPeca(peca, quantidade) {
+    if (this.#situacao !== 'em conserto') throw new Error('A ordem não está em conserto.');
+    if (!Number.isInteger(quantidade) || quantidade &lt; 1) throw new Error('Quantidade inválida.');
+    this.#itens.push({ nome: peca.nome, centavos: peca.centavos, quantidade });
+  }
+  entregar() {
+    if (this.#situacao !== 'em conserto') throw new Error('A ordem não está em conserto.');
+    this.#situacao = 'entregue';
+  }
+  total() { return this.#itens.reduce((s, i) =&gt; s + i.centavos * i.quantidade, 0); }
+}</code></pre></div>
+</div></details>
+<h3 id="exercicios-3-o-contrato-da-api">3. O contrato da API</h3>
+<p><strong>Enunciado.</strong> Descreva as rotas para cadastrar e acompanhar ordens.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 3</span></summary><div>
+<p><strong>Resposta:</strong></p>
+<div class="guia-tabela" role="region" aria-label="Tabela: 3. O contrato da API: Verbo e rota, Faz, Certo, Errado" tabindex="0"><table>
+<thead><tr><th scope="col">Verbo e rota</th><th scope="col">Faz</th><th scope="col">Certo</th><th scope="col">Errado</th></tr></thead>
+<tbody>
+<tr><td><code>GET /ordens?situacao=aberta</code></td><td>lista</td><td>200</td><td>400, situação que não existe</td></tr>
+<tr><td><code>GET /ordens/12</code></td><td>mostra uma</td><td>200</td><td>404</td></tr>
+<tr><td><code>POST /ordens</code></td><td>abre</td><td>201, com o endereço da nova</td><td>400, campo faltando</td></tr>
+<tr><td><code>PATCH /ordens/12</code></td><td>muda mecânico ou situação</td><td>200</td><td>409, passo proibido</td></tr>
+<tr><td><code>DELETE /ordens/12</code></td><td>apaga uma aberta por engano</td><td>204</td><td>409, já começou</td></tr>
+</tbody></table></div>
+<p>O 409 diz que o pedido está bem escrito, mas briga com a situação atual.</p>
+</div></details>
+<h3 id="exercicios-4-a-mensagem-de-erro">4. A mensagem de erro</h3>
+<p><strong>Enunciado.</strong> O pedido veio sem a bicicleta e sem o problema. O que a API responde?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 4</span></summary><div>
+<p><strong>Resposta:</strong> 400, com <strong>todos</strong> os erros de uma vez:</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>{ &quot;erros&quot;: [
+  { &quot;campo&quot;: &quot;bicicletaId&quot;, &quot;mensagem&quot;: &quot;Escolha a bicicleta.&quot; },
+  { &quot;campo&quot;: &quot;problema&quot;, &quot;mensagem&quot;: &quot;Conte o problema.&quot; }
+] }</code></pre></div>
+</div></details>
+<h3 id="exercicios-5-quem-nao-tem-telefone">5. Quem não tem telefone</h3>
+<p><strong>Enunciado.</strong> Liste os clientes sem telefone. Conte também o texto vazio.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 5</span></summary><div>
+<p><strong>Resposta:</strong></p>
+<div class="guia-copiavel"><pre tabindex="0"><code>SELECT nome FROM clientes WHERE telefone IS NULL OR TRIM(telefone) = '' ORDER BY nome;</code></pre></div>
+<p><code>telefone = NULL</code> nunca encontra ninguém.</p>
+</div></details>
+<h3 id="exercicios-6-todas-as-ordens-com-ou-sem-mecanico">6. Todas as ordens, com ou sem mecânico</h3>
+<p><strong>Enunciado.</strong> Mostre o número da ordem, o cliente e o mecânico. Sem mecânico, escreva &quot;a definir&quot;.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 6</span></summary><div>
+<p><strong>Resposta:</strong></p>
+<div class="guia-copiavel"><pre tabindex="0"><code>SELECT o.id, c.nome AS cliente, COALESCE(m.nome, 'a definir') AS mecanico
+FROM ordens o
+JOIN bicicletas b ON b.id = o.bicicleta_id
+JOIN clientes c ON c.id = b.cliente_id
+LEFT JOIN mecanicos m ON m.id = o.mecanico_id
+ORDER BY o.id;</code></pre></div>
+</div></details>
+<h3 id="exercicios-7-quem-voltou">7. Quem voltou</h3>
+<p><strong>Enunciado.</strong> Quais clientes têm mais de uma ordem, e quanto gastaram em peças?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 7</span></summary><div>
+<p><strong>Resposta:</strong></p>
+<div class="guia-copiavel"><pre tabindex="0"><code>SELECT c.nome, COUNT(DISTINCT o.id) AS ordens,
+       COALESCE(SUM(p.quantidade * p.preco_centavos), 0) AS centavos
+FROM clientes c
+JOIN bicicletas b ON b.cliente_id = c.id
+JOIN ordens o ON o.bicicleta_id = b.id
+LEFT JOIN ordem_pecas p ON p.ordem_id = o.id
+GROUP BY c.id, c.nome
+HAVING COUNT(DISTINCT o.id) &gt; 1
+ORDER BY c.nome;</code></pre></div>
+<p>Sem o <code>DISTINCT</code>, uma ordem com três peças contaria como três ordens.</p>
+</div></details>
+<h3 id="exercicios-8-a-tela-em-12-colunas">8. A tela em 12 colunas</h3>
+<p><strong>Enunciado.</strong> No computador, o filtro ocupa um quarto da largura, e a lista, o resto. No celular, um fica sobre o outro. Quantas colunas cada um usa?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 8</span></summary><div>
+<p><strong>Resposta:</strong> 3 e 9 no computador; 12 e 12 no celular.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>.painel { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1rem; }
+.filtro, .lista { grid-column: span 12; }
+@media (min-width: 60rem) {
+  .filtro { grid-column: span 3; }
+  .lista { grid-column: span 9; }
+}</code></pre></div>
+</div></details>
+<h3 id="exercicios-9-a-critica-ao-layout">9. A crítica ao layout</h3>
+<p><strong>Enunciado.</strong> O desenho mostra a situação só pela cor (verde, amarelo, vermelho), uma lixeira pequena sem texto e valores alinhados à esquerda. O que você sugere?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 9</span></summary><div>
+<p><strong>Resposta:</strong> escrever a situação ao lado da cor; dar nome à lixeira (&quot;Apagar ordem 12&quot;) e uma área de toque de pelo menos 24 por 24 pixels, melhor ainda 44 por 44; alinhar os valores à direita, com duas casas. Diga o motivo de cada uma: quem não distingue cores, quem usa leitor de tela ou o dedo, quem compara números.</p>
+</div></details>
+<h3 id="exercicios-10-apagar-com-regra">10. Apagar com regra</h3>
+<p><strong>Enunciado.</strong> Ao clicar em apagar, pergunte antes. Ordem em conserto não pode ser apagada. Escreva a regra separada da tela.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 10</span></summary><div>
+<p><strong>Resposta:</strong></p>
+<div class="guia-copiavel"><pre tabindex="0"><code>function podeApagar(ordem) {
+  if (ordem.situacao === 'aberta') return { pode: true };
+  return { pode: false, motivo: `A ordem ${ordem.id} está ${ordem.situacao} e não pode ser apagada.` };
+}
+function apagar(lista, id, confirmar) {
+  const ordem = lista.find(o =&gt; o.id === id);
+  if (!ordem) return { lista, aviso: 'Ordem não encontrada.' };
+  const { pode, motivo } = podeApagar(ordem);
+  if (!pode) return { lista, aviso: motivo };
+  if (!confirmar(`Apagar a ordem ${id}?`)) return { lista, aviso: '' };
+  return { lista: lista.filter(o =&gt; o.id !== id), aviso: `Ordem ${id} apagada.` };
+}</code></pre></div>
+<p>A regra vem <strong>antes</strong> da pergunta: não se pede confirmação do que não pode acontecer. O servidor confere de novo.</p>
+</div></details>
+<h3 id="exercicios-11-a-fila">11. A fila</h3>
+<p><strong>Enunciado.</strong> Quando a ordem é entregue, o cliente recebe um aviso. Por que usar uma fila? E se a mesma mensagem chegar duas vezes?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 11</span></summary><div>
+<p><strong>Resposta:</strong> com a fila, a entrega não espera o envio nem falha se o serviço de mensagens cair. Muitas filas garantem entregar <strong>pelo menos uma vez</strong>, então pode haver repetição. Quem recebe guarda o número da mensagem e ignora a repetida:</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>function criarLeitor(enviar) {
+  const vistas = new Set();
+  return mensagem =&gt; {
+    if (vistas.has(mensagem.id)) return 'repetida';
+    enviar(mensagem);
+    vistas.add(mensagem.id);
+    return 'enviada';
+  };
+}</code></pre></div>
+<p>No exemplo, a lista fica na memória. Num sistema real, ela fica no banco. O número só é guardado depois do envio: se o envio falhar, a mensagem pode ser tentada de novo.</p>
+</div></details>
+          </section>
+
+          <p class="detalhe-atualizado">Atualizado em <time datetime="2026-12-26">26/12/2026</time></p>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo">
+              <img src="../assets/logo/logo-career-320.webp" alt="" loading="lazy" width="40" height="40" />
+              <span class="brand-text">Learn<span class="highlight">TECH</span></span>
+            </div>
+            <p>Curadoria estratégica de carreira e oportunidades para o ecossistema dev.</p>
+            <p class="footer-conheca"><a href="https://learn-tech-pied.vercel.app/conheca" target="_blank" rel="noopener noreferrer">Conheça o learnTECH<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+
+          <div class="footer-social-section">
+            <span class="social-label">Contato</span>
+            <div class="footer-socials">
+              <a href="https://github.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
+                <i class="bx bxl-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/douglasabnovato/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)">
+                <i class="bx bxl-linkedin-square" aria-hidden="true"></i>
+              </a>
+              <a href="https://instagram.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)">
+                <i class="bx bxl-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; <span id="year"></span> learnTECH. Todos os direitos reservados.</p>
+          <div class="tech-stack">
+            <span>Career, feito com </span>
+            <span class="stack-highlight">HTML + CSS + JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/guias.js"></script>
+  </body>
+</html>

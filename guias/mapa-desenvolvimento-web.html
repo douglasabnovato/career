@@ -1,0 +1,521 @@
+<!doctype html>
+<!-- GERADO por learntech-content (npm run copias) a partir de content/career/guias/. Não edite à mão. -->
+<html lang="pt-BR" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://learntech-content.douglasabnovato.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https://learntech-content.douglasabnovato.workers.dev https://www.google.com https://*.gstatic.com; connect-src 'self' https://learntech-content.douglasabnovato.workers.dev; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <title>Um mapa para aprender desenvolvimento web | Career | learnTECH</title>
+
+    <meta name="description" content="Um mapa para aprender front-end e back-end por entregas: cada etapa termina com algo que se pode mostrar." />
+
+    <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+
+    <link rel="canonical" href="https://douglasabnovato.github.io/career/guias/mapa-desenvolvimento-web.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Um mapa para aprender desenvolvimento web | Career | learnTECH" />
+    <meta property="og:description" content="Um mapa para aprender front-end e back-end por entregas: cada etapa termina com algo que se pode mostrar." />
+    <meta property="og:url" content="https://douglasabnovato.github.io/career/guias/mapa-desenvolvimento-web.html" />
+    <meta property="og:image" content="https://douglasabnovato.github.io/career/public/og-image-career.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="../public/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png" />
+    <link rel="manifest" href="../public/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" /></noscript>
+
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/detalhe.css" />
+    <link rel="stylesheet" href="../css/guias.css" />
+
+    <script src="../js/tema-inicial.js"></script>
+    <!-- Em localhost, impede a janela e o envio do SDK. Tem de vir antes dele. -->
+    <script src="../js/ambiente-local.js" defer></script>
+    <!-- SDK de identificação direto no HTML (o modal costuma ser o LCP): roda logo depois do parse, sem esperar o main.js e os módulos de dados.
+         O id faz o carregarIdentificacao() do api.js não injetar de novo. -->
+    <script
+      id="learntech-sdk"
+      src="https://learntech-content.douglasabnovato.workers.dev/sdk/identificacao.js"
+      data-projeto="career"
+      data-privacidade="https://learn-tech-pied.vercel.app/privacy"
+      defer
+    ></script>
+    <script src="../js/estilos-assincronos.js" defer></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-container">
+        <div class="header-top">
+          <a href="../" class="logo" aria-label="LearnTECH Career, página inicial">
+            <img src="../assets/logo/logo-career-320.webp" alt="" width="40" height="40" />
+            <span class="brand-text">
+              Learn<span class="highlight">TECH</span>
+              <small>Career</small>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Na página de detalhe, cada item do menu volta ao catálogo já na seção escolhida. -->
+        <nav class="header-menu" id="header-menu" aria-label="Seções do catálogo">
+          <a href="../index.html" class="nav-link" data-secao="jobs">Oportunidades</a>
+          <a href="../index.html" class="nav-link" data-secao="companies">Empresas</a>
+          <a href="../index.html" class="nav-link" data-secao="profiles">Devs</a>
+          <a href="../index.html" class="nav-link" data-secao="curriculos">Currículos</a>
+          <a href="./" class="nav-link active">Guias</a>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Alternar tema claro e escuro"
+          >
+            <i class="bx bx-sun" id="theme-icon" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="detalhe-page">
+      <div class="container guia-container" data-guia="mapa-desenvolvimento-web">
+        <p class="sr-only" id="guia-aviso" role="status"></p>
+        <a href="./" class="detalhe-voltar">
+          <i class="bx bx-arrow-back" aria-hidden="true"></i>
+          <span>Todos os guias</span>
+        </a>
+
+        <header class="guia-cabecalho">
+          <p class="detalhe-tipo">Guia de carreira</p>
+          <h1 class="detalhe-titulo">Um mapa para aprender desenvolvimento web</h1>
+          <p class="guia-resumo">Um mapa para aprender front-end e back-end por entregas: cada etapa termina com algo que se pode mostrar.</p>
+          <p class="guia-meta"><span class="badge">Estudo</span> <span>10 min de leitura</span> <span>14 exercícios com resposta</span></p>
+        </header>
+
+        <div class="guia-colunas">
+          <nav class="guia-sumario" aria-label="Nesta página">
+            <details>
+            <summary>Nesta página</summary>
+            <ul>
+              <li>
+                <a href="#o-guia">O guia</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#como-usar">Como usar</a></li>
+                  <li class="guia-sumario__n3"><a href="#as-8-etapas">As 8 etapas</a></li>
+                  <li class="guia-sumario__n3"><a href="#etapa-por-etapa">Etapa por etapa</a></li>
+                  <li class="guia-sumario__n4"><a href="#1-pagina">1. Página</a></li>
+                  <li class="guia-sumario__n4"><a href="#2-comportamento">2. Comportamento</a></li>
+                  <li class="guia-sumario__n4"><a href="#3-versoes">3. Versões</a></li>
+                  <li class="guia-sumario__n4"><a href="#4-internet">4. Internet</a></li>
+                  <li class="guia-sumario__n4"><a href="#5-componentes">5. Componentes</a></li>
+                  <li class="guia-sumario__n4"><a href="#6-servidor">6. Servidor</a></li>
+                  <li class="guia-sumario__n4"><a href="#7-dados-e-acesso">7. Dados e acesso</a></li>
+                  <li class="guia-sumario__n4"><a href="#8-qualidade">8. Qualidade</a></li>
+                  <li class="guia-sumario__n3"><a href="#os-niveis">Os níveis</a></li>
+                  <li class="guia-sumario__n3"><a href="#convivencia-tambem-se-treina">Convivência também se treina</a></li>
+                  <li class="guia-sumario__n3"><a href="#um-plano-de-12-semanas">Um plano de 12 semanas</a></li>
+                  <li class="guia-sumario__n3"><a href="#comece-hoje-em-30-minutos">Comece hoje, em 30 minutos</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#o-mapa-para-marcar">O mapa para marcar</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#mapa-fundamentos">Fundamentos</a></li>
+                  <li class="guia-sumario__n3"><a href="#mapa-html-e-css">HTML e CSS</a></li>
+                  <li class="guia-sumario__n3"><a href="#mapa-javascript">JavaScript</a></li>
+                  <li class="guia-sumario__n3"><a href="#mapa-git-e-github">Git e GitHub</a></li>
+                  <li class="guia-sumario__n3"><a href="#mapa-react">React</a></li>
+                  <li class="guia-sumario__n3"><a href="#mapa-servidor-e-dados">Servidor e dados</a></li>
+                  <li class="guia-sumario__n3"><a href="#mapa-testes">Testes</a></li>
+                  <li class="guia-sumario__n3"><a href="#mapa-trabalho-em-equipe">Trabalho em equipe</a></li>
+                  <li class="guia-sumario__n3"><a href="#mapa-projetos-para-praticar">Projetos para praticar</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#exercicios-resolvidos">Exercícios resolvidos</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#exercicios-1-a-ordem">1. A ordem</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-2-o-que-pedem-as-vagas">2. O que pedem as vagas</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-3-html-com-significado">3. HTML com significado</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-4-filtrar-e-transformar">4. Filtrar e transformar</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-5-contar">5. Contar</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-6-o-verbo-e-a-resposta">6. O verbo e a resposta</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-7-conferir-no-servidor">7. Conferir no servidor</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-8-sql">8. SQL</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-9-o-dado-dos-outros">9. O dado dos outros</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-10-um-commit">10. Um commit</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-11-o-que-testar-primeiro">11. O que testar primeiro</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-12-pedir-ajuda">12. Pedir ajuda</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-13-junior-ou-pleno">13. Júnior ou pleno</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-14-o-tempo-do-plano">14. O tempo do plano</a></li>
+                </ul>
+              </li>
+            </ul>
+            </details>
+          </nav>
+
+          <article class="guia-corpo">
+          <section class="guia-parte" aria-labelledby="o-guia">
+            <h2 id="o-guia">O guia</h2>
+<p>Um roadmap mostra tudo o que existe, e por isso assusta. Ninguém aprende tudo antes de trabalhar. Use o mapa para decidir <strong>o próximo passo</strong>, e não para medir o que falta.</p>
+<h3 id="como-usar">Como usar</h3>
+<ol>
+<li><strong>Uma etapa por vez.</strong> Só avance quando a entrega estiver no ar.</li>
+<li><strong>Metade lendo, metade fazendo</strong>, no máximo. Se passou uma semana sem escrever código, inverta.</li>
+<li><strong>Uma ferramenta de cada tipo.</strong> React <strong>ou</strong> Vue. PostgreSQL <strong>ou</strong> MySQL. A segunda é bem mais rápida de aprender que a primeira.</li>
+<li><strong>Compare com as vagas.</strong> Leia 10 anúncios que você aceitaria e conte o que se repete. O que aparece em 7 vem antes do que aparece em 1.</li>
+</ol>
+<h3 id="as-8-etapas">As 8 etapas</h3>
+<p>Vamos usar um só projeto, que cresce: um <strong>controle de empréstimos</strong>, para saber com quem estão os seus livros e ferramentas.</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: As 8 etapas: Etapa, Aprender, Entrega" tabindex="0"><table>
+<thead><tr><th scope="col">Etapa</th><th scope="col">Aprender</th><th scope="col">Entrega</th></tr></thead>
+<tbody>
+<tr><td>1. Página</td><td>HTML semântico, formulários, CSS, celular</td><td>a página com a lista escrita à mão</td></tr>
+<tr><td>2. Comportamento</td><td>JavaScript, eventos, listas e objetos</td><td>incluir e devolver sem recarregar a página</td></tr>
+<tr><td>3. Versões</td><td>Git, branch, pull request, issue</td><td>o projeto no GitHub, com README</td></tr>
+<tr><td>4. Internet</td><td>HTTP, JSON, navegador, publicação</td><td>o projeto no ar, com um endereço</td></tr>
+<tr><td>5. Componentes</td><td>React, estado, rotas, TypeScript</td><td>a mesma tela, dividida em componentes</td></tr>
+<tr><td>6. Servidor</td><td>Node, Express, REST</td><td>uma API com criar, ler, alterar e apagar</td></tr>
+<tr><td>7. Dados e acesso</td><td>SQL, relacionamentos, login</td><td>cada pessoa vê só os seus empréstimos</td></tr>
+<tr><td>8. Qualidade</td><td>testes, CI, acessibilidade, desempenho</td><td>testes rodando sozinhos a cada mudança</td></tr>
+</tbody></table></div>
+<p><strong>Quer só front-end?</strong> Etapas 1 a 5 e 8. <strong>Só back-end?</strong> Um pouco da 1 e da 2, e depois 3, 4, 6, 7 e 8. <strong>As duas pontas?</strong> Todas, mas com uma mais forte.</p>
+<h3 id="etapa-por-etapa">Etapa por etapa</h3>
+<h4 id="1-pagina">1. Página</h4>
+<p>A página tem três camadas: <strong>HTML</strong> diz o que é, <strong>CSS</strong> diz como aparece, <strong>JavaScript</strong> diz o que faz. Se o HTML está certo, a página funciona até sem as outras duas.</p>
+<p><strong>Pronto quando:</strong> dá para usar só com o teclado e numa tela de 360 pixels.</p>
+<h4 id="2-comportamento">2. Comportamento</h4>
+<p>Funções, condições, repetição, <code>map</code>, <code>filter</code> e <code>find</code>. Guarde a lista no <code>localStorage</code> para ela sobreviver ao recarregar.</p>
+<p><strong>Pronto quando:</strong> você explica cada linha sem dizer &quot;copiei e funcionou&quot;.</p>
+<h4 id="3-versoes">3. Versões</h4>
+<p>Um commit conta <strong>uma</strong> mudança. Trabalhe em branch e abra pull request até para você mesmo: é um treino de explicar.</p>
+<p><strong>Pronto quando:</strong> outra pessoa consegue rodar o projeto só com o README.</p>
+<h4 id="4-internet">4. Internet</h4>
+<p>Saiba o que acontece entre digitar o endereço e ver a página: nome, servidor, pedido, resposta. Aprenda os verbos <code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>PATCH</code> e <code>DELETE</code>, e as famílias de resposta 200, 400 e 500.</p>
+<p><strong>Pronto quando:</strong> você acha um pedido que falhou nas ferramentas do navegador.</p>
+<h4 id="5-componentes">5. Componentes</h4>
+<p>Comece pelo estado e pelas propriedades. Só procure uma biblioteca de estado global quando sentir o problema que ela resolve.</p>
+<p><strong>Pronto quando:</strong> você sabe dizer onde cada informação mora, e por quê.</p>
+<h4 id="6-servidor">6. Servidor</h4>
+<p>Uma rota faz uma coisa. O servidor <strong>confere tudo</strong> o que recebe, mesmo que a tela já tenha conferido.</p>
+<p><strong>Pronto quando:</strong> um pedido errado recebe uma mensagem clara, e não um erro 500.</p>
+<h4 id="7-dados-e-acesso">7. Dados e acesso</h4>
+<p>Desenhe as tabelas no papel antes. Nunca guarde a senha: guarde um resumo dela, feito por uma função própria para senhas.</p>
+<p><strong>Pronto quando:</strong> trocar o número no endereço não mostra os dados de outra pessoa.</p>
+<h4 id="8-qualidade">8. Qualidade</h4>
+<p>Teste primeiro o que mais doeria se quebrasse. Depois, faça os testes rodarem sozinhos.</p>
+<p><strong>Pronto quando:</strong> você muda o código sem medo.</p>
+<h3 id="os-niveis">Os níveis</h3>
+<p>Os nomes mudam de empresa para empresa. A diferença está menos nas ferramentas e mais em <strong>quanta incerteza</strong> você resolve sozinho.</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Os níveis: Nível, Costuma receber, Costuma entregar" tabindex="0"><table>
+<thead><tr><th scope="col">Nível</th><th scope="col">Costuma receber</th><th scope="col">Costuma entregar</th></tr></thead>
+<tbody>
+<tr><td>Júnior</td><td>uma tarefa bem descrita</td><td>a tarefa pronta, com perguntas pelo caminho</td></tr>
+<tr><td>Pleno</td><td>um problema</td><td>uma solução, com as escolhas explicadas</td></tr>
+<tr><td>Sênior</td><td>uma situação confusa</td><td>o problema definido, e o time andando melhor</td></tr>
+</tbody></table></div>
+<p>Depois do sênior, há dois caminhos: <strong>código</strong> (referência técnica, arquitetura, especialista) e <strong>pessoas e produto</strong> (liderança de time, produto, direção). Dá para trocar.</p>
+<h3 id="convivencia-tambem-se-treina">Convivência também se treina</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Convivência também se treina: Habilidade, Um treino para esta semana" tabindex="0"><table>
+<thead><tr><th scope="col">Habilidade</th><th scope="col">Um treino para esta semana</th></tr></thead>
+<tbody>
+<tr><td>Comunicação</td><td>explicar uma tarefa em 3 frases a quem não programa</td></tr>
+<tr><td>Pedir ajuda</td><td>dizer o que tentou, o que esperava e o que aconteceu</td></tr>
+<tr><td>Trabalho em equipe</td><td>comentar um pull request com uma pergunta, e não com uma ordem</td></tr>
+<tr><td>Organização</td><td>começar o dia escolhendo <strong>uma</strong> entrega</td></tr>
+<tr><td>Inglês técnico</td><td>ler uma página de documentação por dia, sem tradutor</td></tr>
+</tbody></table></div>
+<h3 id="um-plano-de-12-semanas">Um plano de 12 semanas</h3>
+<p>Com cerca de 8 horas por semana, para as etapas 1 a 4:</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Um plano de 12 semanas: Semanas, Foco" tabindex="0"><table>
+<thead><tr><th scope="col">Semanas</th><th scope="col">Foco</th></tr></thead>
+<tbody>
+<tr><td>1 a 3</td><td>página, celular e teclado</td></tr>
+<tr><td>4 a 7</td><td>JavaScript e a lista funcionando</td></tr>
+<tr><td>8 e 9</td><td>Git, README e pull request</td></tr>
+<tr><td>10 e 11</td><td>HTTP, publicação e correções</td></tr>
+<tr><td>12</td><td>mostrar a três pessoas e consertar o que travou</td></tr>
+</tbody></table></div>
+<p>É uma sugestão para ajustar, e não uma promessa. Quem tem 4 horas leva cerca do dobro.</p>
+<h3 id="comece-hoje-em-30-minutos">Comece hoje, em 30 minutos</h3>
+<ul class="guia-marcar">
+<li><label><input type="checkbox" /> <span>Marquei <a href="#o-mapa-para-marcar">no mapa</a> o que já sei <strong>mostrar</strong>.</span></label></li>
+<li><label><input type="checkbox" /> <span>Escolhi a etapa e escrevi a entrega em uma frase.</span></label></li>
+<li><label><input type="checkbox" /> <span>Li três anúncios e anotei o que se repete.</span></label></li>
+</ul>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="o-mapa-para-marcar">
+            <h2 id="o-mapa-para-marcar">O mapa para marcar</h2>
+<p>Marque só o que você consegue <strong>mostrar</strong>. A coluna da direita diz como. Os itens com ◦ podem esperar.</p>
+<h3 id="mapa-fundamentos">Fundamentos</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Fundamentos: Item, Sei quando" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Item</th><th scope="col">Sei quando</th></tr></thead>
+<tbody>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Fundamentos: Lógica de programação" /></label></td><td>Lógica de programação</td><td>resolvo no papel antes do código</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Fundamentos: HTTP e seus verbos" /></label></td><td>HTTP e seus verbos</td><td>digo qual verbo usar em cada caso</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Fundamentos: Como a internet funciona: DNS, navegador, hospedagem" /></label></td><td>Como a internet funciona: DNS, navegador, hospedagem</td><td>explico o caminho de um endereço</td></tr>
+</tbody></table></div>
+<h3 id="mapa-html-e-css">HTML e CSS</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: HTML e CSS: Item, Sei quando" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Item</th><th scope="col">Sei quando</th></tr></thead>
+<tbody>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="HTML e CSS: HTML semântico" /></label></td><td>HTML semântico</td><td>a página faz sentido sem CSS</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="HTML e CSS: Formulários" /></label></td><td>Formulários</td><td>todo campo tem rótulo e mensagem de erro</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="HTML e CSS: Estrutura: flexbox e grid" /></label></td><td>Estrutura: flexbox e grid</td><td>escolho entre os dois e digo o motivo</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="HTML e CSS: Responsividade" /></label></td><td>Responsividade</td><td>funciona em 360 e em 1440 pixels</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="HTML e CSS: Acessibilidade" /></label></td><td>Acessibilidade</td><td>uso a página só com o teclado</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="HTML e CSS: Protótipo: rascunho e Figma" /></label></td><td>Protótipo: rascunho e Figma</td><td>desenho antes de programar</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="HTML e CSS: ◦ Pré-processadores: Sass, PostCSS; Less em projeto antigo" /></label></td><td>◦ Pré-processadores: Sass, PostCSS; Less em projeto antigo</td><td>leio um arquivo existente</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="HTML e CSS: ◦ Frameworks de CSS, como Tailwind" /></label></td><td>◦ Frameworks de CSS, como Tailwind</td><td>sei o que o CSS gerado faz</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="HTML e CSS: ◦ CSS dentro do JavaScript, como Styled Components" /></label></td><td>◦ CSS dentro do JavaScript, como Styled Components</td><td>digo o que se ganha e o que se perde</td></tr>
+</tbody></table></div>
+<h3 id="mapa-javascript">JavaScript</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: JavaScript: Item, Sei quando" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Item</th><th scope="col">Sei quando</th></tr></thead>
+<tbody>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="JavaScript: Métodos de listas e textos" /></label></td><td>Métodos de listas e textos</td><td>troco um laço por <code>map</code> ou <code>filter</code> e volto</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="JavaScript: JSON" /></label></td><td>JSON</td><td>leio, transformo e gravo</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="JavaScript: Pedidos a uma API" /></label></td><td>Pedidos a uma API</td><td>trato espera, erro e lista vazia</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="JavaScript: localStorage" /></label></td><td><code>localStorage</code></td><td>os dados continuam depois de recarregar</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="JavaScript: Orientação a objetos" /></label></td><td>Orientação a objetos</td><td>crio uma classe e digo por que precisei dela</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="JavaScript: TypeScript" /></label></td><td>TypeScript</td><td>descrevo o formato de um objeto</td></tr>
+</tbody></table></div>
+<h3 id="mapa-git-e-github">Git e GitHub</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Git e GitHub: Item, Sei quando" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Item</th><th scope="col">Sei quando</th></tr></thead>
+<tbody>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Git e GitHub: Comandos do dia a dia" /></label></td><td>Comandos do dia a dia</td><td>desfaço um engano sem apagar tudo</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Git e GitHub: Branch e pull request" /></label></td><td>Branch e pull request</td><td>cada mudança tem o seu</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Git e GitHub: Issues" /></label></td><td>Issues</td><td>escrevo um defeito que outra pessoa repete</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Git e GitHub: Fluxos, como git flow" /></label></td><td>Fluxos, como git flow</td><td>explico o fluxo do meu projeto</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Git e GitHub: ◦ Avançado: rebase, bisect" /></label></td><td>◦ Avançado: rebase, bisect</td><td>acho o commit que quebrou</td></tr>
+</tbody></table></div>
+<h3 id="mapa-react">React</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: React: Item, Sei quando" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Item</th><th scope="col">Sei quando</th></tr></thead>
+<tbody>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="React: Componentes e propriedades" /></label></td><td>Componentes e propriedades</td><td>divido uma tela em partes</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="React: Estado, hooks e ciclo de vida" /></label></td><td>Estado, hooks e ciclo de vida</td><td>digo quando a tela é refeita</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="React: Rotas, com React Router" /></label></td><td>Rotas, com React Router</td><td>cada tela tem endereço</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="React: Context API" /></label></td><td>Context API</td><td>evito passar o mesmo dado por cinco níveis</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="React: ◦ Estado global, como Redux" /></label></td><td>◦ Estado global, como Redux</td><td>mostro o problema que ele resolveu</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="React: ◦ Next.js" /></label></td><td>◦ Next.js</td><td>digo o que roda no servidor</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="React: ◦ GraphQL" /></label></td><td>◦ GraphQL</td><td>comparo com REST</td></tr>
+</tbody></table></div>
+<h3 id="mapa-servidor-e-dados">Servidor e dados</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Servidor e dados: Item, Sei quando" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Item</th><th scope="col">Sei quando</th></tr></thead>
+<tbody>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Servidor e dados: Node: módulos e scripts do npm" /></label></td><td>Node: módulos e scripts do npm</td><td>crio um comando para o projeto</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Servidor e dados: Express" /></label></td><td>Express</td><td>separo rota, regra e dados</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Servidor e dados: CRUD" /></label></td><td>CRUD</td><td>as quatro operações, com erros tratados</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Servidor e dados: Sessão e login" /></label></td><td>Sessão e login</td><td>sair realmente encerra o acesso</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Servidor e dados: SQL e banco relacional" /></label></td><td>SQL e banco relacional</td><td>junto duas tabelas</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Servidor e dados: Banco não relacional, como MongoDB" /></label></td><td>Banco não relacional, como MongoDB</td><td>digo quando prefiro cada um</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Servidor e dados: ORM" /></label></td><td>ORM</td><td>mostro o SQL que ele gerou</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Servidor e dados: Princípios SOLID" /></label></td><td>Princípios SOLID</td><td>melhoro um código meu com um deles</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Servidor e dados: Publicação" /></label></td><td>Publicação</td><td>subo uma versão e sei voltar à anterior</td></tr>
+</tbody></table></div>
+<h3 id="mapa-testes">Testes</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Testes: Item, Sei quando" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Item</th><th scope="col">Sei quando</th></tr></thead>
+<tbody>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Testes: Unitário, com Jest, Vitest ou o do Node" /></label></td><td>Unitário, com Jest, Vitest ou o do Node</td><td>testo o caso comum, o vazio e o errado</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Testes: De tela, com Testing Library" /></label></td><td>De tela, com Testing Library</td><td>procuro o botão pelo nome, como a pessoa faria</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Testes: De integração" /></label></td><td>De integração</td><td>testo a rota com o banco</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Testes: De ponta a ponta, com Cypress ou Playwright" /></label></td><td>De ponta a ponta, com Cypress ou Playwright</td><td>cubro o caminho principal</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Testes: TDD" /></label></td><td>TDD</td><td>escrevo o teste e o vejo falhar primeiro</td></tr>
+</tbody></table></div>
+<p>Mocha e Jasmine aparecem em projetos mais antigos. A ideia é a mesma.</p>
+<h3 id="mapa-trabalho-em-equipe">Trabalho em equipe</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Trabalho em equipe: Item, Sei quando" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Item</th><th scope="col">Sei quando</th></tr></thead>
+<tbody>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Trabalho em equipe: Kanban e Scrum" /></label></td><td>Kanban e Scrum</td><td>digo o que está parado, e por quê</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Trabalho em equipe: Comunicação" /></label></td><td>Comunicação</td><td>aviso o atraso antes do prazo</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Trabalho em equipe: Aprender sob demanda" /></label></td><td>Aprender sob demanda</td><td>acho a resposta na documentação</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Trabalho em equipe: Autogestão, foco e pontualidade" /></label></td><td>Autogestão, foco e pontualidade</td><td>cumpro o que combinei na semana</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Trabalho em equipe: Inglês" /></label></td><td>Inglês</td><td>leio a documentação e escrevo uma issue</td></tr>
+<tr><td><label class="guia-caixa"><input type="checkbox" aria-label="Trabalho em equipe: ◦ Orientar outras pessoas" /></label></td><td>◦ Orientar outras pessoas</td><td>reviso explicando o motivo</td></tr>
+</tbody></table></div>
+<h3 id="mapa-projetos-para-praticar">Projetos para praticar</h3>
+<p>Página de um negócio do bairro, blog, catálogo, loja simples, conversor de medidas, busca numa API pública e o controle de empréstimos do guia.</p>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="exercicios-resolvidos">
+            <h2 id="exercicios-resolvidos">Exercícios resolvidos</h2>
+            <div class="guia-acoes"></div>
+<p>Os enunciados são nossos. Os de código foram executados, e dão o resultado mostrado.</p>
+<h3 id="exercicios-1-a-ordem">1. A ordem</h3>
+<p><strong>Enunciado.</strong> Léo sabe HTML e CSS e quer começar por Redux. O que falta antes?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 1</span></summary><div>
+<p><strong>Resposta:</strong> JavaScript, React, estado e propriedades. O Redux organiza um estado que cresceu demais; sem o problema, a ferramenta parece só trabalho extra.</p>
+</div></details>
+<h3 id="exercicios-2-o-que-pedem-as-vagas">2. O que pedem as vagas</h3>
+<p><strong>Enunciado.</strong> Em 10 anúncios, contaram-se: Git 9, React 8, TypeScript 7, testes 5, GraphQL 1. Você sabe Git e React. Qual é o próximo?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 2</span></summary><div>
+<p><strong>Resposta:</strong> TypeScript. Aparece em 7 de 10 e apoia o React, que você já usa.</p>
+</div></details>
+<h3 id="exercicios-3-html-com-significado">3. HTML com significado</h3>
+<p><strong>Enunciado.</strong> Conserte: <code>&lt;div onclick=&quot;salvar()&quot;&gt;Salvar&lt;/div&gt;</code></p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 3</span></summary><div>
+<p><strong>Resposta:</strong> <code>&lt;button type=&quot;button&quot; onclick=&quot;salvar()&quot;&gt;Salvar&lt;/button&gt;</code>. O botão recebe foco, funciona com Enter e Espaço e é anunciado como botão pelo leitor de tela.</p>
+</div></details>
+<h3 id="exercicios-4-filtrar-e-transformar">4. Filtrar e transformar</h3>
+<p><strong>Enunciado.</strong> Escreva <code>atrasados(lista, hoje)</code>, que devolve os nomes dos itens não devolvidos com prazo antes de hoje.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 4</span></summary><div>
+<p><strong>Resposta:</strong></p>
+<div class="guia-copiavel"><pre tabindex="0"><code>function atrasados(lista, hoje) {
+  return lista
+    .filter(e =&gt; !e.devolvido &amp;&amp; e.prazo &lt; hoje)
+    .map(e =&gt; e.item);
+}</code></pre></div>
+<p>As datas no formato <code>2027-03-09</code> podem ser comparadas como texto, porque o ano vem primeiro.</p>
+</div></details>
+<h3 id="exercicios-5-contar">5. Contar</h3>
+<p><strong>Enunciado.</strong> Escreva <code>porPessoa(lista)</code>, que conta quantos itens estão com cada pessoa.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 5</span></summary><div>
+<p><strong>Resposta:</strong></p>
+<div class="guia-copiavel"><pre tabindex="0"><code>function porPessoa(lista) {
+  const total = {};
+  for (const e of lista) {
+    if (!e.devolvido) total[e.pessoa] = (total[e.pessoa] ?? 0) + 1;
+  }
+  return total;
+}</code></pre></div>
+</div></details>
+<h3 id="exercicios-6-o-verbo-e-a-resposta">6. O verbo e a resposta</h3>
+<p><strong>Enunciado.</strong> Escolha o verbo e o código de resposta: (a) ver os empréstimos; (b) criar um; (c) marcar como devolvido; (d) apagar; (e) pedir um que não existe.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 6</span></summary><div>
+<p><strong>Resposta:</strong> (a) <code>GET</code>, 200. (b) <code>POST</code>, 201. (c) <code>PATCH</code>, 200. (d) <code>DELETE</code>, 204. (e) <code>GET</code>, 404.</p>
+</div></details>
+<h3 id="exercicios-7-conferir-no-servidor">7. Conferir no servidor</h3>
+<p><strong>Enunciado.</strong> A tela já exige o nome do item. O servidor precisa conferir de novo? Escreva <code>validar(corpo)</code>.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 7</span></summary><div>
+<p><strong>Resposta:</strong> sim. Qualquer pessoa pode mandar um pedido sem passar pela tela.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>function validar(corpo) {
+  const erros = [];
+  if (typeof corpo?.item !== 'string' || corpo.item.trim() === '') erros.push('Informe o item.');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(corpo?.prazo ?? '')) erros.push('Informe o prazo como AAAA-MM-DD.');
+  return erros;
+}</code></pre></div>
+<p>Ela confere o formato da data, mas não se o dia existe: <code>2027-99-99</code> passaria. Essa é a melhoria seguinte.</p>
+</div></details>
+<h3 id="exercicios-8-sql">8. SQL</h3>
+<p><strong>Enunciado.</strong> Tabelas: <code>pessoas(id, nome)</code> e <code>emprestimos(id, pessoa_id, item, devolvido)</code>. Liste cada pessoa com o total em aberto, inclusive quem não tem nenhum.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 8</span></summary><div>
+<p><strong>Resposta:</strong></p>
+<div class="guia-copiavel"><pre tabindex="0"><code>SELECT p.nome, COUNT(e.id) AS abertos
+FROM pessoas p
+LEFT JOIN emprestimos e ON e.pessoa_id = p.id AND e.devolvido = 0
+GROUP BY p.id, p.nome
+ORDER BY p.nome;</code></pre></div>
+<p>O <code>LEFT JOIN</code> mantém quem não tem empréstimo. Se <code>devolvido = 0</code> estivesse num <code>WHERE</code>, essas pessoas sumiriam.</p>
+</div></details>
+<h3 id="exercicios-9-o-dado-dos-outros">9. O dado dos outros</h3>
+<p><strong>Enunciado.</strong> A rota <code>/emprestimos/12</code> devolve o empréstimo 12 para qualquer pessoa logada. Qual é o defeito e o conserto?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 9</span></summary><div>
+<p><strong>Resposta:</strong> falta conferir o dono. A busca deve usar o número <strong>e</strong> a pessoa da sessão. Se não achar, responda 404, sem revelar que o item existe.</p>
+</div></details>
+<h3 id="exercicios-10-um-commit">10. Um commit</h3>
+<p><strong>Enunciado.</strong> Melhore a mensagem &quot;ajustes&quot;.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 10</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Mostra aviso quando o prazo está vazio&quot;. Diz o que muda para quem usa. Se não couber em uma frase, talvez sejam dois commits.</p>
+</div></details>
+<h3 id="exercicios-11-o-que-testar-primeiro">11. O que testar primeiro</h3>
+<p><strong>Enunciado.</strong> Há tempo para dois testes no controle de empréstimos. Quais?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 11</span></summary><div>
+<p><strong>Resposta:</strong> que uma pessoa não vê os dados de outra e que um empréstimo criado aparece na lista. O primeiro protege as pessoas; o segundo, a função principal.</p>
+</div></details>
+<h3 id="exercicios-12-pedir-ajuda">12. Pedir ajuda</h3>
+<p><strong>Enunciado.</strong> Melhore: &quot;Não funciona, alguém ajuda?&quot;</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 12</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Ao salvar um empréstimo, recebo 400 com a mensagem <em>Informe o prazo</em>. Esperava que salvasse. Já conferi que o campo está preenchido, e na aba Rede o prazo sai como <code>09/03/2027</code>. O formato pode ser a causa?&quot;</p>
+</div></details>
+<h3 id="exercicios-13-junior-ou-pleno">13. Júnior ou pleno</h3>
+<p><strong>Enunciado.</strong> O pedido é: &quot;Os usuários esquecem de devolver. Resolva.&quot; Esse pedido se parece mais com qual nível? Qual é o primeiro passo?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 13</span></summary><div>
+<p><strong>Resposta:</strong> pleno, porque chega um problema, e não uma tarefa. O primeiro passo é entender: quantos esquecem, e por quê? O aviso por e-mail é só uma das soluções.</p>
+</div></details>
+<h3 id="exercicios-14-o-tempo-do-plano">14. O tempo do plano</h3>
+<p><strong>Enunciado.</strong> O plano de 12 semanas usa 8 horas por semana. Quantas horas são? Com 5 horas por semana, quantas semanas leva?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 14</span></summary><div>
+<p><strong>Resolução.</strong> 12 × 8 = 96. 96 ÷ 5 = 19,2.</p>
+<p><strong>Resposta:</strong> 96 horas, e 20 semanas.</p>
+</div></details>
+          </section>
+
+          <p class="detalhe-atualizado">Atualizado em <time datetime="2026-12-26">26/12/2026</time></p>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo">
+              <img src="../assets/logo/logo-career-320.webp" alt="" loading="lazy" width="40" height="40" />
+              <span class="brand-text">Learn<span class="highlight">TECH</span></span>
+            </div>
+            <p>Curadoria estratégica de carreira e oportunidades para o ecossistema dev.</p>
+            <p class="footer-conheca"><a href="https://learn-tech-pied.vercel.app/conheca" target="_blank" rel="noopener noreferrer">Conheça o learnTECH<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+
+          <div class="footer-social-section">
+            <span class="social-label">Contato</span>
+            <div class="footer-socials">
+              <a href="https://github.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
+                <i class="bx bxl-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/douglasabnovato/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)">
+                <i class="bx bxl-linkedin-square" aria-hidden="true"></i>
+              </a>
+              <a href="https://instagram.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)">
+                <i class="bx bxl-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; <span id="year"></span> learnTECH. Todos os direitos reservados.</p>
+          <div class="tech-stack">
+            <span>Career, feito com </span>
+            <span class="stack-highlight">HTML + CSS + JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/guias.js"></script>
+  </body>
+</html>

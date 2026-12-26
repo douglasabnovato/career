@@ -152,10 +152,21 @@ function textoParaCopiar(caixa) {
 function ligarCopiar() {
   const aviso = $("guia-aviso"); /* região viva, já no HTML */
   if (!navigator.clipboard || !aviso) return;
-  document.querySelectorAll("pre, #modelos-para-copiar ~ blockquote").forEach((el) => {
-    const caixa = el.closest(".guia-copiavel");
+  let titulo = "";
+  let n = 0;
+  document.querySelectorAll(".guia-corpo :is(h2, h3, h4, h5), .guia-copiavel").forEach((caixa) => {
+    if (!caixa.matches(".guia-copiavel")) {
+      titulo = caixa.textContent.trim();
+      n = 0;
+      return;
+    }
+    n++;
     const botao = criar("button", "guia-botao guia-copiar", "Copiar");
     botao.type = "button";
+    /* O roteiro em inglês tem lang="en": o botão continua em português. */
+    botao.lang = "pt-BR";
+    /* Cada botão diz o que copia. O segundo sob o mesmo título leva o número. */
+    botao.setAttribute("aria-label", `Copiar: ${titulo}${n > 1 ? ` (${n})` : ""}`);
     botao.addEventListener("click", async () => {
       let resultado = "Copiado";
       try {

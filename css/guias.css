@@ -236,7 +236,7 @@
 }
 
 /* O lugar do botão "Copiar" já fica reservado: quando ele chega, nada desce. */
-#modelos-para-copiar ~ blockquote.guia-copiavel {
+blockquote.guia-copiavel {
   padding-top: 3.5rem;
 }
 

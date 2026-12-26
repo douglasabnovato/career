@@ -6,6 +6,8 @@ import { profiles } from "./perfis-dev.js";
 import { launchBanner, montarDestaques } from "./banner-data.js";
 import { normalizar, urlSegura, textoContador, ROTULOS_SECOES } from "./utils.js";
 import { iniciarBanner } from "./banner.js";
+
+import { miniatura } from "./miniaturas.js";
 import { inicializarTema } from "./theme.js";
 import { carregarRenderCurriculos, carregarCopiaCurriculos } from "./curriculos-sob-demanda.js";
 import {
@@ -52,7 +54,7 @@ export const App = {
     busca: document.querySelector("#search-input"),
     filtroCategoria: document.querySelector("#category-filter"),
     caixaFiltro: document.querySelector("#category-filter-box"),
-    navLinks: document.querySelectorAll(".nav-link"),
+    navLinks: document.querySelectorAll("button.nav-link") /* "Guias" é um link para outra página, e não uma seção */,
     titulo: document.querySelector("#section-title"),
     subtitulo: document.querySelector("#section-subtitle"),
     contador: document.querySelector("#items-counter"),
@@ -77,14 +79,14 @@ export const App = {
     },
 
     jobs: {
-      titulo: 'Plataformas <span class="highlight">Jobs</span>',
+      titulo: 'Plataformas de <span class="highlight">vagas</span>',
       subtitulo: "Os melhores lugares para buscar sua próxima vaga tech.",
       ...ROTULOS_SECOES.jobs,
       acao: "Ver Oportunidade",
     },
 
     profiles: {
-      titulo: 'Dev <span class="highlight">Profiles</span>',
+      titulo: 'Perfis de <span class="highlight">devs</span>',
       subtitulo: "Referências e mentores que inspiram a comunidade.",
       ...ROTULOS_SECOES.profiles,
       acao: "Ver Perfil",
@@ -247,7 +249,7 @@ export const App = {
         link.appendChild(aviso);
       }
 
-      img.src = item.thumb || "./assets/logo/logo-career-320.webp";
+      img.src = miniatura(item.thumb) || "./assets/logo/logo-career-320.webp";
 
       img.alt = ""; /* decorativa: o título do card já diz o nome */
 

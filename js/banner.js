@@ -1,24 +1,17 @@
 /* banner.js — carrossel de destaques do topo: monta os slides, os dots e cuida da rotação automática. */
 
+import { miniatura } from "./miniaturas.js";
 import { escapar, urlSegura } from "./utils.js";
 
-/* Monta o carrossel a partir da lista de destaques e liga rotação, dots, pausa ao focar/passar o mouse. */
-export function iniciarBanner({ bannerTrack, bannerDots, destaques }) {
-  if (!bannerTrack || !destaques || destaques.length === 0) {
-    document.querySelector("#launch-banner")?.setAttribute("hidden", "");
-    return;
-  }
+const LOGO = "./assets/logo/logo-career-320.webp";
 
-  const semMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let atual = 0;
-  let temporizador = null;
-
-  bannerTrack.innerHTML = destaques
-    .map(
-      (item, i) => `
-    <article class="banner-slide ${i === 0 ? "active" : ""}" data-index="${i}">
+/* O HTML de um slide. O do 1º destaque também está escrito no index.html (tests/preload-home.test.js confere). */
+export const slide = (item, i) => `<article class="banner-slide ${i === 0 ? "active" : ""}" data-index="${i}">
       <div class="banner-slide-image">
-        <img src="${escapar(item.thumb || "./assets/logo/logo-career-320.webp")}" alt="" loading="lazy" />
+        <picture>
+          <source media="(max-width: 860px)" srcset="${escapar(miniatura(item.thumb) || LOGO)}" />
+          <img src="${escapar(miniatura(item.thumb, 1200) || LOGO)}" alt="" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} />
+        </picture>
       </div>
       <div class="banner-slide-content">
         <span class="banner-slide-badge">${escapar(item.badgeLabel)}</span>
@@ -31,9 +24,28 @@ export function iniciarBanner({ bannerTrack, bannerDots, destaques }) {
           <i class="bx bx-right-top-arrow-circle" aria-hidden="true"></i>
         </a>
       </div>
-    </article>`,
-    )
-    .join("");
+    </article>`;
+
+/* Monta o carrossel a partir da lista de destaques e liga rotação, dots, pausa ao focar/passar o mouse. */
+export function iniciarBanner({ bannerTrack, bannerDots, destaques }) {
+  if (!bannerTrack || !destaques || destaques.length === 0) {
+    document.querySelector("#launch-banner")?.setAttribute("hidden", "");
+    return;
+  }
+
+  const semMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let atual = 0;
+  let temporizador = null;
+
+  /* O 1º slide já vem no index.html. Se é o mesmo destaque, ele fica, e só os outros entram. */
+  const slidesHtml = destaques.map(slide);
+  const pronto = document.createElement("template");
+  pronto.innerHTML = slidesHtml[0];
+  if (bannerTrack.firstElementChild?.isEqualNode(pronto.content.firstElementChild)) {
+    bannerTrack.insertAdjacentHTML("beforeend", slidesHtml.slice(1).join(""));
+  } else {
+    bannerTrack.innerHTML = slidesHtml.join("");
+  }
 
   bannerDots.innerHTML = destaques
     .map(

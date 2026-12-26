@@ -1,5 +1,25 @@
 /* header.css — cabeçalho fixo, busca e navegação entre as três seções. */
 
+/* Quem chega por âncora ("Pular para o conteúdo") ou pelo link direto de um modelo (?modelo=) para abaixo do
+   cabeçalho, e não atrás dele. Em rem, para crescer com o texto do navegador. */
+html {
+  scroll-padding-top: 5.5rem;
+}
+
+/* Até 768 px, a busca desce para uma 2ª linha, só na página que tem busca. */
+@media (max-width: 768px) {
+  html:has(.header-actions) {
+    scroll-padding-top: 11rem;
+  }
+}
+
+/* De 769 a 1024 px, quem desce para a 2ª linha é o menu (regra no fim do arquivo). */
+@media (min-width: 769px) and (max-width: 1024px) {
+  html:has(.header-actions) {
+    scroll-padding-top: 8.5rem;
+  }
+}
+
 .site-header {
   position: fixed;
   top: 0;
@@ -82,7 +102,10 @@
   border: 1px solid var(--border-campo);
   color: var(--text-primary);
   font-family: inherit;
-  padding: 0.7rem 1rem 0.7rem 2.8rem;
+  font-size: 0.875rem; /* Sem isto, valia o padrão do navegador, 13,3 px. */
+  text-overflow: ellipsis;
+  min-height: 44px;
+  padding: 0.6rem 1rem 0.6rem 2.8rem;
   border-radius: 50px;
   transition:
     border-color 0.3s ease,
@@ -183,6 +206,12 @@
     margin: 15px 0 5px 0;
   }
 
+  /* 16 px: com menos, o Safari do iPhone aproxima a página ao tocar no campo. */
+  #search-input {
+    font-size: 1rem;
+    padding-block: 0.4rem;
+  }
+
   .header-menu {
     display: none;
     position: absolute;
@@ -203,6 +232,27 @@
 
   .header-menu .icon-btn {
     align-self: flex-start;
+  }
+}
+
+/* De 769 a 1024 px, logo, busca e menu não cabem em 1 linha: a busca encolhia até sobrar o ícone (63 px a 769).
+   O menu desce, e não a busca, para a ordem do Tab continuar igual à da tela. */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .header-container:has(.header-actions) {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .header-actions {
+    margin-right: 0;
+  }
+
+  .header-actions + .header-menu {
+    flex-basis: 100%;
+  }
+
+  .header-actions + .header-menu .icon-btn {
+    margin-left: auto;
   }
 }
 

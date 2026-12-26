@@ -96,18 +96,20 @@ body {
 
 .skip-link {
   position: absolute;
-  top: -40px;
+  top: 0;
   left: 0;
   z-index: 2000;
   padding: 10px 16px;
   background: var(--brand-primary);
   color: var(--brand-on);
   font-weight: 600;
-  transition: top 0.3s;
+  /* Sai pela altura dele, seja qual for: com um valor fixo em px, sobrava uma faixa no topo. */
+  transform: translateY(-101%);
+  transition: transform 0.3s;
 }
 
 .skip-link:focus {
-  top: 0;
+  transform: none;
 }
 
 /* Texto só para leitor de tela (ex.: aviso de nova aba nos cards). */
@@ -134,8 +136,10 @@ a[target="_blank"]:where(:not(.card):not(:has(.bx-right-top-arrow-circle, .bx-li
   margin-inline-start: 0.3em;
   vertical-align: -0.05em;
   background-color: currentColor;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 11 11 5M6 5h5v5'/%3E%3C/svg%3E") center / contain no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 11 11 5M6 5h5v5'/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 11 11 5M6 5h5v5'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 11 11 5M6 5h5v5'/%3E%3C/svg%3E")
+    center / contain no-repeat;
   /* No alto contraste, o fundo seria trocado pela cor da página e o ícone sumiria. */
   forced-color-adjust: none;
 }
@@ -179,7 +183,7 @@ a[target="_blank"]:where(:not(.card):not(:has(.bx-right-top-arrow-circle, .bx-li
   background: var(--bg-surface);
   color: var(--text-primary);
   font-family: inherit;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   cursor: pointer;
 }
 
@@ -212,6 +216,11 @@ a[target="_blank"]:where(:not(.card):not(:has(.bx-right-top-arrow-circle, .bx-li
 }
 
 @media (max-width: 768px) {
+  /* 16 px, pelo mesmo motivo da busca (header.css). */
+  .category-filter select {
+    font-size: 1rem;
+  }
+
   #section-title {
     font-size: 1.9rem;
   }

@@ -36,6 +36,15 @@
     <link rel="apple-touch-icon" sizes="180x180" href="./public/apple-touch-icon.png" />
     <link rel="manifest" href="./public/site.webmanifest" />
 
+    <!-- O resumo do item (o LCP) espera o JSON da API, e o fetch dele só sai depois de detalhe.js → api.js → config.js.
+         preload-detalhe.js pede o JSON junto com o HTML, só quando há tipo e id válidos; os modulepreload achatam a cadeia de módulos. -->
+    <script src="./js/preload-detalhe.js"></script>
+    <link rel="modulepreload" href="./js/api.js" />
+    <link rel="modulepreload" href="./js/catalog.js" />
+    <link rel="modulepreload" href="./js/config.js" />
+    <link rel="modulepreload" href="./js/miniaturas.js" />
+    <link rel="modulepreload" href="./js/theme.js" />
+    <link rel="modulepreload" href="./js/utils.js" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-assincrono />
@@ -51,6 +60,8 @@
     <link rel="stylesheet" href="./css/detalhe.css" />
 
     <script src="./js/tema-inicial.js"></script>
+    <!-- Em localhost, impede a janela e o envio do SDK. Tem de vir antes dele. -->
+    <script src="./js/ambiente-local.js" defer></script>
     <!-- SDK de identificação direto no HTML (o modal costuma ser o LCP): roda logo depois do parse, sem esperar o main.js e os módulos de dados.
          O id faz o carregarIdentificacao() do api.js não injetar de novo. -->
     <script
@@ -92,6 +103,7 @@
           <a href="./index.html" class="nav-link" data-secao="companies">Empresas</a>
           <a href="./index.html" class="nav-link" data-secao="profiles">Devs</a>
           <a href="./index.html" class="nav-link" data-secao="curriculos">Currículos</a>
+          <a href="./guias/" class="nav-link">Guias</a>
 
           <button
             type="button"
@@ -197,7 +209,7 @@
           </div>
 
           <div class="footer-social-section">
-            <span class="social-label">CONNECT WITH US</span>
+            <span class="social-label">Contato</span>
             <div class="footer-socials">
               <a href="https://github.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
                 <i class="bx bxl-github" aria-hidden="true"></i>

@@ -13,7 +13,9 @@ Guia curto para mudar o site com segurança. Empresas, vagas, perfis, destaques 
 | `js/filtro-url.js` | Seção e categoria na URL (`?secao=` (empresas, vagas, perfis ou curriculos) e `&categoria=`), funções puras com teste |
 | `detalhe.html`, `js/detalhe.js` | Página de detalhe (`?tipo=empresas|vagas|perfis&id=<slug>`; o formato antigo com `#` continua aceito), com canonical e Open Graph |
 | `js/curriculos.js` (gerado) e `js/curriculos-render.js` | Modelos de currículo fictícios. **Sob demanda** (career#57): vêm por `import()` de `js/curriculos-sob-demanda.js` quando a seção abre; o render é pré-carregado com a página ociosa e ao passar o mouse, tocar ou focar o botão. Não os importe de forma estática no `app.js`: `tests/curriculos-sob-demanda.test.js` cai |
+| `guias/` (gerado), `js/guias.js`, `js/busca-guias.js`, `css/guias.css` | Guias de carreira. As páginas e o `busca.json` vêm de `npm run copias`, e o cabeçalho delas sai do `detalhe.html`: mudou o cabeçalho, gere de novo. As marcas das listas ficam só no navegador da pessoa |
 | `js/api.js`, `js/config.js` | Endereço da API e SDK de identificação |
+| `js/ambiente-local.js` | Em localhost, impede a janela de nome e e-mail e o envio à API publicada. Vem antes do SDK no HTML. Igual no career e no tools |
 | `js/utils.js` | `urlSegura` (só `https`, `http`, `mailto` e caminho relativo) e utilidades |
 | `js/good-companies.js`, `js/jobs.js`, `js/perfis-dev.js`, `js/destaques.js`, `js/curriculos.js` | **Gerados** pela API (`npm run copias` em `learntech-content`). Não edite à mão; estão no `.prettierignore` |
 | `404.html` | Página de erro do GitHub Pages |
@@ -51,3 +53,7 @@ Guia curto para mudar o site com segurança. Empresas, vagas, perfis, destaques 
 - `CLAUDE.md`: instruções para o Claude. Contrato do conteúdo deste site: `../learntech-content/docs/contratos/career.md`.
 - `docs/ESTADO-DO-PROJETO.md`: o que fizemos, como está hoje e o que queremos fazer, com as issues em ordem.
 - Próximos passos: issues com a label `proximos-passos`.
+
+## 8. Foto nova ou destaque novo na home
+- **Foto nova em `assets/thumb_*`:** rode `node scripts/miniaturas-career.mjs` no `learntech-content`. Ele grava as miniaturas em `assets/miniaturas/`, que são as que o site mostra. O `tests/miniaturas.test.js` falha se faltar uma.
+- **Primeiro destaque do banner trocado:** o HTML dele também está escrito no `index.html`, dentro de `#banner-track`, para a foto não esperar o JavaScript. O `tests/preload-home.test.js` falha e mostra o HTML esperado: copie para lá.

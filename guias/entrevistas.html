@@ -1,0 +1,464 @@
+<!doctype html>
+<!-- GERADO por learntech-content (npm run copias) a partir de content/career/guias/. Não edite à mão. -->
+<html lang="pt-BR" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://learntech-content.douglasabnovato.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https://learntech-content.douglasabnovato.workers.dev https://www.google.com https://*.gstatic.com; connect-src 'self' https://learntech-content.douglasabnovato.workers.dev; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <title>Entrevistas: prepare histórias, e não respostas | Career | learnTECH</title>
+
+    <meta name="description" content="Como se preparar para a conversa com quem contrata: o que a pergunta quer saber, como montar a resposta, como falar de salário e o que perguntar." />
+
+    <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+
+    <link rel="canonical" href="https://douglasabnovato.github.io/career/guias/entrevistas.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Entrevistas: prepare histórias, e não respostas | Career | learnTECH" />
+    <meta property="og:description" content="Como se preparar para a conversa com quem contrata: o que a pergunta quer saber, como montar a resposta, como falar de salário e o que perguntar." />
+    <meta property="og:url" content="https://douglasabnovato.github.io/career/guias/entrevistas.html" />
+    <meta property="og:image" content="https://douglasabnovato.github.io/career/public/og-image-career.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="../public/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png" />
+    <link rel="manifest" href="../public/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" /></noscript>
+
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/detalhe.css" />
+    <link rel="stylesheet" href="../css/guias.css" />
+
+    <script src="../js/tema-inicial.js"></script>
+    <!-- Em localhost, impede a janela e o envio do SDK. Tem de vir antes dele. -->
+    <script src="../js/ambiente-local.js" defer></script>
+    <!-- SDK de identificação direto no HTML (o modal costuma ser o LCP): roda logo depois do parse, sem esperar o main.js e os módulos de dados.
+         O id faz o carregarIdentificacao() do api.js não injetar de novo. -->
+    <script
+      id="learntech-sdk"
+      src="https://learntech-content.douglasabnovato.workers.dev/sdk/identificacao.js"
+      data-projeto="career"
+      data-privacidade="https://learn-tech-pied.vercel.app/privacy"
+      defer
+    ></script>
+    <script src="../js/estilos-assincronos.js" defer></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-container">
+        <div class="header-top">
+          <a href="../" class="logo" aria-label="LearnTECH Career, página inicial">
+            <img src="../assets/logo/logo-career-320.webp" alt="" width="40" height="40" />
+            <span class="brand-text">
+              Learn<span class="highlight">TECH</span>
+              <small>Career</small>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Na página de detalhe, cada item do menu volta ao catálogo já na seção escolhida. -->
+        <nav class="header-menu" id="header-menu" aria-label="Seções do catálogo">
+          <a href="../index.html" class="nav-link" data-secao="jobs">Oportunidades</a>
+          <a href="../index.html" class="nav-link" data-secao="companies">Empresas</a>
+          <a href="../index.html" class="nav-link" data-secao="profiles">Devs</a>
+          <a href="../index.html" class="nav-link" data-secao="curriculos">Currículos</a>
+          <a href="./" class="nav-link active">Guias</a>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Alternar tema claro e escuro"
+          >
+            <i class="bx bx-sun" id="theme-icon" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="detalhe-page">
+      <div class="container guia-container" data-guia="entrevistas">
+        <p class="sr-only" id="guia-aviso" role="status"></p>
+        <a href="./" class="detalhe-voltar">
+          <i class="bx bx-arrow-back" aria-hidden="true"></i>
+          <span>Todos os guias</span>
+        </a>
+
+        <header class="guia-cabecalho">
+          <p class="detalhe-tipo">Guia de carreira</p>
+          <h1 class="detalhe-titulo">Entrevistas: prepare histórias, e não respostas</h1>
+          <p class="guia-resumo">Como se preparar para a conversa com quem contrata: o que a pergunta quer saber, como montar a resposta, como falar de salário e o que perguntar.</p>
+          <p class="guia-meta"><span class="badge">Seleção</span> <span>9 min de leitura</span> <span>14 exercícios com resposta</span></p>
+        </header>
+
+        <div class="guia-colunas">
+          <nav class="guia-sumario" aria-label="Nesta página">
+            <details>
+            <summary>Nesta página</summary>
+            <ul>
+              <li>
+                <a href="#o-guia">O guia</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#as-etapas-mais-comuns">As etapas mais comuns</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-1-leia-a-vaga-como-quem-vai-entrevistar">Passo 1. Leia a vaga como quem vai entrevistar</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-2-prepare-5-historias">Passo 2. Prepare 5 histórias</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-3-conheca-os-tipos-de-pergunta">Passo 3. Conheça os tipos de pergunta</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-4-a-simulacao">Passo 4. A simulação</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-5-salario">Passo 5. Salário</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-6-suas-perguntas">Passo 6. Suas perguntas</a></li>
+                  <li class="guia-sumario__n3"><a href="#passo-7-depois">Passo 7. Depois</a></li>
+                  <li class="guia-sumario__n3"><a href="#por-video-ou-por-escrito">Por vídeo ou por escrito</a></li>
+                  <li class="guia-sumario__n3"><a href="#comece-hoje-em-30-minutos">Comece hoje, em 30 minutos</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#ficha-de-preparo">Ficha de preparo</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#ficha-de-preparo-o-que-eles-precisam">O que eles precisam</a></li>
+                  <li class="guia-sumario__n3"><a href="#ficha-de-preparo-minhas-historias">Minhas histórias</a></li>
+                  <li class="guia-sumario__n3"><a href="#ficha-de-preparo-numeros">Números</a></li>
+                  <li class="guia-sumario__n3"><a href="#ficha-de-preparo-vou-perguntar">Vou perguntar</a></li>
+                  <li class="guia-sumario__n3"><a href="#ficha-de-preparo-na-hora">Na hora</a></li>
+                  <li class="guia-sumario__n3"><a href="#ficha-de-preparo-depois-no-mesmo-dia">Depois, no mesmo dia</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#exercicios-resolvidos">Exercícios resolvidos</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#exercicios-1-o-que-a-pergunta-quer-saber">1. O que a pergunta quer saber</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-2-do-requisito-a-pergunta">2. Do requisito à pergunta</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-3-separar-as-partes">3. Separar as partes</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-4-a-historia-sem-acao">4. A história sem ação</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-5-o-tempo-de-cada-parte">5. O tempo de cada parte</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-6-o-defeito">6. O defeito</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-7-nao-sei">7. Não sei</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-8-pensar-em-voz-alta">8. Pensar em voz alta</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-9-a-simulacao">9. A simulação</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-10-comparar-propostas">10. Comparar propostas</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-11-a-faixa">11. A faixa</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-12-a-pergunta-sobre-cultura">12. A pergunta sobre cultura</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-13-a-pergunta-indevida">13. A pergunta indevida</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-14-depois-do-nao">14. Depois do não</a></li>
+                </ul>
+              </li>
+            </ul>
+            </details>
+          </nav>
+
+          <article class="guia-corpo">
+          <section class="guia-parte" aria-labelledby="o-guia">
+            <h2 id="o-guia">O guia</h2>
+<p>Quem entrevista quase sempre tem um roteiro. Ele parte do que a vaga exige, pensa que <strong>evidência</strong> mostraria isso e só então escreve a pergunta. A sua preparação faz o caminho inverso: <strong>ler a pergunta, achar a exigência e entregar a evidência</strong>.</p>
+<h3 id="as-etapas-mais-comuns">As etapas mais comuns</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: As etapas mais comuns: Etapa, O que está em jogo, Como se preparar" tabindex="0"><table>
+<thead><tr><th scope="col">Etapa</th><th scope="col">O que está em jogo</th><th scope="col">Como se preparar</th></tr></thead>
+<tbody>
+<tr><td>Triagem</td><td>requisitos, disponibilidade, expectativa</td><td>respostas de 1 minuto</td></tr>
+<tr><td>Comportamental</td><td>como você age com gente e com problema</td><td>5 histórias prontas</td></tr>
+<tr><td>Técnica</td><td>como você pensa</td><td>resolver em voz alta</td></tr>
+<tr><td>Desafio para casa</td><td>como você entrega</td><td>ver <a href="desafio-tecnico.html">O desafio técnico para levar para casa</a></td></tr>
+<tr><td>Simulação</td><td>como você reage numa cena do trabalho</td><td>treinar com alguém</td></tr>
+<tr><td>Conversa final</td><td>encaixe, proposta e dúvidas</td><td>suas perguntas</td></tr>
+</tbody></table></div>
+<p>A ordem muda de empresa para empresa. Pergunte logo no primeiro contato: <strong>quantas etapas são e quanto tempo levam?</strong></p>
+<h3 id="passo-1-leia-a-vaga-como-quem-vai-entrevistar">Passo 1. Leia a vaga como quem vai entrevistar</h3>
+<p>Para cada requisito, escreva a pergunta que ele vira e a sua evidência:</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Passo 1. Leia a vaga como quem vai entrevistar: O anúncio diz, A pergunta provável, A minha evidência" tabindex="0"><table>
+<thead><tr><th scope="col">O anúncio diz</th><th scope="col">A pergunta provável</th><th scope="col">A minha evidência</th></tr></thead>
+<tbody>
+<tr><td>&quot;trabalho em equipe&quot;</td><td>conte um conflito e o que você fez</td><td></td></tr>
+<tr><td>&quot;autonomia&quot;</td><td>o que você aprendeu sem ninguém pedir?</td><td></td></tr>
+<tr><td>&quot;React&quot;</td><td>como você evitou que a tela ficasse lenta?</td><td></td></tr>
+</tbody></table></div>
+<p>Linha sem evidência é onde estudar, ou onde ser honesto.</p>
+<h3 id="passo-2-prepare-5-historias">Passo 2. Prepare 5 histórias</h3>
+<p>Cinco histórias boas respondem à maioria das perguntas:</p>
+<ol>
+<li>um problema difícil que você resolveu;</li>
+<li>um conflito ou uma discordância;</li>
+<li>um erro seu e o conserto;</li>
+<li>algo que você aprendeu sozinho;</li>
+<li>uma entrega com prazo apertado.</li>
+</ol>
+<p>Monte cada uma em quatro partes, no que se costuma chamar de método <strong>STAR</strong>:</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Passo 2. Prepare 5 histórias: Parte, Tamanho, Conteúdo" tabindex="0"><table>
+<thead><tr><th scope="col">Parte</th><th scope="col">Tamanho</th><th scope="col">Conteúdo</th></tr></thead>
+<tbody>
+<tr><td><strong>S</strong>ituação</td><td>1 frase</td><td>onde e quando</td></tr>
+<tr><td><strong>T</strong>arefa</td><td>1 frase</td><td>o que cabia a você</td></tr>
+<tr><td><strong>A</strong>ção</td><td>3 a 4 frases</td><td>o que <strong>você</strong> fez, e por quê</td></tr>
+<tr><td><strong>R</strong>esultado</td><td>1 a 2 frases</td><td>o que mudou e o que aprendeu</td></tr>
+</tbody></table></div>
+<p>A ação ocupa mais da metade do tempo. Se a situação demora, a história se perde.</p>
+<p><strong>Exemplo, com pessoa fictícia:</strong></p>
+<blockquote><p><em>Conte uma discordância com um colega.</em><br />
+&quot;Num projeto de curso, eu e a Rute discordamos sobre o banco de dados (S). Eu cuidava dos relatórios, e a escolha afetava a minha parte (T). Em vez de insistir, propus que cada um fizesse a mesma consulta na sua opção, em uma tarde. Anotamos o tempo e o tamanho do código. A dela ficou mais simples (A). Usamos a opção dela, e entregamos dois dias antes. Hoje, quando discordo, proponho um teste pequeno (R).&quot;</p></blockquote>
+<p>Ela funciona porque ele <strong>mudou de ideia</strong> e mostra como.</p>
+<h3 id="passo-3-conheca-os-tipos-de-pergunta">Passo 3. Conheça os tipos de pergunta</h3>
+<p><strong>Para quebrar o gelo.</strong> &quot;Achou fácil o endereço?&quot; Responda com simpatia, em uma ou duas frases.</p>
+<p><strong>&quot;Fale sobre você.&quot;</strong> Use o seu <a href="pitch-pessoal.html">pitch de 60 segundos</a>.</p>
+<p><strong>&quot;Qual é o seu defeito?&quot;</strong> Um defeito verdadeiro, que não impeça o trabalho, com o que você faz a respeito. &quot;Demoro a pedir ajuda. Hoje marco 40 minutos: se não andei, pergunto.&quot; Evite &quot;sou perfeccionista&quot;.</p>
+<p><strong>&quot;Por que saiu do último emprego?&quot;</strong> Diga o que procura, sem atacar ninguém.</p>
+<p><strong>&quot;Por que esta vaga?&quot;</strong> Uma coisa da vaga, uma sua e a ligação entre elas.</p>
+<p><strong>Técnicas.</strong> Pense em voz alta:</p>
+<ol>
+<li>repita o problema com as suas palavras;</li>
+<li>pergunte os limites: tamanho, casos vazios, prazo;</li>
+<li>comece pela solução simples;</li>
+<li>teste com um exemplo;</li>
+<li>diga o que melhoraria.</li>
+</ol>
+<p><strong>Não sabe?</strong> &quot;Não usei isso ainda. Pelo que conheço de ___, eu começaria por ___. Estou no caminho?&quot; Inventar é pior, porque a pergunta seguinte descobre.</p>
+<p><strong>Perguntas que você não precisa responder.</strong> Gravidez, religião, saúde ou planos de família não medem o seu trabalho. Você pode devolver: &quot;Isso tem relação com a vaga? Posso falar da minha disponibilidade.&quot;</p>
+<h3 id="passo-4-a-simulacao">Passo 4. A simulação</h3>
+<p>Algumas seleções encenam uma situação: um cliente irritado, uma reunião, um pedido impossível. Quase sempre avaliam <strong>como</strong> você conduz:</p>
+<ol>
+<li>ouça até o fim;</li>
+<li>repita o problema para confirmar;</li>
+<li>faça uma ou duas perguntas;</li>
+<li>proponha um próximo passo com prazo;</li>
+<li>não prometa o que não depende de você.</li>
+</ol>
+<h3 id="passo-5-salario">Passo 5. Salário</h3>
+<p>Muitas empresas organizam os cargos em <strong>níveis</strong>, e cada nível em uma <strong>faixa</strong>. Por isso a conversa pode ser sobre valor ou sobre nível.</p>
+<ol>
+<li>Antes, defina três números: o <strong>mínimo</strong> que paga as suas contas, o <strong>justo</strong> pela pesquisa e o que você <strong>pede</strong>.</li>
+<li>Compare o pacote inteiro. A contratação pela <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm" target="_blank" rel="noopener noreferrer">CLT, de 1943<span class="sr-only"> (abre em nova aba)</span></a>, traz férias, 13º e FGTS; como pessoa jurídica, isso sai do seu bolso.</li>
+<li>Se perguntarem cedo: &quot;Qual é a faixa prevista para a vaga?&quot;</li>
+<li>Se insistirem, diga uma faixa cujo <strong>piso você aceitaria</strong>.</li>
+<li>Peça a proposta por escrito antes de pedir demissão.</li>
+</ol>
+<p>Algumas empresas não negociam o valor, para pagar igual a quem está no mesmo nível. Então vale perguntar o que falta para o nível seguinte.</p>
+<h3 id="passo-6-suas-perguntas">Passo 6. Suas perguntas</h3>
+<p>Leve cinco e faça duas ou três:</p>
+<ul>
+<li>O que a pessoa contratada precisa ter feito nos primeiros três meses?</li>
+<li>Com quem eu trabalharia todos os dias?</li>
+<li>Como vocês revisam o trabalho um do outro?</li>
+<li>O que fez a última pessoa sair dessa vaga?</li>
+<li>Qual é o próximo passo, e até quando recebo uma resposta?</li>
+</ul>
+<p><strong>Leia a cultura com exemplos.</strong> Toda empresa diz que valoriza as pessoas. Pergunte: &quot;Pode me contar uma vez em que esse valor mudou uma decisão?&quot; Se ninguém lembra de nenhuma, isso também é resposta.</p>
+<p><strong>Sinais de atenção:</strong> a vaga muda durante a conversa, ninguém fala da remuneração, o desafio parece trabalho de verdade sem pagamento, ou cobram de você para participar.</p>
+<h3 id="passo-7-depois">Passo 7. Depois</h3>
+<p><strong>No mesmo dia:</strong> anote as perguntas que fizeram e onde você travou. É o roteiro da próxima.</p>
+<p><strong>Em até um dia:</strong> agradeça em 3 linhas e envie o que prometeu.</p>
+<p><strong>Sem resposta no prazo:</strong> espere dois dias úteis e pergunte uma vez, com educação.</p>
+<p><strong>Se vier um não:</strong> peça <strong>um</strong> ponto a melhorar. Algumas empresas pedem um intervalo antes de nova tentativa: pergunte qual é. Um não vale para aquela vaga, naquele dia.</p>
+<h3 id="por-video-ou-por-escrito">Por vídeo ou por escrito</h3>
+<ul>
+<li>Teste câmera, microfone e internet 15 minutos antes, e tenha um telefone como reserva.</li>
+<li>Precisa de legenda, intérprete, mais tempo ou outro formato? Peça antes: é um pedido normal.</li>
+<li>Se a conexão cair, volte e diga onde parou.</li>
+</ul>
+<h3 id="comece-hoje-em-30-minutos">Comece hoje, em 30 minutos</h3>
+<ul class="guia-marcar">
+<li><label><input type="checkbox" /> <span>Escolhi uma vaga e preenchi a tabela do passo 1.</span></label></li>
+<li><label><input type="checkbox" /> <span>Escrevi duas das cinco histórias.</span></label></li>
+<li><label><input type="checkbox" /> <span>Contei uma delas em voz alta, em até 2 minutos.</span></label></li>
+<li><label><input type="checkbox" /> <span>Escrevi três perguntas minhas.</span></label></li>
+</ul>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="ficha-de-preparo">
+            <h2 id="ficha-de-preparo">Ficha de preparo</h2>
+<p>Uma por entrevista. Leva cerca de 30 minutos.</p>
+<p><strong>Vaga:</strong> ___  <strong>Data e hora:</strong> ___  <strong>Formato:</strong> ___  <strong>Quem conduz:</strong> ___</p>
+<h3 id="ficha-de-preparo-o-que-eles-precisam">O que eles precisam</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: O que eles precisam: Requisito, Pergunta provável, Minha evidência" tabindex="0"><table>
+<thead><tr><th scope="col">Requisito</th><th scope="col">Pergunta provável</th><th scope="col">Minha evidência</th></tr></thead>
+<tbody>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<h3 id="ficha-de-preparo-minhas-historias">Minhas histórias</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Minhas histórias: História, Situação e tarefa, Ação, Resultado" tabindex="0"><table>
+<thead><tr><th scope="col">História</th><th scope="col">Situação e tarefa</th><th scope="col">Ação</th><th scope="col">Resultado</th></tr></thead>
+<tbody>
+<tr><td>Problema difícil</td><td></td><td></td><td></td></tr>
+<tr><td>Conflito</td><td></td><td></td><td></td></tr>
+<tr><td>Erro</td><td></td><td></td><td></td></tr>
+<tr><td>Aprendi sozinho</td><td></td><td></td><td></td></tr>
+<tr><td>Prazo</td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<h3 id="ficha-de-preparo-numeros">Números</h3>
+<ul>
+<li>Mínimo: ___  Justo: ___  Vou pedir: ___</li>
+<li>Posso começar em: ___</li>
+</ul>
+<h3 id="ficha-de-preparo-vou-perguntar">Vou perguntar</h3>
+<ol>
+<li></li>
+<li></li>
+<li></li>
+</ol>
+<h3 id="ficha-de-preparo-na-hora">Na hora</h3>
+<ul class="guia-marcar">
+<li><label><input type="checkbox" /> <span>Anúncio e currículo abertos</span></label></li>
+<li><label><input type="checkbox" /> <span>Água, papel e caneta</span></label></li>
+<li><label><input type="checkbox" /> <span>Câmera, som e internet testados</span></label></li>
+<li><label><input type="checkbox" /> <span>Celular em silêncio</span></label></li>
+</ul>
+<h3 id="ficha-de-preparo-depois-no-mesmo-dia">Depois, no mesmo dia</h3>
+<ul>
+<li>Perguntaram: ___</li>
+<li>Travei em: ___</li>
+<li>Fiquei de enviar: ___</li>
+<li>Resposta até: ___</li>
+</ul>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="exercicios-resolvidos">
+            <h2 id="exercicios-resolvidos">Exercícios resolvidos</h2>
+            <div class="guia-acoes"></div>
+<p>Pessoas, vagas e perguntas são inventadas para o exercício. Responda em voz alta antes de ler.</p>
+<h3 id="exercicios-1-o-que-a-pergunta-quer-saber">1. O que a pergunta quer saber</h3>
+<p><strong>Enunciado.</strong> &quot;Conte uma vez em que o prazo mudou no meio do caminho.&quot; Qual é a exigência por trás?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 1</span></summary><div>
+<p><strong>Resposta:</strong> adaptação e prioridade. A história precisa mostrar <strong>o que você cortou</strong> e como avisou os outros.</p>
+</div></details>
+<h3 id="exercicios-2-do-requisito-a-pergunta">2. Do requisito à pergunta</h3>
+<p><strong>Enunciado.</strong> O anúncio pede &quot;atenção à qualidade&quot;. Escreva a pergunta provável e uma evidência para quem fez um site.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 2</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Como você sabe que o seu trabalho está pronto?&quot; Evidência: &quot;Uso uma lista com seis itens: teclado, celular, formulário vazio, link quebrado, contraste e texto.&quot;</p>
+</div></details>
+<h3 id="exercicios-3-separar-as-partes">3. Separar as partes</h3>
+<p><strong>Enunciado.</strong> Marque S, T, A e R: &quot;(1) As matrículas atrasaram. (2) Eu era responsável pela planilha. (3) Separei os casos simples dos difíceis e resolvi os simples no primeiro dia. (4) No terceiro dia, a fila tinha acabado.&quot;</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 3</span></summary><div>
+<p><strong>Resposta:</strong> 1 S, 2 T, 3 A, 4 R.</p>
+</div></details>
+<h3 id="exercicios-4-a-historia-sem-acao">4. A história sem ação</h3>
+<p><strong>Enunciado.</strong> O que falta? &quot;O sistema caiu na véspera da entrega. Foi uma correria. No fim, deu tudo certo.&quot;</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 4</span></summary><div>
+<p><strong>Resposta:</strong> a ação. Não se sabe o que a pessoa fez. &quot;Foi uma correria&quot; descreve o clima. Troque por dois ou três verbos seus: <em>avisei, voltei para a versão anterior, testei</em>.</p>
+</div></details>
+<h3 id="exercicios-5-o-tempo-de-cada-parte">5. O tempo de cada parte</h3>
+<p><strong>Enunciado.</strong> A resposta deve durar 2 minutos. Se a ação ocupa 60% do tempo, quantos segundos ela tem? E as outras três partes juntas?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 5</span></summary><div>
+<p><strong>Resolução.</strong> 120 × 0,6 = 72. 120 − 72 = 48.</p>
+<p><strong>Resposta:</strong> 72 segundos para a ação e 48 para as outras.</p>
+</div></details>
+<h3 id="exercicios-6-o-defeito">6. O defeito</h3>
+<p><strong>Enunciado.</strong> Avalie: (a) &quot;Trabalho demais.&quot; (b) &quot;Falo rápido quando fico nervoso. Por isso, anoto três pontos e olho para eles.&quot; (c) &quot;Não gosto de cumprir horário.&quot;</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 6</span></summary><div>
+<p><strong>Resposta:</strong> a (b). É verdadeiro, tem conserto e se vê na própria conversa. A (a) soa como elogio disfarçado, e a (c) pode impedir o trabalho.</p>
+</div></details>
+<h3 id="exercicios-7-nao-sei">7. Não sei</h3>
+<p><strong>Enunciado.</strong> Perguntam sobre filas de mensagens, que você nunca usou. Você já fez tarefas agendadas. O que responde?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 7</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Nunca usei filas. Já fiz uma tarefa que rodava de hora em hora e guardava o que faltava processar. Imagino que a fila resolva isso sem esperar a hora cheia. É por aí?&quot;</p>
+</div></details>
+<h3 id="exercicios-8-pensar-em-voz-alta">8. Pensar em voz alta</h3>
+<p><strong>Enunciado.</strong> &quot;Ache o nome que mais se repete numa lista.&quot; Faça as perguntas e diga o plano.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 8</span></summary><div>
+<p><strong>Resolução.</strong> Perguntas: a lista pode estar vazia? Maiúscula e minúscula contam como iguais? E se houver empate?</p>
+<p><strong>Resposta:</strong> percorro a lista uma vez, conto cada nome numa tabela e guardo o maior. Testo com <em>Ana, Bia, Ana</em>: Ana, 2. Depois testo a lista vazia e o empate, conforme o combinado.</p>
+</div></details>
+<h3 id="exercicios-9-a-simulacao">9. A simulação</h3>
+<p><strong>Enunciado.</strong> Um &quot;cliente&quot; diz: &quot;Quero isso pronto amanhã, senão cancelo!&quot; Você sabe que leva três dias. Qual é a sua primeira fala?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 9</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Entendi que amanhã é importante. O que precisa estar funcionando amanhã, sem falta?&quot; Depois: &quot;Essa parte eu consigo confirmar com o time ainda hoje, até as 16 h. O restante leva três dias.&quot; Não prometa o prazo impossível.</p>
+</div></details>
+<h3 id="exercicios-10-comparar-propostas">10. Comparar propostas</h3>
+<p><strong>Enunciado.</strong> Proposta A: CLT, R$ 4.000 por mês. Proposta B: pessoa jurídica, R$ 4.800 por mês, 12 pagamentos, sem benefícios. Antes de impostos, e contando só salário, 13º, um terço de férias e FGTS de 8%, qual paga mais no ano?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 10</span></summary><div>
+<p><strong>Resolução.</strong> Em A, são 12 salários, o 13º e um terço de férias: 4.000 × (13 + 1/3) = 53.333,33. O FGTS é 8% disso: 4.266,67. Total: 57.600. Em B, 4.800 × 12 = 57.600.</p>
+<p><strong>Resposta:</strong> empatam. Em B, porém, as férias ainda precisam caber nos 12 meses, e impostos, contador e previdência mudam a conta. Para decidir de verdade, faça essa conta com um contador.</p>
+</div></details>
+<h3 id="exercicios-11-a-faixa">11. A faixa</h3>
+<p><strong>Enunciado.</strong> O seu mínimo é R$ 3.500, e a pesquisa indica de R$ 4.000 a R$ 5.000. Qual faixa você diz? (a) 3.500 a 5.000 (b) 4.200 a 5.000</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 11</span></summary><div>
+<p><strong>Resposta:</strong> a (b). Quem ouve uma faixa pode oferecer o piso. Diga um piso com que você ficaria satisfeito.</p>
+</div></details>
+<h3 id="exercicios-12-a-pergunta-sobre-cultura">12. A pergunta sobre cultura</h3>
+<p><strong>Enunciado.</strong> O site diz &quot;aqui, errar faz parte&quot;. Que pergunta mostra se é verdade?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 12</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Qual foi o último erro que chegou aos clientes, e o que vocês mudaram depois?&quot; Quem aprende com erros tem um exemplo.</p>
+</div></details>
+<h3 id="exercicios-13-a-pergunta-indevida">13. A pergunta indevida</h3>
+<p><strong>Enunciado.</strong> &quot;Você pretende ter filhos?&quot; Dê uma resposta educada que não entregue a informação.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 13</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Prefiro falar da vaga. A minha disponibilidade é de segunda a sexta, no horário do anúncio. Há alguma exigência além dessa?&quot;</p>
+</div></details>
+<h3 id="exercicios-14-depois-do-nao">14. Depois do não</h3>
+<p><strong>Enunciado.</strong> Escreva a mensagem, em até 4 linhas.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 14</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Obrigada pelo retorno e pelo tempo de vocês. Gostei de conhecer o time. Se puder me dizer um ponto a melhorar, vai me ajudar muito. Continuo interessada em outras vagas.&quot;</p>
+</div></details>
+          </section>
+
+          <p class="detalhe-atualizado">Atualizado em <time datetime="2026-12-26">26/12/2026</time></p>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo">
+              <img src="../assets/logo/logo-career-320.webp" alt="" loading="lazy" width="40" height="40" />
+              <span class="brand-text">Learn<span class="highlight">TECH</span></span>
+            </div>
+            <p>Curadoria estratégica de carreira e oportunidades para o ecossistema dev.</p>
+            <p class="footer-conheca"><a href="https://learn-tech-pied.vercel.app/conheca" target="_blank" rel="noopener noreferrer">Conheça o learnTECH<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+
+          <div class="footer-social-section">
+            <span class="social-label">Contato</span>
+            <div class="footer-socials">
+              <a href="https://github.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
+                <i class="bx bxl-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/douglasabnovato/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)">
+                <i class="bx bxl-linkedin-square" aria-hidden="true"></i>
+              </a>
+              <a href="https://instagram.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)">
+                <i class="bx bxl-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; <span id="year"></span> learnTECH. Todos os direitos reservados.</p>
+          <div class="tech-stack">
+            <span>Career, feito com </span>
+            <span class="stack-highlight">HTML + CSS + JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/guias.js"></script>
+  </body>
+</html>

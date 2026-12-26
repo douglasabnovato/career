@@ -472,10 +472,6 @@ body.dark-theme .resume-actions__btn:hover {
   color: #ffffff;
 }
 
-.resume-item {
-  scroll-margin-top: 96px;
-}
-
 @media print {
   .resume-actions {
     display: none;

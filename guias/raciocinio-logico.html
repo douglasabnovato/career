@@ -1,0 +1,431 @@
+<!doctype html>
+<!-- GERADO por learntech-content (npm run copias) a partir de content/career/guias/. Não edite à mão. -->
+<html lang="pt-BR" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://learntech-content.douglasabnovato.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https://learntech-content.douglasabnovato.workers.dev https://www.google.com https://*.gstatic.com; connect-src 'self' https://learntech-content.douglasabnovato.workers.dev; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <title>Raciocínio lógico em testes de seleção | Career | learnTECH</title>
+
+    <meta name="description" content="Os tipos de questão que mais aparecem em testes de seleção, com um método para cada um." />
+
+    <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+
+    <link rel="canonical" href="https://douglasabnovato.github.io/career/guias/raciocinio-logico.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Raciocínio lógico em testes de seleção | Career | learnTECH" />
+    <meta property="og:description" content="Os tipos de questão que mais aparecem em testes de seleção, com um método para cada um." />
+    <meta property="og:url" content="https://douglasabnovato.github.io/career/guias/raciocinio-logico.html" />
+    <meta property="og:image" content="https://douglasabnovato.github.io/career/public/og-image-career.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="../public/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png" />
+    <link rel="manifest" href="../public/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" /></noscript>
+
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/detalhe.css" />
+    <link rel="stylesheet" href="../css/guias.css" />
+
+    <script src="../js/tema-inicial.js"></script>
+    <!-- Em localhost, impede a janela e o envio do SDK. Tem de vir antes dele. -->
+    <script src="../js/ambiente-local.js" defer></script>
+    <!-- SDK de identificação direto no HTML (o modal costuma ser o LCP): roda logo depois do parse, sem esperar o main.js e os módulos de dados.
+         O id faz o carregarIdentificacao() do api.js não injetar de novo. -->
+    <script
+      id="learntech-sdk"
+      src="https://learntech-content.douglasabnovato.workers.dev/sdk/identificacao.js"
+      data-projeto="career"
+      data-privacidade="https://learn-tech-pied.vercel.app/privacy"
+      defer
+    ></script>
+    <script src="../js/estilos-assincronos.js" defer></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-container">
+        <div class="header-top">
+          <a href="../" class="logo" aria-label="LearnTECH Career, página inicial">
+            <img src="../assets/logo/logo-career-320.webp" alt="" width="40" height="40" />
+            <span class="brand-text">
+              Learn<span class="highlight">TECH</span>
+              <small>Career</small>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Na página de detalhe, cada item do menu volta ao catálogo já na seção escolhida. -->
+        <nav class="header-menu" id="header-menu" aria-label="Seções do catálogo">
+          <a href="../index.html" class="nav-link" data-secao="jobs">Oportunidades</a>
+          <a href="../index.html" class="nav-link" data-secao="companies">Empresas</a>
+          <a href="../index.html" class="nav-link" data-secao="profiles">Devs</a>
+          <a href="../index.html" class="nav-link" data-secao="curriculos">Currículos</a>
+          <a href="./" class="nav-link active">Guias</a>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Alternar tema claro e escuro"
+          >
+            <i class="bx bx-sun" id="theme-icon" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="detalhe-page">
+      <div class="container guia-container" data-guia="raciocinio-logico">
+        <p class="sr-only" id="guia-aviso" role="status"></p>
+        <a href="./" class="detalhe-voltar">
+          <i class="bx bx-arrow-back" aria-hidden="true"></i>
+          <span>Todos os guias</span>
+        </a>
+
+        <header class="guia-cabecalho">
+          <p class="detalhe-tipo">Guia de carreira</p>
+          <h1 class="detalhe-titulo">Raciocínio lógico em testes de seleção</h1>
+          <p class="guia-resumo">Os tipos de questão que mais aparecem em testes de seleção, com um método para cada um.</p>
+          <p class="guia-meta"><span class="badge">Seleção</span> <span>8 min de leitura</span> <span>18 exercícios com resposta</span></p>
+        </header>
+
+        <div class="guia-colunas">
+          <nav class="guia-sumario" aria-label="Nesta página">
+            <details>
+            <summary>Nesta página</summary>
+            <ul>
+              <li>
+                <a href="#o-guia">O guia</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#antes-de-tudo">Antes de tudo</a></li>
+                  <li class="guia-sumario__n3"><a href="#familia-1-quem-e-quem">Família 1. Quem é quem</a></li>
+                  <li class="guia-sumario__n3"><a href="#familia-2-verdade-e-mentira">Família 2. Verdade e mentira</a></li>
+                  <li class="guia-sumario__n3"><a href="#familia-3-algarismos-e-idades">Família 3. Algarismos e idades</a></li>
+                  <li class="guia-sumario__n3"><a href="#familia-4-negar-uma-frase">Família 4. Negar uma frase</a></li>
+                  <li class="guia-sumario__n3"><a href="#familia-5-concluir">Família 5. Concluir</a></li>
+                  <li class="guia-sumario__n3"><a href="#familia-6-conjuntos-sequencias-e-contagem">Família 6. Conjuntos, sequências e contagem</a></li>
+                  <li class="guia-sumario__n3"><a href="#familia-7-figuras">Família 7. Figuras</a></li>
+                  <li class="guia-sumario__n3"><a href="#o-relogio">O relógio</a></li>
+                  <li class="guia-sumario__n3"><a href="#como-treinar">Como treinar</a></li>
+                  <li class="guia-sumario__n3"><a href="#e-para-programacao">E para programação?</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#exercicios-resolvidos">Exercícios resolvidos</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#exercicios-1-as-apresentacoes">1. As apresentações</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-2-as-mesas">2. As mesas</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-3-o-quadro-apagado">3. O quadro apagado</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-4-sempre-ou-nunca">4. Sempre ou nunca</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-5-a-senha">5. A senha</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-6-a-idade">6. A idade</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-7-negar-o-se">7. Negar o &quot;se&quot;</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-8-negar-o-todos">8. Negar o &quot;todos&quot;</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-9-a-frase-igual">9. A frase igual</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-10-juntar-duas-pistas">10. Juntar duas pistas</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-11-cafe-e-cha">11. Café e chá</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-12-as-sequencias">12. As sequências</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-13-as-meias">13. As meias</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-14-some-o-que-se-repete">14. Some o que se repete</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-15-o-que-gira">15. O que gira</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-16-o-que-anda">16. O que anda</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-17-pessoas-e-textos">17. Pessoas e textos</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-18-a-moeda-mais-pesada">18. A moeda mais pesada</a></li>
+                </ul>
+              </li>
+            </ul>
+            </details>
+          </nav>
+
+          <article class="guia-corpo">
+          <section class="guia-parte" aria-labelledby="o-guia">
+            <h2 id="o-guia">O guia</h2>
+<p>Essas questões parecem charadas, mas quase todas pertencem a <strong>sete famílias</strong>. Reconhecer a família economiza mais tempo do que pensar rápido.</p>
+<h3 id="antes-de-tudo">Antes de tudo</h3>
+<ol>
+<li>Leia a <strong>pergunta</strong> antes do texto.</li>
+<li>Escreva. A memória se perde na terceira pista.</li>
+<li>Use só o que está escrito. &quot;Todo mundo sabe que&quot; não é pista.</li>
+<li>Confira a resposta voltando a <strong>todas</strong> as pistas.</li>
+</ol>
+<h3 id="familia-1-quem-e-quem">Família 1. Quem é quem</h3>
+<p><strong>Reconheça:</strong> várias pessoas, várias características, pistas soltas.</p>
+<p><strong>Método:</strong></p>
+<ol>
+<li>faça uma tabela, com pessoas nas linhas e características nas colunas;</li>
+<li>comece pelas pistas <strong>diretas</strong> (&quot;Lina fala de SQL&quot;);</li>
+<li>a cada certeza, risque a opção para os outros;</li>
+<li>deixe por último as pistas de posição (&quot;logo depois de&quot;).</li>
+</ol>
+<h3 id="familia-2-verdade-e-mentira">Família 2. Verdade e mentira</h3>
+<p><strong>Reconheça:</strong> pessoas que falam umas das outras e um limite, como &quot;só uma mente&quot;.</p>
+<p><strong>Método:</strong> suponha e teste.</p>
+<ol>
+<li>escolha a suposição que decide mais coisas: quase sempre, <strong>quem foi</strong>;</li>
+<li>marque V ou F em cada fala;</li>
+<li>conte. Se o número não bate, descarte e teste a próxima.</li>
+</ol>
+<p><strong>Atalho:</strong> se A diz &quot;B mente&quot;, os dois não podem estar falando a verdade, nem os dois mentindo. Exatamente um fala a verdade.</p>
+<h3 id="familia-3-algarismos-e-idades">Família 3. Algarismos e idades</h3>
+<p><strong>Reconheça:</strong> senhas, datas, anos, somas de algarismos.</p>
+<p><strong>Método:</strong> escreva a conta com letras e use os <strong>limites</strong>: algarismo vai de 0 a 9, mês vai até 12, dia vai até 31. Os limites eliminam mais do que a conta.</p>
+<h3 id="familia-4-negar-uma-frase">Família 4. Negar uma frase</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Família 4. Negar uma frase: Frase, Negação" tabindex="0"><table>
+<thead><tr><th scope="col">Frase</th><th scope="col">Negação</th></tr></thead>
+<tbody>
+<tr><td>Se A, então B</td><td>A <strong>e</strong> não B</td></tr>
+<tr><td>A e B</td><td>não A <strong>ou</strong> não B</td></tr>
+<tr><td>A ou B</td><td>não A <strong>e</strong> não B</td></tr>
+<tr><td>Todos são</td><td>pelo menos um <strong>não</strong> é</td></tr>
+<tr><td>Algum é</td><td>nenhum é</td></tr>
+</tbody></table></div>
+<p><strong>A armadilha:</strong> a negação de &quot;se chove, a feira fecha&quot; <strong>não</strong> começa com &quot;se&quot;. Para desmentir uma promessa, é preciso que a condição aconteça e o resultado não.</p>
+<h3 id="familia-5-concluir">Família 5. Concluir</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: Família 5. Concluir: De, Posso concluir" tabindex="0"><table>
+<thead><tr><th scope="col">De</th><th scope="col">Posso concluir</th></tr></thead>
+<tbody>
+<tr><td>Se A, então B; e A</td><td>B</td></tr>
+<tr><td>Se A, então B; e não B</td><td>não A</td></tr>
+<tr><td>A ou B; e não A</td><td>B</td></tr>
+<tr><td>A ou B; não B ou C</td><td>A ou C</td></tr>
+</tbody></table></div>
+<p><strong>Não posso concluir:</strong> de &quot;se A, então B&quot; e &quot;B&quot;, nada se sabe sobre A. A feira pode ter fechado por outro motivo.</p>
+<p>&quot;Se A, então B&quot; é o mesmo que &quot;se não B, então não A&quot;. É a forma mais útil de reescrever.</p>
+<h3 id="familia-6-conjuntos-sequencias-e-contagem">Família 6. Conjuntos, sequências e contagem</h3>
+<p><strong>Conjuntos:</strong> quem está nos dois foi contado duas vezes.</p>
+<blockquote><p>pelo menos um = primeiro + segundo − os dois</p></blockquote>
+<p><strong>Sequências:</strong> teste nesta ordem: diferença, razão, diferença das diferenças, quadrados, duas sequências alternadas.</p>
+<p><strong>Pior caso:</strong> quando pedem o mínimo para <strong>garantir</strong>, imagine todo o azar possível e some 1.</p>
+<h3 id="familia-7-figuras">Família 7. Figuras</h3>
+<p><strong>Reconheça:</strong> uma grade com um lugar vazio.</p>
+<p><strong>Método:</strong> olhe <strong>uma parte de cada vez</strong> e teste, nesta ordem:</p>
+<ol>
+<li><strong>gira?</strong> Quantos graus por passo?</li>
+<li><strong>anda?</strong> Quantas casas, e para que lado?</li>
+<li><strong>soma?</strong> A terceira figura junta as duas primeiras?</li>
+<li><strong>some o que se repete?</strong> O que está nas duas desaparece;</li>
+<li><strong>alterna?</strong> Cheio, vazio, cheio.</li>
+</ol>
+<p>Confirme a regra em <strong>duas</strong> linhas antes de usá-la na terceira.</p>
+<h3 id="o-relogio">O relógio</h3>
+<p>Um teste comum tem 10 questões em 1 hora, ou 6 minutos por questão.</p>
+<ul>
+<li><strong>Primeira volta:</strong> resolva as que você reconhece. Passou de 6 minutos? Marque e siga.</li>
+<li><strong>Segunda volta:</strong> volte às marcadas.</li>
+<li><strong>Final:</strong> se erro não tira ponto, não deixe em branco. Elimine o que contradiz uma pista e escolha.</li>
+</ul>
+<p>Confira antes se é possível voltar. Em algumas plataformas, a questão enviada não abre de novo.</p>
+<h3 id="como-treinar">Como treinar</h3>
+<p>Três questões por dia, de famílias diferentes. Ao errar, escreva a <strong>família</strong> e a causa. Em duas semanas, você sabe qual família estudar.</p>
+<h3 id="e-para-programacao">E para programação?</h3>
+<div class="guia-tabela" role="region" aria-label="Tabela: E para programação?: Aqui, No código" tabindex="0"><table>
+<thead><tr><th scope="col">Aqui</th><th scope="col">No código</th></tr></thead>
+<tbody>
+<tr><td>Negar &quot;A e B&quot;</td><td>inverter um <code>if</code> sem criar defeito</td></tr>
+<tr><td>Suposição e contradição</td><td>procurar um erro por partes</td></tr>
+<tr><td>Pior caso</td><td>estimar o tempo de um algoritmo</td></tr>
+<tr><td>Some o que se repete</td><td>operação <code>XOR</code></td></tr>
+</tbody></table></div>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="exercicios-resolvidos">
+            <h2 id="exercicios-resolvidos">Exercícios resolvidos</h2>
+            <div class="guia-acoes"></div>
+<p>Todos os enunciados são nossos. Nos que têm resposta única, um programa testou todas as possibilidades.</p>
+<h3 id="exercicios-1-as-apresentacoes">1. As apresentações</h3>
+<p><strong>Enunciado.</strong> Dora, Igor e Lina apresentam Git, SQL e CSS, de segunda a quarta, um por dia. Lina apresenta SQL. Git vem no dia seguinte ao SQL. Dora não apresenta Git. CSS não abre a semana. Quem apresenta o quê, e quando?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 1</span></summary><div>
+<p><strong>Resolução.</strong> Lina tem SQL, e Dora não tem Git: Igor tem Git, e Dora, CSS. SQL e Git ocupam dias seguidos, então CSS fica numa ponta. Como não é na segunda, é na quarta.</p>
+<p><strong>Resposta:</strong> segunda, Lina com SQL; terça, Igor com Git; quarta, Dora com CSS.</p>
+</div></details>
+<h3 id="exercicios-2-as-mesas">2. As mesas</h3>
+<p><strong>Enunciado.</strong> Ana, Beto, Caio e Duda sentam em fila. Ana está logo à esquerda de Caio. Duda não está numa ponta. Beto está em algum lugar à direita de Caio. Qual é a ordem?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 2</span></summary><div>
+<p><strong>Resolução.</strong> Ana e Caio formam um bloco, e Beto vem depois dele. Duda não pode ficar no começo, nem no fim, nem dentro do bloco. Resta o lugar entre Caio e Beto.</p>
+<p><strong>Resposta:</strong> Ana, Caio, Duda, Beto.</p>
+</div></details>
+<h3 id="exercicios-3-o-quadro-apagado">3. O quadro apagado</h3>
+<p><strong>Enunciado.</strong> Alguém apagou o quadro. Nina: &quot;Foi o Rui.&quot; Rui: &quot;Foi a Sara.&quot; Sara: &quot;Não fui eu.&quot; Téo: &quot;Não fui eu.&quot; Só <strong>uma</strong> fala é falsa. Quem foi?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 3</span></summary><div>
+<p><strong>Resolução.</strong> Falas falsas em cada hipótese:</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: 3. O quadro apagado: Se foi, Nina, Rui, Sara, Téo, Falsas" tabindex="0"><table>
+<thead><tr><th scope="col">Se foi</th><th scope="col">Nina</th><th scope="col">Rui</th><th scope="col">Sara</th><th scope="col">Téo</th><th scope="col">Falsas</th></tr></thead>
+<tbody>
+<tr><td>Nina</td><td>F</td><td>F</td><td>V</td><td>V</td><td>2</td></tr>
+<tr><td><strong>Rui</strong></td><td>V</td><td>F</td><td>V</td><td>V</td><td><strong>1</strong></td></tr>
+<tr><td>Sara</td><td>F</td><td>V</td><td>F</td><td>V</td><td>2</td></tr>
+<tr><td>Téo</td><td>F</td><td>F</td><td>V</td><td>F</td><td>3</td></tr>
+</tbody></table></div>
+<p><strong>Resposta:</strong> Rui.</p>
+</div></details>
+<h3 id="exercicios-4-sempre-ou-nunca">4. Sempre ou nunca</h3>
+<p><strong>Enunciado.</strong> Cada um sempre diz a verdade ou sempre mente. Ana: &quot;Beto mente.&quot; Beto: &quot;Nós dois somos do mesmo tipo.&quot; Quem diz a verdade?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 4</span></summary><div>
+<p><strong>Resolução.</strong> Se Ana mente, Beto diz a verdade, e os dois são de tipos diferentes. Mas ele diz que são iguais: contradição. Então Ana diz a verdade, e Beto mente. A fala dele é falsa, como deve ser.</p>
+<p><strong>Resposta:</strong> Ana.</p>
+</div></details>
+<h3 id="exercicios-5-a-senha">5. A senha</h3>
+<p><strong>Enunciado.</strong> Uma senha tem três algarismos, com soma 12. O do meio é 3. O primeiro é o dobro do último. Qual é?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 5</span></summary><div>
+<p><strong>Resolução.</strong> Primeiro + último = 9. Se o último é <em>c</em>, 2c + c = 9, e c = 3.</p>
+<p><strong>Resposta:</strong> 633.</p>
+</div></details>
+<h3 id="exercicios-6-a-idade">6. A idade</h3>
+<p><strong>Enunciado.</strong> Em 2027, depois do aniversário, a idade de Rosa será igual à soma dos algarismos do ano em que ela nasceu. Rosa é maior de idade. Em que ano nasceu?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 6</span></summary><div>
+<p><strong>Resolução.</strong> 2027 − ano = soma dos algarismos. Nos anos 2000, só 2017 serve: soma 10, idade 10. Rosa é adulta, então não é esse. Nos anos 1900, a soma máxima é 28, em 1999. E 2027 − 1999 = 28.</p>
+<p><strong>Resposta:</strong> 1999.</p>
+</div></details>
+<h3 id="exercicios-7-negar-o-se">7. Negar o &quot;se&quot;</h3>
+<p><strong>Enunciado.</strong> Negue: &quot;Se chove, a feira fecha.&quot;</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 7</span></summary><div>
+<p><strong>Resposta:</strong> &quot;Chove, e a feira não fecha.&quot; A frase &quot;Se não chove, a feira não fecha&quot; parece a negação, mas as duas podem ser verdadeiras ao mesmo tempo.</p>
+</div></details>
+<h3 id="exercicios-8-negar-o-todos">8. Negar o &quot;todos&quot;</h3>
+<p><strong>Enunciado.</strong> Negue: &quot;Todos os testes passaram.&quot;</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 8</span></summary><div>
+<p><strong>Resposta:</strong> &quot;Pelo menos um teste não passou.&quot; E não &quot;nenhum teste passou&quot;, que é forte demais.</p>
+</div></details>
+<h3 id="exercicios-9-a-frase-igual">9. A frase igual</h3>
+<p><strong>Enunciado.</strong> Qual equivale a &quot;Se o alarme toca, a porta está aberta&quot;? (a) Se a porta está aberta, o alarme toca. (b) Se a porta não está aberta, o alarme não toca. (c) Se o alarme não toca, a porta não está aberta.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 9</span></summary><div>
+<p><strong>Resposta:</strong> a (b). Troca-se a ordem e negam-se as duas partes. A (a) só troca, e a (c) só nega.</p>
+</div></details>
+<h3 id="exercicios-10-juntar-duas-pistas">10. Juntar duas pistas</h3>
+<p><strong>Enunciado.</strong> &quot;O servidor caiu ou a rede caiu.&quot; &quot;A rede não caiu ou o alerta tocou.&quot; O que se conclui com certeza?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 10</span></summary><div>
+<p><strong>Resolução.</strong> Se a rede caiu, a segunda frase obriga o alerta a ter tocado. Se não caiu, a primeira obriga o servidor a ter caído.</p>
+<p><strong>Resposta:</strong> o servidor caiu <strong>ou</strong> o alerta tocou.</p>
+</div></details>
+<h3 id="exercicios-11-cafe-e-cha">11. Café e chá</h3>
+<p><strong>Enunciado.</strong> Em 30 pessoas, 18 tomam café, 15 tomam chá e 6 não tomam nenhum. Quantas tomam os dois?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 11</span></summary><div>
+<p><strong>Resolução.</strong> Pelo menos um: 30 − 6 = 24. Os dois: 18 + 15 − 24 = 9.</p>
+<p><strong>Resposta:</strong> 9.</p>
+</div></details>
+<h3 id="exercicios-12-as-sequencias">12. As sequências</h3>
+<p><strong>Enunciado.</strong> Qual é o próximo? (a) 3, 6, 12, 24. (b) 2, 3, 5, 8, 12. (c) 1, 10, 2, 20, 3.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 12</span></summary><div>
+<p><strong>Resposta:</strong> (a) 48, sempre o dobro. (b) 17, porque as diferenças são 1, 2, 3, 4 e 5. (c) 30: são duas sequências alternadas.</p>
+</div></details>
+<h3 id="exercicios-13-as-meias">13. As meias</h3>
+<p><strong>Enunciado.</strong> Numa gaveta escura há meias soltas de 4 cores, muitas de cada. Quantas é preciso tirar para garantir um par da mesma cor?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 13</span></summary><div>
+<p><strong>Resolução.</strong> No pior caso, as 4 primeiras são de cores diferentes. A quinta repete uma delas.</p>
+<p><strong>Resposta:</strong> 5.</p>
+</div></details>
+<h3 id="exercicios-14-some-o-que-se-repete">14. Some o que se repete</h3>
+<p><strong>Enunciado.</strong> Descubra a regra nas duas primeiras linhas e complete a terceira.</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: 14. Some o que se repete: Figura 1, Figura 2, Figura 3" tabindex="0"><table>
+<thead><tr><td></td><th scope="col">Figura 1</th><th scope="col">Figura 2</th><th scope="col">Figura 3</th></tr></thead>
+<tbody>
+<tr><td>Linha 1</td><td>■ □ ■</td><td>□ □ ■</td><td>■ □ □</td></tr>
+<tr><td>Linha 2</td><td>■ ■ □</td><td>□ ■ ■</td><td>■ □ ■</td></tr>
+<tr><td>Linha 3</td><td>□ ■ ■</td><td>■ ■ ■</td><td>?</td></tr>
+</tbody></table></div>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 14</span></summary><div>
+<p><strong>Resolução.</strong> O quadrado cheio nas duas figuras some. O que está cheio em só uma fica.</p>
+<p><strong>Resposta:</strong> ■ □ □. <em>Para leitor de tela: cheio, vazio, vazio.</em></p>
+</div></details>
+<h3 id="exercicios-15-o-que-gira">15. O que gira</h3>
+<p><strong>Enunciado.</strong> Uma seta aponta para cima, direita, baixo… Ao lado, um círculo aparece cheio, vazio, cheio… Como é a figura número 7?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 15</span></summary><div>
+<p><strong>Resolução.</strong> A seta se repete a cada 4: a sétima é igual à terceira. O círculo é cheio nas posições ímpares.</p>
+<p><strong>Resposta:</strong> seta para baixo e círculo cheio.</p>
+</div></details>
+<h3 id="exercicios-16-o-que-anda">16. O que anda</h3>
+<p><strong>Enunciado.</strong> Um tabuleiro circular tem 8 casas, de 0 a 7. Duas fichas saem da casa 0. A cada passo, a azul avança 1 casa, e a verde volta 3. Quando e onde se encontram pela primeira vez?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 16</span></summary><div>
+<p><strong>Resolução.</strong> Passo 1: azul na 1, verde na 5. Passo 2: azul na 2, verde na 2.</p>
+<p><strong>Resposta:</strong> no segundo passo, na casa 2.</p>
+</div></details>
+<h3 id="exercicios-17-pessoas-e-textos">17. Pessoas e textos</h3>
+<p><strong>Enunciado.</strong> Quatro pessoas revisam 4 textos em 20 minutos. Quanto tempo 10 pessoas levam para revisar 10 textos, no mesmo ritmo?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 17</span></summary><div>
+<p><strong>Resolução.</strong> Cada pessoa revisa 1 texto em 20 minutos.</p>
+<p><strong>Resposta:</strong> 20 minutos, e não 50.</p>
+</div></details>
+<h3 id="exercicios-18-a-moeda-mais-pesada">18. A moeda mais pesada</h3>
+<p><strong>Enunciado.</strong> Há 8 moedas iguais, mas uma pesa mais. Com uma balança de dois pratos, quantas pesagens bastam sempre?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 18</span></summary><div>
+<p><strong>Resolução.</strong> Pese 3 contra 3. Se um lado desce, a moeda está nele: pese 1 contra 1, e, se empatar, é a terceira. Se as 3 e 3 empatam, pese as 2 que sobraram.</p>
+<p><strong>Resposta:</strong> 2 pesagens.</p>
+</div></details>
+          </section>
+
+          <p class="detalhe-atualizado">Atualizado em <time datetime="2026-12-26">26/12/2026</time></p>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo">
+              <img src="../assets/logo/logo-career-320.webp" alt="" loading="lazy" width="40" height="40" />
+              <span class="brand-text">Learn<span class="highlight">TECH</span></span>
+            </div>
+            <p>Curadoria estratégica de carreira e oportunidades para o ecossistema dev.</p>
+            <p class="footer-conheca"><a href="https://learn-tech-pied.vercel.app/conheca" target="_blank" rel="noopener noreferrer">Conheça o learnTECH<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+
+          <div class="footer-social-section">
+            <span class="social-label">Contato</span>
+            <div class="footer-socials">
+              <a href="https://github.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
+                <i class="bx bxl-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/douglasabnovato/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)">
+                <i class="bx bxl-linkedin-square" aria-hidden="true"></i>
+              </a>
+              <a href="https://instagram.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)">
+                <i class="bx bxl-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; <span id="year"></span> learnTECH. Todos os direitos reservados.</p>
+          <div class="tech-stack">
+            <span>Career, feito com </span>
+            <span class="stack-highlight">HTML + CSS + JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/guias.js"></script>
+  </body>
+</html>

@@ -10,6 +10,13 @@
      }
  }
 
+ /* Cabeçalho em 2 linhas (header.css): 42 px a mais, para o banner não ficar atrás dele. */
+ @media (min-width: 769px) and (max-width: 1024px) {
+     .launch-banner {
+         padding-top: 142px;
+     }
+ }
+
  .launch-banner .container {
      position: relative;
  }
@@ -54,6 +61,11 @@
      align-items: center;
      justify-content: center;
      padding: 2.5rem;
+ }
+
+ /* O <picture> só escolhe o arquivo: para o layout, a imagem continua filha direta da caixa. */
+ .banner-slide-image picture {
+     display: contents;
  }
 
  .banner-slide-image img {

@@ -1,0 +1,410 @@
+<!doctype html>
+<!-- GERADO por learntech-content (npm run copias) a partir de content/career/guias/. Não edite à mão. -->
+<html lang="pt-BR" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://learntech-content.douglasabnovato.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com https://unpkg.com; img-src 'self' data: https://learntech-content.douglasabnovato.workers.dev https://www.google.com https://*.gstatic.com; connect-src 'self' https://learntech-content.douglasabnovato.workers.dev; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <title>Excel em testes de seleção | Career | learnTECH</title>
+
+    <meta name="description" content="As fórmulas que mais aparecem em testes de planilha, com dados pequenos, para conferir de cabeça." />
+
+    <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+
+    <link rel="canonical" href="https://douglasabnovato.github.io/career/guias/excel-em-testes.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Excel em testes de seleção | Career | learnTECH" />
+    <meta property="og:description" content="As fórmulas que mais aparecem em testes de planilha, com dados pequenos, para conferir de cabeça." />
+    <meta property="og:url" content="https://douglasabnovato.github.io/career/guias/excel-em-testes.html" />
+    <meta property="og:image" content="https://douglasabnovato.github.io/career/public/og-image-career.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="../public/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../public/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../public/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../public/apple-touch-icon.png" />
+    <link rel="manifest" href="../public/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" media="print" data-assincrono />
+    <noscript><link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" /></noscript>
+
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/detalhe.css" />
+    <link rel="stylesheet" href="../css/guias.css" />
+
+    <script src="../js/tema-inicial.js"></script>
+    <!-- Em localhost, impede a janela e o envio do SDK. Tem de vir antes dele. -->
+    <script src="../js/ambiente-local.js" defer></script>
+    <!-- SDK de identificação direto no HTML (o modal costuma ser o LCP): roda logo depois do parse, sem esperar o main.js e os módulos de dados.
+         O id faz o carregarIdentificacao() do api.js não injetar de novo. -->
+    <script
+      id="learntech-sdk"
+      src="https://learntech-content.douglasabnovato.workers.dev/sdk/identificacao.js"
+      data-projeto="career"
+      data-privacidade="https://learn-tech-pied.vercel.app/privacy"
+      defer
+    ></script>
+    <script src="../js/estilos-assincronos.js" defer></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-container">
+        <div class="header-top">
+          <a href="../" class="logo" aria-label="LearnTECH Career, página inicial">
+            <img src="../assets/logo/logo-career-320.webp" alt="" width="40" height="40" />
+            <span class="brand-text">
+              Learn<span class="highlight">TECH</span>
+              <small>Career</small>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-menu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 12h18M3 6h18M3 18h18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Na página de detalhe, cada item do menu volta ao catálogo já na seção escolhida. -->
+        <nav class="header-menu" id="header-menu" aria-label="Seções do catálogo">
+          <a href="../index.html" class="nav-link" data-secao="jobs">Oportunidades</a>
+          <a href="../index.html" class="nav-link" data-secao="companies">Empresas</a>
+          <a href="../index.html" class="nav-link" data-secao="profiles">Devs</a>
+          <a href="../index.html" class="nav-link" data-secao="curriculos">Currículos</a>
+          <a href="./" class="nav-link active">Guias</a>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Alternar tema claro e escuro"
+          >
+            <i class="bx bx-sun" id="theme-icon" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="detalhe-page">
+      <div class="container guia-container" data-guia="excel-em-testes">
+        <p class="sr-only" id="guia-aviso" role="status"></p>
+        <a href="./" class="detalhe-voltar">
+          <i class="bx bx-arrow-back" aria-hidden="true"></i>
+          <span>Todos os guias</span>
+        </a>
+
+        <header class="guia-cabecalho">
+          <p class="detalhe-tipo">Guia de carreira</p>
+          <h1 class="detalhe-titulo">Excel em testes de seleção</h1>
+          <p class="guia-resumo">As fórmulas que mais aparecem em testes de planilha, com dados pequenos, para conferir de cabeça.</p>
+          <p class="guia-meta"><span class="badge">Seleção</span> <span>6 min de leitura</span> <span>15 exercícios com resposta</span></p>
+        </header>
+
+        <div class="guia-colunas">
+          <nav class="guia-sumario" aria-label="Nesta página">
+            <details>
+            <summary>Nesta página</summary>
+            <ul>
+              <li>
+                <a href="#o-guia">O guia</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#antes-da-primeira-formula">Antes da primeira fórmula</a></li>
+                  <li class="guia-sumario__n3"><a href="#as-8-familias">As 8 famílias</a></li>
+                  <li class="guia-sumario__n4"><a href="#1-totais">1. Totais</a></li>
+                  <li class="guia-sumario__n4"><a href="#2-uma-condicao">2. Uma condição</a></li>
+                  <li class="guia-sumario__n4"><a href="#3-varias-faixas">3. Várias faixas</a></li>
+                  <li class="guia-sumario__n4"><a href="#4-contar-com-condicoes">4. Contar com condições</a></li>
+                  <li class="guia-sumario__n4"><a href="#5-somar-com-condicoes">5. Somar com condições</a></li>
+                  <li class="guia-sumario__n4"><a href="#6-buscar">6. Buscar</a></li>
+                  <li class="guia-sumario__n4"><a href="#7-buscar-para-a-esquerda">7. Buscar para a esquerda</a></li>
+                  <li class="guia-sumario__n4"><a href="#8-tabela-dinamica">8. Tabela dinâmica</a></li>
+                  <li class="guia-sumario__n3"><a href="#confira-antes-de-entregar">Confira antes de entregar</a></li>
+                  <li class="guia-sumario__n3"><a href="#durante-o-teste">Durante o teste</a></li>
+                  <li class="guia-sumario__n3"><a href="#comece-hoje-em-30-minutos">Comece hoje, em 30 minutos</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#exercicios-resolvidos">Exercícios resolvidos</a>
+                <ul>
+                  <li class="guia-sumario__n3"><a href="#exercicios-1-o-resumo">1. O resumo</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-2-alta-ou-comum">2. Alta ou comum</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-3-a-comissao">3. A comissão</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-4-a-tabela-fora-de-ordem">4. A tabela fora de ordem</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-5-contar-por-loja">5. Contar por loja</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-6-depois-de-uma-data">6. Depois de uma data</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-7-a-data-que-e-texto">7. A data que é texto</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-8-o-total-de-uma-pessoa">8. O total de uma pessoa</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-9-dois-meses-separados">9. Dois meses separados</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-10-trazer-a-categoria">10. Trazer a categoria</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-11-o-que-nao-existe">11. O que não existe</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-12-buscar-para-a-esquerda">12. Buscar para a esquerda</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-13-o-cifrao">13. O cifrão</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-14-loja-por-mes">14. Loja por mês</a></li>
+                  <li class="guia-sumario__n3"><a href="#exercicios-15-a-pergunta-aberta">15. A pergunta aberta</a></li>
+                </ul>
+              </li>
+            </ul>
+            </details>
+          </nav>
+
+          <article class="guia-corpo">
+          <section class="guia-parte" aria-labelledby="o-guia">
+            <h2 id="o-guia">O guia</h2>
+<p>O teste raramente quer uma fórmula famosa. Ele quer saber se você transforma uma <strong>pergunta</strong> em uma <strong>conta</strong> que continua certa quando os dados mudam.</p>
+<h3 id="antes-da-primeira-formula">Antes da primeira fórmula</h3>
+<ol>
+<li><strong>Olhe os dados.</strong> Quantas linhas? Há vazios, repetidos ou espaços sobrando?</li>
+<li><strong>Confira os tipos.</strong> Número à direita, texto à esquerda. Uma data que não ordena é um texto.</li>
+<li><strong>Preserve o original.</strong> Trabalhe numa cópia da aba.</li>
+<li><strong>Transforme em tabela</strong> com <code>Ctrl + T</code>. As fórmulas passam a crescer junto com os dados.</li>
+</ol>
+<h3 id="as-8-familias">As 8 famílias</h3>
+<p>Os exemplos usam a aba <code>vendas</code>: A data, B loja, C vendedor, D código, E quantidade, F total.</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: As 8 famílias: A pergunta diz…, Use" tabindex="0"><table>
+<thead><tr><th scope="col">A pergunta diz…</th><th scope="col">Use</th></tr></thead>
+<tbody>
+<tr><td>quantos, total, média</td><td><code>CONT.VALORES</code>, <code>SOMA</code>, <code>MÉDIA</code></td></tr>
+<tr><td>se for isto, então aquilo</td><td><code>SE</code></td></tr>
+<tr><td>em que faixa está</td><td><code>PROCV</code> aproximado</td></tr>
+<tr><td>quantos, <strong>com condição</strong></td><td><code>CONT.SE</code>, <code>CONT.SES</code></td></tr>
+<tr><td>total, <strong>com condição</strong></td><td><code>SOMASE</code>, <code>SOMASES</code></td></tr>
+<tr><td>traga da outra tabela</td><td><code>PROCV</code> exato ou <code>PROCX</code></td></tr>
+<tr><td>traga da coluna da esquerda</td><td><code>ÍNDICE</code> + <code>CORRESP</code> ou <code>PROCX</code></td></tr>
+<tr><td>resuma por grupo</td><td>tabela dinâmica</td></tr>
+</tbody></table></div>
+<h4 id="1-totais">1. Totais</h4>
+<p><code>=SOMA(vendas!F2:F11)</code>. <code>CONT.NÚM</code> conta só números, e <code>CONT.VALORES</code> conta tudo o que não está vazio.</p>
+<h4 id="2-uma-condicao">2. Uma condição</h4>
+<p><code>=SE(F2&gt;=200;&quot;Alta&quot;;&quot;Comum&quot;)</code>. Leia em voz alta: <em>se</em> o total é pelo menos 200, &quot;Alta&quot;; <em>senão</em>, &quot;Comum&quot;.</p>
+<h4 id="3-varias-faixas">3. Várias faixas</h4>
+<p>Muitos <code>SE</code> um dentro do outro são difíceis de conferir. Com o valor em <code>B2</code> de uma aba nova e uma tabela de mínimos em ordem crescente:</p>
+<p><code>=PROCV(B2;faixas!$A$2:$B$4;2;VERDADEIRO)</code></p>
+<p>O <code>VERDADEIRO</code> procura o maior mínimo que não passa do valor. <strong>A tabela precisa estar em ordem</strong>, ou a resposta sai errada sem aviso.</p>
+<h4 id="4-contar-com-condicoes">4. Contar com condições</h4>
+<p><code>=CONT.SES(vendas!B:B;&quot;Centro&quot;;vendas!F:F;&quot;&gt;=150&quot;)</code>. O sinal fica <strong>dentro</strong> das aspas. Se o valor está numa célula, junte com <code>&amp;</code>: <code>&quot;&gt;=&quot;&amp;H1</code>.</p>
+<h4 id="5-somar-com-condicoes">5. Somar com condições</h4>
+<p><code>=SOMASES(vendas!F:F;vendas!C:C;&quot;Ana&quot;)</code>. Em <code>SOMASES</code>, a coluna que se soma vem <strong>primeiro</strong>. Em <code>SOMASE</code>, vem por último.</p>
+<p><strong>Datas:</strong> um mês é um intervalo, do primeiro dia até antes do primeiro dia do mês seguinte:</p>
+<p><code>=SOMASES(vendas!F:F;vendas!A:A;&quot;&gt;=&quot;&amp;DATA(2027;2;1);vendas!A:A;&quot;&lt;&quot;&amp;DATA(2027;3;1))</code></p>
+<p>Assim você não precisa saber se fevereiro tem 28 ou 29 dias.</p>
+<h4 id="6-buscar">6. Buscar</h4>
+<p><code>=PROCV(D2;produtos!$B$2:$D$4;3;FALSO)</code> procura o código na <strong>primeira coluna do intervalo</strong> e traz a terceira.</p>
+<p>Três cuidados:</p>
+<ul>
+<li>use <code>FALSO</code> para código e nome;</li>
+<li>trave o intervalo com <code>$</code>, pela tecla <code>F4</code>;</li>
+<li>trate o que não existe: <code>=SEERRO(…;&quot;não cadastrado&quot;)</code>.</li>
+</ul>
+<p>O <code>SEERRO</code> esconde <strong>qualquer</strong> erro, até uma fórmula errada. Coloque-o só depois que a busca funcionar.</p>
+<h4 id="7-buscar-para-a-esquerda">7. Buscar para a esquerda</h4>
+<p>O <code>PROCV</code> só olha para a direita. <code>CORRESP</code> acha a linha, e <code>ÍNDICE</code> traz o valor de qualquer coluna:</p>
+<p><code>=ÍNDICE(produtos!$A$2:$A$4;CORRESP(D2;produtos!$B$2:$B$4;0))</code></p>
+<p>Nas versões novas: <code>=PROCX(D2;produtos!$B$2:$B$4;produtos!$A$2:$A$4;&quot;não cadastrado&quot;)</code>.</p>
+<h4 id="8-tabela-dinamica">8. Tabela dinâmica</h4>
+<ol>
+<li>Clique nos dados e vá em <strong>Inserir</strong>, <strong>Tabela Dinâmica</strong>.</li>
+<li>Arraste o grupo para <strong>Linhas</strong> e o valor para <strong>Valores</strong>.</li>
+<li>Confira se o resumo é <strong>Soma</strong> e não <strong>Contagem</strong>.</li>
+<li>Datas nas linhas? Botão direito e <strong>Agrupar</strong> por mês.</li>
+<li>Mudou os dados? Botão direito e <strong>Atualizar</strong>. Ela não se atualiza sozinha.</li>
+</ol>
+<h3 id="confira-antes-de-entregar">Confira antes de entregar</h3>
+<p><strong>A soma das partes tem de dar o todo.</strong> Se os totais por vendedor não somam o total geral, falta alguém.</p>
+<div class="guia-tabela" role="region" aria-label="Tabela: Confira antes de entregar: Sinal, Causa provável" tabindex="0"><table>
+<thead><tr><th scope="col">Sinal</th><th scope="col">Causa provável</th></tr></thead>
+<tbody>
+<tr><td><code>#N/D</code></td><td>não achou: espaço sobrando, texto no lugar de número ou código que falta</td></tr>
+<tr><td><code>#DIV/0!</code></td><td>divisão por zero ou vazio</td></tr>
+<tr><td><code>#VALOR!</code></td><td>texto onde se esperava número</td></tr>
+<tr><td><code>#REF!</code></td><td>a coluna foi apagada ou o intervalo é menor que o número pedido</td></tr>
+<tr><td><code>#NOME?</code></td><td>nome da função errado ou aspas esquecidas</td></tr>
+<tr><td><code>#####</code></td><td>a coluna está estreita</td></tr>
+<tr><td>resultado certo na primeira linha e errado nas outras</td><td>faltou o <code>$</code></td></tr>
+</tbody></table></div>
+<h3 id="durante-o-teste">Durante o teste</h3>
+<ul>
+<li>Leia todas as perguntas antes. Uma coluna auxiliar pode servir a três delas.</li>
+<li>Deixe a fórmula na célula, e não só o número.</li>
+<li>Escreva o que você supôs: &quot;considerei fevereiro inteiro&quot;.</li>
+<li>Não lembra a função? Resolva com filtro, e diga isso. Meia resposta certa vale mais que uma célula vazia.</li>
+</ul>
+<h3 id="comece-hoje-em-30-minutos">Comece hoje, em 30 minutos</h3>
+<ul class="guia-marcar">
+<li><label><input type="checkbox" /> <span>Importei os <a href="#exercicios-resolvidos">três arquivos</a>.</span></label></li>
+<li><label><input type="checkbox" /> <span>Fiz os exercícios 1, 2, 5 e 8.</span></label></li>
+<li><label><input type="checkbox" /> <span>Montei uma tabela dinâmica por loja e conferi o total.</span></label></li>
+</ul>
+          </section>
+
+          <section class="guia-parte" aria-labelledby="exercicios-resolvidos">
+            <h2 id="exercicios-resolvidos">Exercícios resolvidos</h2>
+            <div class="guia-acoes"></div>
+<p>Baixe os três arquivos, inventados para o guia: <a href="vendas.csv">vendas</a>, <a href="produtos.csv">produtos</a> e <a href="faixas.csv">faixas</a>.</p>
+<ol>
+<li>Abra uma pasta de trabalho nova no Excel.</li>
+<li>Vá em <strong>Dados</strong>, <strong>De Texto/CSV</strong>, e importe cada arquivo numa aba com o mesmo nome: <code>vendas</code>, <code>produtos</code> e <code>faixas</code>.</li>
+<li>Confira se a data ficou como data e se o cabeçalho está na linha 1.</li>
+</ol>
+<p>No LibreOffice, abra cada arquivo com o separador ponto e vírgula. Os nomes das funções são os do Excel em português.</p>
+<p>Faça antes de olhar. Nas fórmulas, as linhas de dados vão de 2 a 11.</p>
+<h3 id="exercicios-1-o-resumo">1. O resumo</h3>
+<p><strong>Enunciado.</strong> Quantas vendas houve? Qual é o total? E a média?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 1</span></summary><div>
+<p><strong>Resposta:</strong> 10 vendas, 1.780 e 178.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>=CONT.NÚM(vendas!F2:F11)
+=SOMA(vendas!F2:F11)
+=MÉDIA(vendas!F2:F11)</code></pre></div>
+</div></details>
+<h3 id="exercicios-2-alta-ou-comum">2. Alta ou comum</h3>
+<p><strong>Enunciado.</strong> Na coluna G, marque &quot;Alta&quot; para vendas de 200 ou mais. Quantas são?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 2</span></summary><div>
+<p><strong>Resposta:</strong> 5.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>=SE(F2&gt;=200;&quot;Alta&quot;;&quot;Comum&quot;)
+=CONT.SE(G2:G11;&quot;Alta&quot;)</code></pre></div>
+</div></details>
+<h3 id="exercicios-3-a-comissao">3. A comissão</h3>
+<p><strong>Enunciado.</strong> Ana vendeu 440, Beto, 750 e Cida, 590. Escreva os totais na coluna B de uma aba nova e use a aba <code>faixas</code>. Quanto cada um recebe?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 3</span></summary><div>
+<p><strong>Resolução.</strong> 440 fica na faixa do 0 (3%). 750, na do 700 (8%). 590, na do 500 (5%).</p>
+<p><strong>Resposta:</strong> Ana 13,20; Beto 60,00; Cida 29,50.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>=B2*PROCV(B2;faixas!$A$2:$B$4;2;VERDADEIRO)</code></pre></div>
+</div></details>
+<h3 id="exercicios-4-a-tabela-fora-de-ordem">4. A tabela fora de ordem</h3>
+<p><strong>Enunciado.</strong> Alguém ordenou as faixas de 700 para 0. O que acontece com a fórmula anterior?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 4</span></summary><div>
+<p><strong>Resposta:</strong> pode dar erro ou o valor errado, porque a busca aproximada supõe ordem crescente. Reordene, ou use uma função que não dependa da ordem: <code>=PROCX(B2;faixas!$A$2:$A$4;faixas!$B$2:$B$4;;-1)</code>.</p>
+</div></details>
+<h3 id="exercicios-5-contar-por-loja">5. Contar por loja</h3>
+<p><strong>Enunciado.</strong> Quantas vendas a loja Centro fez com total de 150 ou mais?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 5</span></summary><div>
+<p><strong>Resposta:</strong> 3, de 400, 150 e 200.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>=CONT.SES(vendas!B2:B11;&quot;Centro&quot;;vendas!F2:F11;&quot;&gt;=150&quot;)</code></pre></div>
+</div></details>
+<h3 id="exercicios-6-depois-de-uma-data">6. Depois de uma data</h3>
+<p><strong>Enunciado.</strong> Quantas vendas aconteceram depois de 28/02/2027?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 6</span></summary><div>
+<p><strong>Resposta:</strong> 4. A venda do próprio dia 28 não entra.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>=CONT.SE(vendas!A2:A11;&quot;&gt;&quot;&amp;DATA(2027;2;28))</code></pre></div>
+</div></details>
+<h3 id="exercicios-7-a-data-que-e-texto">7. A data que é texto</h3>
+<p><strong>Enunciado.</strong> A fórmula do 6 devolveu 0. Por quê, e como consertar?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 7</span></summary><div>
+<p><strong>Resposta:</strong> as datas entraram como texto. Selecione a coluna, vá em <strong>Dados</strong>, <strong>Texto para Colunas</strong>, e escolha Data, DMA. Teste com <code>=ÉNÚM(A2)</code>: precisa dar VERDADEIRO.</p>
+</div></details>
+<h3 id="exercicios-8-o-total-de-uma-pessoa">8. O total de uma pessoa</h3>
+<p><strong>Enunciado.</strong> Quanto Ana vendeu?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 8</span></summary><div>
+<p><strong>Resposta:</strong> 440.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>=SOMASES(vendas!F2:F11;vendas!C2:C11;&quot;Ana&quot;)</code></pre></div>
+</div></details>
+<h3 id="exercicios-9-dois-meses-separados">9. Dois meses separados</h3>
+<p><strong>Enunciado.</strong> Quanto Ana vendeu em janeiro <strong>e</strong> em março, somados?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 9</span></summary><div>
+<p><strong>Resolução.</strong> São dois intervalos, então somam-se duas contas: 190 em janeiro e 200 em março.</p>
+<p><strong>Resposta:</strong> 390.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>=SOMASES(vendas!F2:F11;vendas!C2:C11;&quot;Ana&quot;;vendas!A2:A11;&quot;&gt;=&quot;&amp;DATA(2027;1;1);vendas!A2:A11;&quot;&lt;&quot;&amp;DATA(2027;2;1))
++SOMASES(vendas!F2:F11;vendas!C2:C11;&quot;Ana&quot;;vendas!A2:A11;&quot;&gt;=&quot;&amp;DATA(2027;3;1);vendas!A2:A11;&quot;&lt;&quot;&amp;DATA(2027;4;1))</code></pre></div>
+<p>Colocar os dois meses na mesma <code>SOMASES</code> daria 0: nenhuma data está em janeiro e em março ao mesmo tempo.</p>
+</div></details>
+<h3 id="exercicios-10-trazer-a-categoria">10. Trazer a categoria</h3>
+<p><strong>Enunciado.</strong> Na coluna H, traga a categoria de cada venda. O que acontece na última linha?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 10</span></summary><div>
+<p><strong>Resposta:</strong> as nove primeiras funcionam. A última dá <code>#N/D</code>, porque o código P40 não está em <code>produtos</code>.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>=PROCV(D2;produtos!$B$2:$D$4;2;FALSO)</code></pre></div>
+</div></details>
+<h3 id="exercicios-11-o-que-nao-existe">11. O que não existe</h3>
+<p><strong>Enunciado.</strong> Mostre &quot;não cadastrado&quot; no lugar do erro. Quanto foi vendido por categoria?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 11</span></summary><div>
+<p><strong>Resposta:</strong> Papelaria 740, Casa 800 e não cadastrado 240. A soma é 1.780, igual ao total.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>=SEERRO(PROCV(D2;produtos!$B$2:$D$4;2;FALSO);&quot;não cadastrado&quot;)
+=SOMASES(vendas!F2:F11;vendas!H2:H11;&quot;Papelaria&quot;)</code></pre></div>
+<p>Avise sobre o P40. Um código sem cadastro é um achado, e não só um erro para esconder.</p>
+</div></details>
+<h3 id="exercicios-12-buscar-para-a-esquerda">12. Buscar para a esquerda</h3>
+<p><strong>Enunciado.</strong> Traga o <strong>nome</strong> do produto, que está antes do código. Por que o <code>PROCV</code> não serve?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 12</span></summary><div>
+<p><strong>Resposta:</strong> ele procura na primeira coluna e só traz o que está à direita.</p>
+<div class="guia-copiavel"><pre tabindex="0"><code>=ÍNDICE(produtos!$A$2:$A$4;CORRESP(D2;produtos!$B$2:$B$4;0))</code></pre></div>
+</div></details>
+<h3 id="exercicios-13-o-cifrao">13. O cifrão</h3>
+<p><strong>Enunciado.</strong> A busca funcionou nas linhas 2 a 4 e deu <code>#N/D</code> na linha 5, que também tem o código P10. A fórmula usa <code>produtos!B2:D4</code>. Qual é o defeito?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 13</span></summary><div>
+<p><strong>Resposta:</strong> faltou travar. Na linha 5, o intervalo virou <code>B5:D7</code>, que está vazio. Com <code>$B$2:$D$4</code>, ele não anda.</p>
+</div></details>
+<h3 id="exercicios-14-loja-por-mes">14. Loja por mês</h3>
+<p><strong>Enunciado.</strong> Com uma tabela dinâmica, mostre o total por loja. Como conferir?</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 14</span></summary><div>
+<p><strong>Resposta:</strong> Centro 940 e Norte 840. Somam 1.780. Loja em <strong>Linhas</strong>, Total em <strong>Valores</strong>, com Soma. Para ver por mês, ponha Data em <strong>Colunas</strong> e agrupe.</p>
+</div></details>
+<h3 id="exercicios-15-a-pergunta-aberta">15. A pergunta aberta</h3>
+<p><strong>Enunciado.</strong> &quot;O que você faria com esses dados?&quot; Responda em três linhas.</p>
+<details class="guia-resposta"><summary>Ver a resposta<span class="sr-only"> do exercício 15</span></summary><div>
+<p><strong>Resposta possível:</strong> &quot;Beto vendeu mais em valor: 750. Mas são só dez vendas, e uma de 400 pesa muito. Antes de concluir, eu pediria um período maior e cadastraria o P40.&quot; Bons testes valorizam quem mostra o limite do que viu.</p>
+</div></details>
+          </section>
+
+          <p class="detalhe-atualizado">Atualizado em <time datetime="2026-12-26">26/12/2026</time></p>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo">
+              <img src="../assets/logo/logo-career-320.webp" alt="" loading="lazy" width="40" height="40" />
+              <span class="brand-text">Learn<span class="highlight">TECH</span></span>
+            </div>
+            <p>Curadoria estratégica de carreira e oportunidades para o ecossistema dev.</p>
+            <p class="footer-conheca"><a href="https://learn-tech-pied.vercel.app/conheca" target="_blank" rel="noopener noreferrer">Conheça o learnTECH<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+
+          <div class="footer-social-section">
+            <span class="social-label">Contato</span>
+            <div class="footer-socials">
+              <a href="https://github.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
+                <i class="bx bxl-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/douglasabnovato/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)">
+                <i class="bx bxl-linkedin-square" aria-hidden="true"></i>
+              </a>
+              <a href="https://instagram.com/douglasabnovato" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)">
+                <i class="bx bxl-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; <span id="year"></span> learnTECH. Todos os direitos reservados.</p>
+          <div class="tech-stack">
+            <span>Career, feito com </span>
+            <span class="stack-highlight">HTML + CSS + JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/guias.js"></script>
+  </body>
+</html>

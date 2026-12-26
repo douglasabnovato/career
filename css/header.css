@@ -95,7 +95,10 @@ html {
   border: 1px solid var(--border-campo);
   color: var(--text-primary);
   font-family: inherit;
-  padding: 0.7rem 1rem 0.7rem 2.8rem;
+  font-size: 0.875rem; /* Sem isto, valia o padrão do navegador, 13,3 px. */
+  text-overflow: ellipsis;
+  min-height: 44px;
+  padding: 0.6rem 1rem 0.6rem 2.8rem;
   border-radius: 50px;
   transition:
     border-color 0.3s ease,
@@ -194,6 +197,12 @@ html {
     order: 3;
     max-width: 100%;
     margin: 15px 0 5px 0;
+  }
+
+  /* 16 px: com menos, o Safari do iPhone aproxima a página ao tocar no campo. */
+  #search-input {
+    font-size: 1rem;
+    padding-block: 0.4rem;
   }
 
   .header-menu {

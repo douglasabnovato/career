@@ -179,7 +179,7 @@ a[target="_blank"]:where(:not(.card):not(:has(.bx-right-top-arrow-circle, .bx-li
   background: var(--bg-surface);
   color: var(--text-primary);
   font-family: inherit;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   cursor: pointer;
 }
 
@@ -212,6 +212,11 @@ a[target="_blank"]:where(:not(.card):not(:has(.bx-right-top-arrow-circle, .bx-li
 }
 
 @media (max-width: 768px) {
+  /* 16 px, pelo mesmo motivo da busca (header.css). */
+  .category-filter select {
+    font-size: 1rem;
+  }
+
   #section-title {
     font-size: 1.9rem;
   }

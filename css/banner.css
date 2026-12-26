@@ -63,6 +63,11 @@
      padding: 2.5rem;
  }
 
+ /* O <picture> só escolhe o arquivo: para o layout, a imagem continua filha direta da caixa. */
+ .banner-slide-image picture {
+     display: contents;
+ }
+
  .banner-slide-image img {
      max-width: 100%;
      max-height: 100%;

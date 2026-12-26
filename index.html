@@ -41,6 +41,29 @@
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" media="print" data-assincrono />
     <noscript><link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" /></noscript>
 
+    <!-- LCP da home (26/12/2026): a foto do 1º destaque esperava main.js, app.js, os dados e a API, um depois do outro.
+         Aqui tudo é pedido junto com o HTML, e o 1º destaque já vem escrito no banner. tests/preload-home.test.js guarda os dois. -->
+    <link rel="modulepreload" href="./js/app.js" />
+    <link rel="modulepreload" href="./js/api.js" />
+    <link rel="modulepreload" href="./js/catalog.js" />
+    <link rel="modulepreload" href="./js/config.js" />
+    <link rel="modulepreload" href="./js/good-companies.js" />
+    <link rel="modulepreload" href="./js/jobs.js" />
+    <link rel="modulepreload" href="./js/perfis-dev.js" />
+    <link rel="modulepreload" href="./js/banner-data.js" />
+    <link rel="modulepreload" href="./js/destaques.js" />
+    <link rel="modulepreload" href="./js/utils.js" />
+    <link rel="modulepreload" href="./js/banner.js" />
+    <link rel="modulepreload" href="./js/miniaturas.js" />
+    <link rel="modulepreload" href="./js/theme.js" />
+    <link rel="modulepreload" href="./js/curriculos-sob-demanda.js" />
+    <link rel="modulepreload" href="./js/filtro-url.js" />
+    <link rel="preload" as="fetch" href="https://learntech-content.douglasabnovato.workers.dev/v1/career/destaques.json" crossorigin="anonymous" fetchpriority="low" />
+    <link rel="preload" as="fetch" href="https://learntech-content.douglasabnovato.workers.dev/v1/career/modelos-curriculo.json" crossorigin="anonymous" fetchpriority="low" />
+    <link rel="preload" as="fetch" href="https://learntech-content.douglasabnovato.workers.dev/v1/career/empresas.json" crossorigin="anonymous" fetchpriority="low" />
+    <link rel="preload" as="fetch" href="https://learntech-content.douglasabnovato.workers.dev/v1/career/vagas.json" crossorigin="anonymous" fetchpriority="low" />
+    <link rel="preload" as="fetch" href="https://learntech-content.douglasabnovato.workers.dev/v1/career/perfis.json" crossorigin="anonymous" fetchpriority="low" />
+
     <link rel="stylesheet" href="./css/layout.css" />
     <link rel="stylesheet" href="./css/style.css" />
     <link rel="stylesheet" href="./css/header.css" />
@@ -138,7 +161,25 @@
 
     <section class="launch-banner" id="launch-banner" aria-label="Destaques">
       <div class="container">
-        <div class="banner-track" id="banner-track"></div>
+        <div class="banner-track" id="banner-track"><article class="banner-slide active" data-index="0">
+      <div class="banner-slide-image">
+        <picture>
+          <source media="(max-width: 860px)" srcset="./assets/miniaturas/640/thumb_jobs/geekhunter.webp" />
+          <img src="./assets/miniaturas/1200/thumb_jobs/geekhunter.webp" alt="" fetchpriority="high" />
+        </picture>
+      </div>
+      <div class="banner-slide-content">
+        <span class="banner-slide-badge">Oportunidade</span>
+        <h2 class="banner-slide-title">GeekHunter</h2>
+        <p class="banner-slide-category">Tech Jobs</p>
+        <a class="visit-btn banner-slide-btn" href="https://www.geekhunter.com/en/jobs"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Conferir GeekHunter — abre em nova aba">
+          <span>Conferir</span>
+          <i class="bx bx-right-top-arrow-circle" aria-hidden="true"></i>
+        </a>
+      </div>
+    </article></div>
         <div class="banner-dots" id="banner-dots"></div>
       </div>
     </section>

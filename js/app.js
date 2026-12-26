@@ -6,6 +6,8 @@ import { profiles } from "./perfis-dev.js";
 import { launchBanner, montarDestaques } from "./banner-data.js";
 import { normalizar, urlSegura, textoContador, ROTULOS_SECOES } from "./utils.js";
 import { iniciarBanner } from "./banner.js";
+
+import { miniatura } from "./miniaturas.js";
 import { inicializarTema } from "./theme.js";
 import { carregarRenderCurriculos, carregarCopiaCurriculos } from "./curriculos-sob-demanda.js";
 import {
@@ -247,7 +249,7 @@ export const App = {
         link.appendChild(aviso);
       }
 
-      img.src = item.thumb || "./assets/logo/logo-career-320.webp";
+      img.src = miniatura(item.thumb) || "./assets/logo/logo-career-320.webp";
 
       img.alt = ""; /* decorativa: o título do card já diz o nome */
 

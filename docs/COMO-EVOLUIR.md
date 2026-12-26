@@ -52,3 +52,7 @@ Guia curto para mudar o site com segurança. Empresas, vagas, perfis, destaques 
 - `CLAUDE.md`: instruções para o Claude. Contrato do conteúdo deste site: `../learntech-content/docs/contratos/career.md`.
 - `docs/ESTADO-DO-PROJETO.md`: o que fizemos, como está hoje e o que queremos fazer, com as issues em ordem.
 - Próximos passos: issues com a label `proximos-passos`.
+
+## 8. Foto nova ou destaque novo na home
+- **Foto nova em `assets/thumb_*`:** rode `node scripts/miniaturas-career.mjs` no `learntech-content`. Ele grava as miniaturas em `assets/miniaturas/`, que são as que o site mostra. O `tests/miniaturas.test.js` falha se faltar uma.
+- **Primeiro destaque do banner trocado:** o HTML dele também está escrito no `index.html`, dentro de `#banner-track`, para a foto não esperar o JavaScript. O `tests/preload-home.test.js` falha e mostra o HTML esperado: copie para lá.

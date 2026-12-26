@@ -2,6 +2,7 @@
 
 import { API_CONFIGURADA, carregarIdentificacao } from "./api.js";
 import { carregarItem } from "./catalog.js";
+import { miniatura } from "./miniaturas.js";
 import { inicializarTema } from "./theme.js";
 import { urlSegura } from "./utils.js";
 
@@ -167,7 +168,7 @@ function renderizar(item, config, canonica) {
   const resumo = texto(d.resumo);
 
   const thumb = $("detalhe-thumb");
-  thumb.src = urlSegura(item.thumb) || LOGO_PADRAO;
+  thumb.src = urlSegura(miniatura(item.thumb)) || LOGO_PADRAO;
   thumb.alt = `Logo de ${titulo}`;
   thumb.addEventListener("error", () => (thumb.src = LOGO_PADRAO), { once: true });
 

@@ -304,6 +304,15 @@
   .detalhe-estado h1 {
     font-size: min(1.6rem, 12vw);
   }
+
+  /* A 320 px, 1,5 vez o texto em vez de 1,7: o nome de uma palavra só cabe inteiro. */
+  .detalhe-titulo {
+    font-size: min(1.7rem, 15vw);
+  }
+
+  .detalhe-acoes .visit-btn {
+    padding-inline: 0.5rem;
+  }
 }
 
 /* No computador com a letra aumentada, o cabeçalho rola com a página (header.css), e o espaço para ele não é preciso. */

@@ -70,4 +70,25 @@ test("o botão do destaque tem folga dos dois lados no celular", () => {
   assert.match(faixa(ler("banner.css"), CELULAR), /\.banner-slide-btn \{[^}]*gap: 0\.25rem;[^}]*padding-inline: 0\.5rem;/);
 });
 
+test("no celular com a letra a 200%, todo texto da página pode quebrar a palavra longa, e não só os títulos", () => {
+  assert.match(faixa(ler("layout.css"), CELULAR), /\n  main \{\s*overflow-wrap: anywhere;\s*hyphens: auto;\s*hyphenate-limit-chars: 8;/);
+});
+
+test("no computador com a letra a 200%, o índice das guias quebra a palavra longa", () => {
+  const INDICE = "(min-width: 900px) and (max-width: 56em), (min-width: 1600px) and (max-width: 99em)";
+  for (let px = 280; px <= 2560; px++) assert.equal(vale(INDICE, px, 16), false, String(px));
+  for (let px = 900; px <= 2560; px++) assert.ok(vale(INDICE, px, 32), String(px));
+  assert.match(faixa(ler("guias.css"), INDICE), /\.guia-sumario a \{\s*overflow-wrap: anywhere;/);
+});
+
+test("no celular com a letra a 200%, o nome curto cabe inteiro no cartão e no detalhe", () => {
+  assert.match(faixa(ler("cards.css"), `${CELULAR} {`), /\.card-content \{\s*padding-inline: 0\.5rem;/);
+  assert.match(faixa(ler("cards.css"), `${CELULAR} {`), /\.visit-btn \{\s*flex-wrap: wrap;/);
+  const [, rem, vw] = faixa(ler("detalhe.css"), CELULAR).match(/\.detalhe-titulo \{\s*font-size: min\(([\d.]+)rem, ([\d.]+)vw\);/);
+  assert.match(faixa(ler("detalhe.css"), CELULAR), /\.detalhe-acoes \.visit-btn \{\s*padding-inline: 0\.5rem;/);
+  const letra = (px) => Math.min(rem * 32, (vw * px) / 100);
+  assert.equal(letra(320), 48);
+  assert.ok(letra(280) > 32, "o título nunca fica menor que o texto");
+});
+
 /* Fim de letra-200.test.js */

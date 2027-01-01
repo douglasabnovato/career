@@ -70,4 +70,15 @@ test("o botão do destaque tem folga dos dois lados no celular", () => {
   assert.match(faixa(ler("banner.css"), CELULAR), /\.banner-slide-btn \{[^}]*gap: 0\.25rem;[^}]*padding-inline: 0\.5rem;/);
 });
 
+test("no celular com a letra a 200%, todo texto da página pode quebrar a palavra longa, e não só os títulos", () => {
+  assert.match(faixa(ler("layout.css"), CELULAR), /\n  main \{\s*overflow-wrap: anywhere;\s*hyphens: auto;\s*hyphenate-limit-chars: 8;/);
+});
+
+test("no computador com a letra a 200%, o índice das guias quebra a palavra longa", () => {
+  const INDICE = "(min-width: 900px) and (max-width: 56em), (min-width: 1600px) and (max-width: 99em)";
+  for (let px = 280; px <= 2560; px++) assert.equal(vale(INDICE, px, 16), false, String(px));
+  for (let px = 900; px <= 2560; px++) assert.ok(vale(INDICE, px, 32), String(px));
+  assert.match(faixa(ler("guias.css"), INDICE), /\.guia-sumario a \{\s*overflow-wrap: anywhere;/);
+});
+
 /* Fim de letra-200.test.js */

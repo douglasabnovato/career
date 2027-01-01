@@ -487,4 +487,14 @@ blockquote.guia-copiavel {
   }
 }
 
+/* No computador com a letra a 200%, o índice ao lado do texto fica estreito: as palavras longas quebram com hífen.
+   Estas duas faixas também não existem com a letra normal. */
+@media (min-width: 900px) and (max-width: 56em), (min-width: 1600px) and (max-width: 99em) {
+  .guia-sumario a {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+    hyphenate-limit-chars: 8;
+  }
+}
+
 /* Fim de guias.css */

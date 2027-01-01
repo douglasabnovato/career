@@ -26,6 +26,14 @@ Empresas, vagas, perfis profissionais e modelos de currículo para quem procura 
 | 11 | Testes dos fluxos críticos | Atende | CI da branch `feature/tasks-10-11-2026-c` em 10/11/2026 (run 42852053168): 21 testes, 21 passando, 0 pulados. |
 | 12 | Documentação honesta | Atende | Os comandos `npm run` citados existem; `copias`, `sitemaps` e `validar` são da API (conferido em 10/11/2026). |
 
+## Critérios com issue em outro repositório
+
+Critério do MVP: C2 (learntech-content#23)
+
+Critério do MVP: C5 (learntech-content#24)
+
+Critério do MVP: C9 (learntech-content#27)
+
 ## Fora do MVP
 - Domínio próprio e qualquer serviço pago: o ambiente fica gratuito (decisão do autor, 10/11/2026).
 - Identificação opcional: a identificação obrigatória continua ([learntech-content#5](https://github.com/douglasabnovato/learntech-content/issues/5), não autorizada pelo autor em 10/11/2026).

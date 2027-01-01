@@ -28,7 +28,7 @@
      border: 1px solid var(--border);
      background: var(--bg-surface);
      /* 420 px com a letra normal; cresce com a letra, para o botão não ser cortado embaixo. */
-     min-height: max(420px, 18rem + 132px);
+     min-height: max(420px, 19rem + 116px);
  }
 
  .banner-slide {
@@ -216,6 +216,8 @@
 
   .banner-slide-btn {
     min-width: 0;
+    gap: 0.25rem;
+    padding-inline: 0.5rem;
   }
 }
 

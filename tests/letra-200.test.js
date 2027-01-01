@@ -47,7 +47,7 @@ test("o destaque tem 420 px com a letra normal e cresce com ela, para o botão n
   const [, minimo, rem, px] = ler("banner.css").match(/\.banner-track \{[^}]*min-height: max\((\d+)px, (\d+)rem \+ (\d+)px\);/);
   const altura = (letra) => Math.max(Number(minimo), rem * letra + Number(px));
   assert.equal(altura(16), 420);
-  assert.ok(altura(32) >= 640, String(altura(32)));
+  assert.ok(altura(32) >= 724, String(altura(32)));
 });
 
 test("a largura mínima do card acompanha a letra e, com a letra normal, é a mesma de antes", () => {
@@ -58,6 +58,16 @@ test("a largura mínima do card acompanha a letra e, com a letra normal, é a me
     const [, px, rem] = c.match(/^min\(100%, max\((\d+)px, ([\d.]+)rem\)\)$/);
     assert.equal(rem * 16, Number(px));
   }
+});
+
+test("nas guias, toda palavra longa pode quebrar: a lista de seletores está inteira", () => {
+  const regra = faixa(ler("guias.css"), LARGA).match(/\{\s*([^{}]+)\{[^}]*overflow-wrap: anywhere;/)[1];
+  const seletores = regra.split(",").map((s) => s.trim());
+  assert.deepEqual(seletores, [".guia-resumo", ".guia-marcar", ".guia-card__resumo", ".guia-sumario a", "main code", ".title"]);
+});
+
+test("o botão do destaque tem folga dos dois lados no celular", () => {
+  assert.match(faixa(ler("banner.css"), CELULAR), /\.banner-slide-btn \{[^}]*gap: 0\.25rem;[^}]*padding-inline: 0\.5rem;/);
 });
 
 /* Fim de letra-200.test.js */

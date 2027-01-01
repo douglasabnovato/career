@@ -475,6 +475,8 @@ blockquote.guia-copiavel {
 
 /* Letra do navegador aumentada, no celular e no tablet. Com a letra normal (16 px), nenhuma das duas faixas existe. */
 @media (max-width: 15em), (min-width: 480px) and (max-width: 29.9em) {
+  .guia-resumo,
+  .guia-marcar,
   .guia-card__resumo,
   .guia-sumario a,
   main code,

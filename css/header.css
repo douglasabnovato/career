@@ -13,8 +13,9 @@ html {
   }
 }
 
-/* De 769 a 1024 px, quem desce para a 2ª linha é o menu (regra no fim do arquivo). */
-@media (min-width: 769px) and (max-width: 1024px) {
+/* De 769 a 1024 px, quem desce para a 2ª linha é o menu (regra no fim do arquivo). O limite é em em (64em = 1024 px),
+   para a regra acompanhar a letra do navegador: a 200%, o menu saía da tela até em 1440 px. */
+@media (min-width: 769px) and (max-width: 64em) {
   html:has(.header-actions) {
     scroll-padding-top: 8.5rem;
   }
@@ -237,7 +238,7 @@ html {
 
 /* De 769 a 1024 px, logo, busca e menu não cabem em 1 linha: a busca encolhia até sobrar o ícone (63 px a 769).
    O menu desce, e não a busca, para a ordem do Tab continuar igual à da tela. */
-@media (min-width: 769px) and (max-width: 1024px) {
+@media (min-width: 769px) and (max-width: 64em) {
   .header-container:has(.header-actions) {
     flex-wrap: wrap;
     row-gap: 6px;
@@ -249,10 +250,43 @@ html {
 
   .header-actions + .header-menu {
     flex-basis: 100%;
+    flex-wrap: wrap;
   }
 
   .header-actions + .header-menu .icon-btn {
     margin-left: auto;
+  }
+}
+
+/* Letra do navegador aumentada no celular: 15em é a tela com menos de 15 letras de largura (320 px com a letra a 200%).
+   Com a letra normal, seriam 240 px, então nada muda. */
+@media (max-width: 15em) {
+  /* O nome é a marca: para de crescer antes de empurrar o botão do menu para fora da tela. */
+  .logo {
+    flex-shrink: 1;
+    min-width: 0;
+  }
+
+  .brand-text {
+    font-size: min(1.3rem, 6.5vw);
+  }
+
+  .brand-text small {
+    font-size: min(0.7rem, 3.5vw);
+  }
+}
+
+/* No computador com a letra aumentada, o menu quebra em linhas, e não sai da tela. Com a letra normal, 45em são 720 px,
+   e a faixa não existe. */
+@media (min-width: 769px) and (max-width: 45em) {
+  .header-container,
+  .header-menu {
+    flex-wrap: wrap;
+  }
+
+  /* Com mais de uma linha, o cabeçalho fixo cobria o começo da página de guias e de detalhe: ali ele rola com ela. */
+  .site-header:not(:has(.header-actions)) {
+    position: relative;
   }
 }
 

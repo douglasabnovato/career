@@ -1,19 +1,19 @@
  /* banner.css — carrossel de destaques do topo. */
 
  .launch-banner {
-     padding-top: 100px;
+     padding-top: 6.25rem;
  }
 
  @media (max-width: 768px) {
      .launch-banner {
-         padding-top: 160px;
+         padding-top: 10rem;
      }
  }
 
  /* Cabeçalho em 2 linhas (header.css): 42 px a mais, para o banner não ficar atrás dele. */
- @media (min-width: 769px) and (max-width: 1024px) {
+ @media (min-width: 769px) and (max-width: 64em) {
      .launch-banner {
-         padding-top: 142px;
+         padding-top: 8.875rem;
      }
  }
 
@@ -27,7 +27,8 @@
      overflow: hidden;
      border: 1px solid var(--border);
      background: var(--bg-surface);
-     min-height: 420px;
+     /* 420 px com a letra normal; cresce com a letra, para o botão não ser cortado embaixo. */
+     min-height: max(420px, 18rem + 132px);
  }
 
  .banner-slide {
@@ -93,6 +94,7 @@
  }
 
  .banner-slide-title {
+     overflow-wrap: break-word;
      font-size: clamp(2rem, 4vw, 2.75rem);
      line-height: 1.1;
      font-weight: 700;
@@ -189,5 +191,41 @@
      outline: 3px solid var(--brand-primary);
      outline-offset: 4px;
  }
+
+/* Letra do navegador aumentada no celular: 15em é a tela com menos de 15 letras de largura (320 px com a letra a 200%).
+   Com a letra normal, seriam 240 px, então nada muda. */
+@media (max-width: 15em) {
+  .launch-banner {
+    padding-top: 7rem;
+  }
+
+  .banner-slide {
+    min-width: 0;
+    padding: 1rem 0.5rem;
+  }
+
+  .banner-slide-badge {
+    max-width: 100%;
+    padding-inline: 0.25rem;
+    font-size: min(0.8rem, 6.5vw);
+  }
+
+  .banner-slide-title {
+    font-size: min(2rem, 9vw);
+  }
+
+  .banner-slide-btn {
+    min-width: 0;
+  }
+}
+
+/* No computador com a letra aumentada, a margem do destaque diminui, para o nome caber numa linha. Com a letra normal, a
+   faixa não existe. */
+@media (min-width: 861px) and (max-width: 45em) {
+  .banner-slide {
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+}
 
  /* Fim de banner.css */

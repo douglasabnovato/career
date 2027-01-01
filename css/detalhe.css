@@ -294,4 +294,23 @@
   }
 }
 
+/* Letra do navegador aumentada no celular: 15em é a tela com menos de 15 letras de largura (320 px com a letra a 200%).
+   Com a letra normal, seriam 240 px, então nada muda. */
+@media (max-width: 15em) {
+  .detalhe-estado {
+    padding-inline: 0.5rem;
+  }
+
+  .detalhe-estado h1 {
+    font-size: min(1.6rem, 12vw);
+  }
+}
+
+/* No computador com a letra aumentada, o cabeçalho rola com a página (header.css), e o espaço para ele não é preciso. */
+@media (min-width: 769px) and (max-width: 45em) {
+  .detalhe-page {
+    padding-top: 2rem;
+  }
+}
+
 /* Fim de detalhe.css */

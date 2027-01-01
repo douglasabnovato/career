@@ -10,7 +10,7 @@ const ler = (caminho) =>
     .replace(/\/\*[\s\S]*?\*\//g, "");
 /* O que vale na faixa: o corpo de todos os @media dela, até a chave que fecha o bloco. */
 const naFaixa = (css) =>
-  [...css.matchAll(/^ ?@media \(min-width: 769px\) and \(max-width: 1024px\) \{\n([\s\S]*?)\n ?\}$/gm)].map((m) => m[1]).join("\n");
+  [...css.matchAll(/^ ?@media \(min-width: 769px\) and \(max-width: 64em\) \{\n([\s\S]*?)\n ?\}$/gm)].map((m) => m[1]).join("\n");
 const header = ler("css/header.css");
 const faixa = naFaixa(header);
 
@@ -30,8 +30,8 @@ test("a margem das âncoras e o topo do banner crescem com o cabeçalho", () => 
   const duasLinhas = Number(faixa.match(/html:has\(\.header-actions\) \{\s*scroll-padding-top: ([\d.]+)rem;/)?.[1] ?? 0);
   assert.ok(duasLinhas > umaLinha);
   const banner = ler("css/banner.css");
-  const geral = Number(banner.match(/^ ?\.launch-banner \{\s*padding-top: (\d+)px;/m)[1]);
-  assert.ok(Number(naFaixa(banner).match(/padding-top: (\d+)px;/)?.[1] ?? 0) > geral);
+  const geral = Number(banner.match(/^ ?\.launch-banner \{\s*padding-top: ([\d.]+)rem;/m)[1]);
+  assert.ok(Number(naFaixa(banner).match(/padding-top: ([\d.]+)rem;/)?.[1] ?? 0) > geral);
 });
 
 test("a página de detalhe, que não tem busca, fica fora da regra", () => {

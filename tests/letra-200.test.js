@@ -84,6 +84,10 @@ test("no computador com a letra a 200%, o índice das guias quebra a palavra lon
 test("no celular com a letra a 200%, o nome curto cabe inteiro no cartão e no detalhe", () => {
   assert.match(faixa(ler("cards.css"), `${CELULAR} {`), /\.card-content \{\s*padding-inline: 0\.5rem;/);
   assert.match(faixa(ler("cards.css"), `${CELULAR} {`), /\.visit-btn \{\s*flex-wrap: wrap;/);
+  assert.match(
+    faixa(ler("cards.css"), `${CELULAR} {`),
+    /\.card \.visit-btn,\s*\.detalhe-acoes \.visit-btn \{\s*justify-content: flex-start;/,
+  );
   const [, rem, vw] = faixa(ler("detalhe.css"), CELULAR).match(/\.detalhe-titulo \{\s*font-size: min\(([\d.]+)rem, ([\d.]+)vw\);/);
   assert.match(faixa(ler("detalhe.css"), CELULAR), /\.detalhe-acoes \.visit-btn \{\s*padding-inline: 0\.5rem;/);
   const letra = (px) => Math.min(rem * 32, (vw * px) / 100);

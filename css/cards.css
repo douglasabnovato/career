@@ -216,6 +216,12 @@
     gap: 0.25rem;
   }
 
+  /* No cartão e no detalhe, o texto começa à esquerda, e o ícone que desce fica do mesmo lado. */
+  .card .visit-btn,
+  .detalhe-acoes .visit-btn {
+    justify-content: flex-start;
+  }
+
   #load-more {
     padding-inline: 0.5rem;
   }

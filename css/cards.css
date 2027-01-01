@@ -204,4 +204,21 @@
   }
 }
 
+/* No celular com a letra a 200%, folga menor nos lados: o nome curto e o botão cabem inteiros, e a letra não muda. */
+@media (max-width: 15em) {
+  .card-content {
+    padding-inline: 0.5rem;
+  }
+
+  /* O ícone desce quando não cabe ao lado do texto. */
+  .visit-btn {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  #load-more {
+    padding-inline: 0.5rem;
+  }
+}
+
 /* Fim de cards.css */

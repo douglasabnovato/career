@@ -1,9 +1,10 @@
 /* cards.css — grade do catálogo, card e paginação.
    O card inteiro é uma âncora: abre em nova aba e tem nome acessível próprio. */
 
+/* A largura mínima do card acompanha a letra do navegador; com a letra normal, é a mesma de antes. */
 .box-projects {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(280px, 17.5rem)), 1fr));
   gap: 2rem;
   margin: 2rem 0;
 }
@@ -159,7 +160,7 @@
 
 @media (max-width: 768px) {
   .box-projects {
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, max(240px, 15rem)), 1fr));
     gap: 1.25rem;
   }
 
@@ -170,6 +171,36 @@
   .pagination-footer {
     margin: 2.5rem 0;
     padding: 1.5rem 0 0;
+  }
+}
+
+/* Letra do navegador aumentada, no celular e no tablet. Com a letra normal (16 px), nenhuma das duas faixas existe. */
+@media (max-width: 15em), (min-width: 480px) and (max-width: 29.9em) {
+  .info {
+    flex-wrap: wrap;
+  }
+
+  #load-more {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .badge {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .visit-btn {
+    padding-inline: 0.5rem;
+  }
+
+  .text--medium,
+  .visit-label,
+  .card-content .title {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+    hyphenate-limit-chars: 8;
   }
 }
 

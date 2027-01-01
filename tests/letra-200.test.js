@@ -1,0 +1,63 @@
+/* letra-200.test.js: com a letra do navegador aumentada, nada sai da tela no celular nem no tablet. As medidas no navegador
+   estão no PR; aqui ficam os limites em em, que acompanham a letra, e as faixas que não existem com a letra normal. */
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+
+const ler = (caminho) => readFileSync(new URL(`../css/${caminho}`, import.meta.url), "utf8").replace(/\r\n/g, "\n");
+/* O corpo de todos os @media com esta condição, e se ela vale numa tela de `px` com a letra de `letra` px. */
+const faixa = (css, midia) =>
+  css
+    .split(/\n(?= ?@media )/)
+    .filter((b) => b.trimStart().startsWith(`@media ${midia}`))
+    .join("\n");
+const vale = (midia, px, letra) =>
+  midia.split(", ").some((c) =>
+    [...c.matchAll(/\((min|max)-width: ([\d.]+)(px|em)\)/g)].every(([, lado, n, u]) => {
+      const limite = Number(n) * (u === "em" ? letra : 1);
+      return lado === "min" ? px >= limite : px <= limite;
+    }),
+  );
+const CELULAR = "(max-width: 15em)";
+const LARGA = "(max-width: 15em), (min-width: 480px) and (max-width: 29.9em)";
+const COMPUTADOR = "(min-width: 769px) and (max-width: 45em)";
+
+test("com a letra normal, nenhuma das faixas existe; a 200%, elas cobrem do celular ao computador", () => {
+  for (let px = 280; px <= 2000; px++)
+    for (const m of [CELULAR, LARGA, COMPUTADOR]) assert.equal(vale(m, px, 16), false, `${m} a ${px} px`);
+  for (const px of [320, 360, 375]) assert.ok(vale(CELULAR, px, 32), String(px));
+  for (const px of [768, 900]) assert.ok(vale(LARGA, px, 32), String(px));
+  for (const px of [900, 1280, 1440]) assert.ok(vale(COMPUTADOR, px, 32), String(px));
+});
+
+test("o botão do menu e o menu ficam na tela", () => {
+  assert.match(faixa(ler("header.css"), CELULAR), /\.logo \{[^}]*flex-shrink: 1;[^}]*min-width: 0;/);
+  assert.match(faixa(ler("header.css"), CELULAR), /\.brand-text \{[^}]*font-size: min\(1\.3rem, [\d.]+vw\);/);
+  assert.match(faixa(ler("header.css"), COMPUTADOR), /\.header-menu \{[^}]*flex-wrap: wrap;/);
+  assert.match(faixa(ler("header.css"), COMPUTADOR), /\.site-header:not\(:has\(\.header-actions\)\) \{[^}]*position: relative;/);
+});
+
+test("o filtro, a etiqueta dos cards e o rodapé cabem na tela", () => {
+  assert.match(faixa(ler("layout.css"), CELULAR), /\.category-filter select \{[^}]*max-width: 100%;/);
+  assert.match(faixa(ler("cards.css"), LARGA), /\.badge \{[^}]*max-width: 100%;[^}]*white-space: normal;/);
+  assert.match(faixa(ler("footer.css"), CELULAR), /\.footer-bottom,[^{]*\{[^}]*flex-wrap: wrap;/);
+});
+
+test("o destaque tem 420 px com a letra normal e cresce com ela, para o botão não ser cortado", () => {
+  const [, minimo, rem, px] = ler("banner.css").match(/\.banner-track \{[^}]*min-height: max\((\d+)px, (\d+)rem \+ (\d+)px\);/);
+  const altura = (letra) => Math.max(Number(minimo), rem * letra + Number(px));
+  assert.equal(altura(16), 420);
+  assert.ok(altura(32) >= 640, String(altura(32)));
+});
+
+test("a largura mínima do card acompanha a letra e, com a letra normal, é a mesma de antes", () => {
+  const css = ler("cards.css") + ler("guias.css");
+  const colunas = [...css.matchAll(/auto-fi(?:ll|t), minmax\((.*), 1fr\)\)/g)].map((m) => m[1]);
+  assert.ok(colunas.length >= 2, String(colunas.length));
+  for (const c of colunas) {
+    const [, px, rem] = c.match(/^min\(100%, max\((\d+)px, ([\d.]+)rem\)\)$/);
+    assert.equal(rem * 16, Number(px));
+  }
+});
+
+/* Fim de letra-200.test.js */

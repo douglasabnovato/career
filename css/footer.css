@@ -94,3 +94,18 @@
   color: var(--primary);
   font-weight: 700;
 }
+
+/* Letra do navegador aumentada no celular: 15em é a tela com menos de 15 letras de largura (320 px com a letra a 200%).
+   Com a letra normal, seriam 240 px, então nada muda. */
+@media (max-width: 15em) {
+  .footer-top > *,
+  .footer-bottom > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .footer-bottom,
+  .footer-bottom .tech-stack {
+    flex-wrap: wrap;
+  }
+}

@@ -414,7 +414,7 @@ blockquote.guia-copiavel {
 }
 
 .guia-lista {
-  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(280px, 17.5rem)), 1fr));
 }
 
 .guia-card {
@@ -470,6 +470,18 @@ blockquote.guia-copiavel {
   .guia-botao,
   .detalhe-voltar {
     display: none;
+  }
+}
+
+/* Letra do navegador aumentada, no celular e no tablet. Com a letra normal (16 px), nenhuma das duas faixas existe. */
+@media (max-width: 15em), (min-width: 480px) and (max-width: 29.9em) {
+  .guia-card__resumo,
+  .guia-sumario a,
+  main code,
+  .title {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+    hyphenate-limit-chars: 8;
   }
 }
 

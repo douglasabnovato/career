@@ -1,8 +1,8 @@
 # MVP: career
 
 **Nível:** N3 (produto). Proposta do Claude em 10/11/2026; o autor confirma.
-**Resumo:** 8 de 12 aplicáveis atendidos (26/12/2026; o desempenho voltou a parcial)
-**Finalizado:** não. Falta do código: nada (a CSP está no ar desde 11/11; [#32](https://github.com/douglasabnovato/career/issues/32)). Falta do autor: decidir a hipótese (#23, proposta escrita) e a ferramenta de medição (#24, recomendação escrita), e ligar os alertas do Dependabot.
+**Resumo:** 9 de 12 aplicáveis atendidos (02/01/2027); o desempenho segue parcial desde 26/12/2026
+**Finalizado:** não. Falta do código: nada (a CSP está no ar desde 11/11; [#32](https://github.com/douglasabnovato/career/issues/32)). Falta do autor: decidir a ferramenta de medição (#24, recomendação escrita) e ligar os alertas do Dependabot.
 
 Régua: `engenharia/arquitetura/padroes.md`. "Atende" só com comando, data e resultado.
 
@@ -14,7 +14,7 @@ Empresas, vagas, perfis profissionais e modelos de currículo para quem procura 
 | # | Critério | Situação | Evidência |
 |---|---|---|---|
 | 1 | Problema e público claros | Atende | Empresas, vagas, perfis profissionais e modelos de currículo para quem procura a primeira vaga em tecnologia ou a próxima (README e `/conheca`). |
-| 2 | Hipótese a validar | Não atende | Proposta escrita em 20/11/2026 ([hipoteses.md](https://github.com/douglasabnovato/learntech-content/blob/main/docs/estrategia/hipoteses.md)), no formato da [learntech-content#23](https://github.com/douglasabnovato/learntech-content/issues/23). A aposta é do autor: o critério só atende depois da decisão dele. |
+| 2 | Hipótese a validar | Atende | Acreditamos que **empresas que o autor admira, com vagas e modelos de currículo para conversar** farão **pessoas puxarem conversa com o autor**. Saberemos quando **acontecerem pelo menos 2 conversas por mês que citem uma empresa, vaga ou currículo do career**. Métrica: contagem manual do autor (conversas iniciadas), até existir um formulário de contato. Aceita pelo autor em 02/01/2027, sem mudar a frase da proposta ([hipoteses.md](https://github.com/douglasabnovato/learntech-content/blob/main/docs/estrategia/hipoteses.md), [learntech-content#23](https://github.com/douglasabnovato/learntech-content/issues/23)). |
 | 3 | Fluxo principal completo | Atende | `npm run e2e` no learntech-content contra a produção em 20/11/2026: fluxos, acessibilidade, capturas, estabilidade e estados passaram. O workflow `e2e` roda na CI do learntech-content a cada push na `main` (sucesso em 19/11/2026) e toda segunda-feira ([learntech-content#10](https://github.com/douglasabnovato/learntech-content/issues/10)). Fluxos deste site: busca filtra o catálogo, detalhe da empresa. |
 | 4 | Escopo enxuto | Atende | Seção "Fora do MVP" abaixo, com as decisões do autor. |
 | 5 | Medição de uso | Não atende | Sem painel de visitas. A API registra só as identificações (D1). Recomendação pontuada das ferramentas gratuitas em 20/11/2026 ([medicao.md](https://github.com/douglasabnovato/learntech-content/blob/main/docs/estrategia/medicao.md)): Cloudflare Web Analytics. A escolha e a conta são do autor ([learntech-content#24](https://github.com/douglasabnovato/learntech-content/issues/24)). |
@@ -44,3 +44,4 @@ Critério do MVP: C9 (learntech-content#27)
 - 03/12/2026: a CSP foi conferida na produção (#32), e o critério 9 agora depende só do Dependabot.
 - 11/11/2026: CLS resolvido (#36); o LCP continua acima da meta.
 - 10/11/2026: primeira tabela, depois do ciclo de acessibilidade e busca nos quatro sites.
+- 02/01/2027: critério 2 atendido. O autor aceitou a hipótese proposta em 20/11/2026, e a frase foi copiada sem mudança.
